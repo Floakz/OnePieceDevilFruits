@@ -5,7 +5,7 @@ import styles from './Poll.module.css';
 export default function PollLayout({ children }) {
     return (
         <>
-            <Header headerShown={false} />
+            <Header headerShown={false} compact />
             <div className={`mainFull ${styles.pollShell}`}>
                 <main className={styles.page}>{children}</main>
             </div>
