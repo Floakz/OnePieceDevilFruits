@@ -62,12 +62,31 @@ test('the list index excludes biographies while each detail file contains just o
         for (const field of ['background', 'personality', 'combat', 'relationships', 'story', 'laterStory', 'details']) {
             assert.equal(Object.hasOwn(entry, field), false);
         }
-        assert.deepEqual(JSON.parse(assets.get(entry.profilePath)), profiles[position]);
+        const published = JSON.parse(assets.get(entry.profilePath));
+        const expected = Object.fromEntries(Object.entries(profiles[position])
+            .filter(([field]) => !['source', 'researchedOn'].includes(field)));
+        assert.deepEqual(published, expected);
     }
     const edited = { ...profiles[0], background: ['Updated biography'] };
     assert.notEqual(createCharacterAssets([edited]).index[0].profilePath, index[0].profilePath);
     assert.throws(() => createCharacterAssets([profiles[0], profiles[0]]), /duplicate/);
     assert.throws(() => createCharacterAssets([{ ...profiles[0], slug: '../invalid' }]), /Invalid/);
+});
+
+test('public character assets omit research references and unpublished editorial fields', () => {
+    const authored = { ...profiles[0], editorialNotes: { reference: 'https://onepiece.fandom.com/wiki/Private_note' } };
+    const { index, assets } = createCharacterAssets([authored]);
+    const published = JSON.parse(assets.get(index[0].profilePath));
+    for (const field of ['source', 'researchedOn', 'editorialNotes']) {
+        assert.equal(Object.hasOwn(index[0], field), false, field);
+        assert.equal(Object.hasOwn(published, field), false, field);
+    }
+    assert.doesNotMatch(JSON.stringify([...index, ...assets.values()]), /fandom\.com|researchedOn|Private_note/);
+    assert.equal(authored.source, profiles[0].source);
+    assert.equal(authored.researchedOn, profiles[0].researchedOn);
+
+    const researchEdit = { ...authored, source: 'https://onepiece.fandom.com/wiki/Another_reference', researchedOn: '2099-01-01' };
+    assert.equal(createCharacterAssets([researchEdit]).index[0].profilePath, index[0].profilePath);
 });
 
 test('detail requests fetch only the selected biography, share requests, and allow retry', async t => {

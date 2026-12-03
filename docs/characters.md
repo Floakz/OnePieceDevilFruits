@@ -20,16 +20,34 @@ several years. Fruit classifications reflect what was known in the early story.
 Character introductions can precede their fruit's debut: Alvida first
 appears in Romance Dawn, for example.
 
-Character stories are displayed as regular sections with arc headings.
-`story` contains the first story section. Set `storyTitle` for its arc heading;
+Profiles read in this order: quick facts, story, Devil Fruit and fighting style,
+personality and relationships, details and trivia, then the gallery and related
+characters. There is no contents navigation or collapsed story content. The
+fruit panels retain the same styling and links, including both of Blackbeard's
+fruits. The `combat` paragraphs are displayed below them.
+
+`getCharacterStory` combines `background` as an Origins subsection, `story`, and
+`laterStory` into one continuous biography after quick facts. An empty `background`
+omits the Origins heading for characters without a separate early history.
+`story` contains the main introductory arc. Set `storyTitle` for its heading;
 older profiles default to Through Arabasta or Warship Island. The optional
 `laterStory` array contains titled sections with `paragraphs` covering later
 manga events, including cover stories and ongoing arcs where relevant.
+Keep earlier events in Origins even if they were revealed by a later flashback;
+the later section should describe its own events rather than repeat the backstory.
+Use connected paragraphs with clear causes and consequences, while keeping
+relationship notes focused on the people involved rather than repeating plot.
+React and prerendered pages use the same story order and section grouping.
+
 The debut cutoff does not limit biographies. Later events through each character's
 latest researched appearance are visible in both React and the prerendered HTML.
 Short-lived characters are kept brief where the source has little to add.
-Source metadata is retained
-for research and is not displayed on the website.
+The authored file retains `source` and `researchedOn` for research. The asset
+generator includes only an explicit list of public profile fields, excluding
+research URLs, research dates, and any unlisted editorial fields from the JSON
+sent to browsers in both development and production. Those references are also
+absent from the compact index and prerendered pages. Research-only edits do not
+change the published biography's content hash.
 
 Cards reuse the fruit card styles, including the floating fruit image, large
 name, original names below it, and portrait beside the text. Detail pages reuse

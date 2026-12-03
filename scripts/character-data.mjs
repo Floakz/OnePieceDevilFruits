@@ -8,6 +8,11 @@ const virtualId = 'virtual:character-index';
 const resolvedId = `\0${virtualId}`;
 const summaryFields = ['slug', 'name', 'japaneseName', 'romanizedName', 'alias', 'group', 'role', 'debutArc',
     'fruitId', 'fruitName', 'fruitType', 'fruitRomanizedName', 'additionalFruits', 'about', 'portrait', 'seoName', 'seoDescription', 'canon'];
+// Only these fields may leave the authored research file and reach visitors.
+const publicFields = [...summaryFields, 'firstAppearance', 'birthday', 'height', 'origin', 'background',
+    'personality', 'combat', 'relationships', 'details', 'storyTitle', 'story', 'laterStory', 'showFruitGallery'];
+const pickFields = (profile, fields) => Object.fromEntries(fields.filter(field => Object.hasOwn(profile, field))
+    .map(field => [field, profile[field]]));
 
 export function createCharacterAssets(profiles) {
     const index = [];
@@ -18,10 +23,11 @@ export function createCharacterAssets(profiles) {
             throw new Error(`Invalid or duplicate character slug: ${profile.slug}`);
         }
         slugs.add(profile.slug);
-        const source = JSON.stringify(profile);
+        const publishedProfile = pickFields(profile, publicFields);
+        const source = JSON.stringify(publishedProfile);
         const hash = createHash('sha256').update(source).digest('hex').slice(0, 12);
         const profilePath = `/data/character-profiles/${profile.slug}.${hash}.json`;
-        index.push({ ...Object.fromEntries(summaryFields.map(field => [field, profile[field]])), profilePath });
+        index.push({ ...pickFields(publishedProfile, summaryFields), profilePath });
         assets.set(profilePath, source);
     }
     return { index, assets };

@@ -55,7 +55,8 @@ test('profiles have researched biographies, original names, and readable story s
         assert.match(profile.japaneseName, /[\u3040-\u30ff\u4e00-\u9fff]/u);
         assert.ok(profile.romanizedName.length > 0);
         assert.match(profile.firstAppearance, profile.canon === false ? /^Episode / : /^Chapter /);
-        for (const field of ['background', 'personality', 'combat']) {
+        assert.ok(Array.isArray(profile.background) && profile.background.every(text => text.trim()));
+        for (const field of ['personality', 'combat']) {
             assert.ok(profile[field].length && profile[field].every(text => text.trim()), `${profile.slug}: ${field}`);
         }
         assert.ok(profile.story.length >= 2);
@@ -71,23 +72,41 @@ test('profiles have researched biographies, original names, and readable story s
 test('character stories include early events and later arcs in reading order', () => {
     for (const profile of characterProfiles) {
         const story = getCharacterStory(profile);
-        assert.equal(story.sections[0].paragraphs, profile.story);
-        assert.deepEqual(story.sections.slice(1), profile.laterStory || []);
-        if (profile.canon === false) {
-            assert.equal(story.sections[0].title, 'Warship Island');
-            assert.equal(story.sections.length, 1);
-        } else {
-            assert.equal(story.sections[0].title, profile.storyTitle || 'Through Arabasta');
-            for (const section of story.sections.slice(1)) {
-                assert.ok(section.title.trim());
-                assert.ok(section.paragraphs.length && section.paragraphs.every(text => text.trim()));
-            }
+        const opening = profile.background.length ? 1 : 0;
+        if (opening) {
+            assert.equal(story.sections[0].title, 'Origins');
+            assert.equal(story.sections[0].paragraphs, profile.background);
         }
+        assert.equal(story.sections[opening].paragraphs, profile.story);
+        assert.deepEqual(story.sections.slice(opening + 1), profile.laterStory || []);
+        if (profile.canon === false) {
+            assert.equal(story.sections[opening].title, 'Warship Island');
+            assert.equal(story.sections.length, opening + 1);
+        } else {
+            assert.equal(story.sections[opening].title, profile.storyTitle || 'Through Arabasta');
+        }
+        for (const section of story.sections) {
+            assert.ok(section.title.trim());
+            assert.ok(section.paragraphs.length && section.paragraphs.every(text => text.trim()));
+        }
+        const paragraphs = story.sections.flatMap(section => section.paragraphs);
+        assert.equal(new Set(paragraphs).size, paragraphs.length, `${profile.slug}: repeated story paragraph`);
     }
     const luffy = characterProfiles.find(profile => profile.slug === 'monkey-d-luffy');
     assert.match(getCharacterStory(luffy).sections.at(-1).title, /Elbaph/);
-    assert.equal(getCharacterStory(characterProfiles.find(profile => profile.slug === 'brook')).sections[0].title, 'The Rumbar Pirates and Thriller Bark');
+    assert.equal(getCharacterStory(characterProfiles.find(profile => profile.slug === 'brook')).sections[1].title, 'The Rumbar Pirates and Thriller Bark');
     assert.equal(getCharacterStory(characterProfiles.find(profile => profile.slug === 'sharinguru')).sections.length, 1);
+});
+
+test('childhood and earlier flashbacks belong before the character’s main voyage', () => {
+    const robin = characterProfiles.find(profile => profile.slug === 'nico-robin');
+    assert.match(getCharacterStory(robin).sections[0].paragraphs.join(' '), /Ohara|Clover/);
+    assert.equal(robin.laterStory.find(section => section.title === 'Water 7 and Enies Lobby').paragraphs.some(text => text.includes('passes the archaeology exam')), false);
+    const ace = characterProfiles.find(profile => profile.slug === 'portgas-d-ace');
+    assert.match(getCharacterStory(ace).sections[0].paragraphs.join(' '), /Dadan/);
+    const john = characterProfiles.find(profile => profile.slug === 'captain-john');
+    assert.match(getCharacterStory(john).sections[0].paragraphs.join(' '), /God Valley/);
+    assert.equal(john.laterStory[0].title, 'The treasure map and Buggy');
 });
 
 test('character debuts determine eligibility even when their powers appear much later', () => {

@@ -10,6 +10,7 @@ export function getCharacterFruits(profile) {
 export function getCharacterStory(profile) {
     return {
         sections: [
+            ...(profile.background.length ? [{ title: 'Origins', paragraphs: profile.background }] : []),
             { title: profile.storyTitle || (profile.canon === false ? 'Warship Island' : 'Through Arabasta'), paragraphs: profile.story },
             ...(profile.laterStory || []),
         ],
