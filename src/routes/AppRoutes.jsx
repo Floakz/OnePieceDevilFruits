@@ -5,6 +5,7 @@ import { lazy, Suspense, useEffect, useRef } from "react";
 import AllFruitsPage from "../pages/fruits/AllFruitsPage.jsx";
 import ScrollToTop from "../Components/ScrollToTop.jsx";
 import { POLL_ENABLED } from "../lib/pollConfig.js";
+import PollPrompt from "../pages/poll/PollPrompt.jsx";
 import { LEGAL_DOCUMENTS } from "../lib/legalDocuments.js";
 
 const ParameciaFruits = lazy(() => import("../pages/fruits/paramecia/ParameciaFruits.jsx"));
@@ -69,6 +70,7 @@ export default function AppRoutes() {
         <>
             <ClarityTracker />
             <ScrollToTop />
+            {POLL_ENABLED && <PollPrompt />}
             <Suspense fallback={<div className="routeLoader" role="status">Loading…</div>}>
             <Routes>
                 {/* Home = All */}
