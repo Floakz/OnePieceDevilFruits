@@ -9,7 +9,7 @@ import ProfileContent from './ProfileContent.jsx';
 import characterIndex from '../../lib/characterIndex.js';
 import { getFruitImages } from '../../lib/imagesMap.js';
 import { getCharacterSeo } from '../../lib/characterSeo.js';
-import { getCharacterStory } from '../../lib/characterCatalog.js';
+import { getCharacterFruits, getCharacterStory } from '../../lib/characterCatalog.js';
 import useCharacterProfile from '../../hooks/useCharacterProfile.js';
 import { slugify } from '../../lib/slugify.js';
 import fruitStyles from '../fruits/expanded/expandedFruit.module.css';
@@ -21,8 +21,9 @@ export default function CharacterPage() {
     const { hash } = useLocation();
     const { entry, profile, status, retry } = useCharacterProfile(slug);
     const story = profile && getCharacterStory(profile);
+    const fruits = profile ? getCharacterFruits(profile) : [];
     const related = entry ? characterIndex.filter(other => other.slug !== slug && other.group === entry.group).slice(0, 3) : [];
-    const galleryImages = profile ? getFruitImages(profile.fruitId) : [];
+    const galleryImages = profile && profile.showFruitGallery !== false ? getFruitImages(profile.fruitId) : [];
 
     useEffect(() => {
         if (!hash || !profile) return;
@@ -63,7 +64,9 @@ export default function CharacterPage() {
                                     ['Birthday', profile.birthday], ['Height', profile.height], ['Devil Fruit', profile.fruitName],
                                 ].filter(([, value]) => value).map(([label, value]) => <div key={label}><dt>{label}</dt><dd>
                                     {label === 'Devil Fruit'
-                                        ? <Link className={styles.fruitFactLink} to={`/fruit/${slugify(profile.fruitName)}`}>{value}</Link>
+                                        ? fruits.map((fruit, index) => <span key={fruit.fruitId}>
+                                            {index > 0 && ', '}<Link className={styles.fruitFactLink} to={`/fruit/${slugify(fruit.fruitName)}`}>{fruit.fruitName}</Link>
+                                        </span>)
                                         : value}
                                 </dd></div>)}
                             </dl>
@@ -74,17 +77,17 @@ export default function CharacterPage() {
 
                 <ProfileContent id="background" title="Background" paragraphs={profile.background} />
                 <ProfileContent id="personality" title="Personality" paragraphs={profile.personality} />
-                <section id="abilities" className={`${fruitStyles.sectionWrapper} ${styles.powerPanel}`} aria-labelledby="abilities-title">
-                    <FruitImage className={styles.powerPanelImage} fruit={{ id: profile.fruitId, name: profile.fruitName }} loading="lazy" />
+                {fruits.map((fruit, index) => <section key={fruit.fruitId} id={index === 0 ? 'abilities' : `abilities-${fruit.fruitId}`} className={`${fruitStyles.sectionWrapper} ${styles.powerPanel}`} aria-labelledby={`abilities-title-${fruit.fruitId}`}>
+                    <FruitImage className={styles.powerPanelImage} fruit={{ id: fruit.fruitId, name: fruit.fruitName }} loading="lazy" />
                     <div className={styles.fruitInfo}>
-                        <h2 id="abilities-title" className={fruitStyles.sectionTitle}>Devil Fruit</h2>
-                        <p className={styles.fruitName}>{profile.fruitName}<span>{profile.fruitRomanizedName} · {profile.fruitType}</span></p>
+                        <h2 id={`abilities-title-${fruit.fruitId}`} className={fruitStyles.sectionTitle}>{index === 0 ? 'Devil Fruit' : 'Second Devil Fruit'}</h2>
+                        <p className={styles.fruitName}>{fruit.fruitName}<span>{fruit.fruitRomanizedName} · {fruit.fruitType}</span></p>
                         {/* {profile.combat.map(paragraph => <p key={paragraph}>{paragraph}</p>)} */}
                     </div>
                     <div className={styles.fruitActions}>
-                        <Link className={styles.button} to={`/fruit/${slugify(profile.fruitName)}`}>View fruit details <span aria-hidden="true">→</span></Link>
+                        <Link className={styles.button} to={`/fruit/${slugify(fruit.fruitName)}`}>View fruit details <span aria-hidden="true">→</span></Link>
                     </div>
-                </section>
+                </section>)}
                 <section id="relationships" className={`${fruitStyles.sectionWrapper} ${styles.textSection}`} aria-labelledby="relationships-title">
                     <h2 id="relationships-title" className={fruitStyles.sectionTitle}>Relationships</h2>
                     <dl className={styles.relationships}>{profile.relationships.map(relationship => <div key={relationship.name}>

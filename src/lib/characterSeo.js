@@ -41,7 +41,7 @@ export function getCharacterSeo(character) {
 export function getCharactersSeo(page = 1) {
     const canonical = `${SITE}${characterPageUrl(page)}`;
     return {
-        title: `${page > 1 ? `Page ${page} — ` : ''}Characters — East Blue to Arabasta | One Piece Devil Fruits`,
+        title: `${page > 1 ? `Page ${page} — ` : ''}Characters — East Blue to Thriller Bark | One Piece Devil Fruits`,
         description: CHARACTER_DESCRIPTION,
         canonical,
         jsonLd: {

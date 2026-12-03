@@ -9,14 +9,15 @@ const profiles = JSON.parse(readFileSync(new URL('../src/data/characterProfiles.
 
 test('pages contain at most 12 characters with complete, non-overlapping coverage', () => {
     const first = paginateCharacters(profiles);
-    const last = paginateCharacters(profiles, { page: 2 });
+    const pageCount = Math.ceil(profiles.length / CHARACTER_PAGE_SIZE);
+    const last = paginateCharacters(profiles, { page: pageCount });
     assert.equal(first.visible.length, CHARACTER_PAGE_SIZE);
-    assert.equal(last.visible.length, 11);
-    assert.deepEqual([first.rangeStart, first.rangeEnd, last.rangeStart, last.rangeEnd], [1, 12, 13, 23]);
-    assert.equal(first.totalPages, 2);
-    assert.deepEqual([...first.visible, ...last.visible], profiles);
-    const larger = [...profiles, ...profiles];
-    assert.equal(paginateCharacters(larger, { page: 4 }).visible.length, 10);
+    assert.equal(last.visible.length, profiles.length - (pageCount - 1) * CHARACTER_PAGE_SIZE);
+    assert.deepEqual([first.rangeStart, first.rangeEnd, last.rangeStart, last.rangeEnd], [1, 12, (pageCount - 1) * 12 + 1, profiles.length]);
+    assert.equal(first.totalPages, pageCount);
+    const pages = Array.from({ length: pageCount }, (_, index) => paginateCharacters(profiles, { page: index + 1 }).visible);
+    assert.ok(pages.every(page => page.length <= CHARACTER_PAGE_SIZE));
+    assert.deepEqual(pages.flat(), profiles);
 });
 
 test('search and group filters run across the roster before pagination', () => {
@@ -25,8 +26,8 @@ test('search and group filters run across the roster before pagination', () => {
     assert.equal(found.totalPages, 1);
     const marines = paginateCharacters(profiles, { group: 'Marines', page: 2 });
     assert.equal(marines.currentPage, 1);
-    assert.equal(marines.total, 2);
-    assert.deepEqual(marines.visible.map(profile => profile.slug), ['smoker', 'hina']);
+    assert.equal(marines.total, 9);
+    assert.deepEqual(marines.visible, profiles.filter(profile => profile.group === 'Marines'));
     const empty = paginateCharacters(profiles, { query: 'crocodile', group: 'Marines' });
     assert.deepEqual([empty.total, empty.totalPages, empty.rangeStart, empty.rangeEnd], [0, 1, 0, 0]);
     assert.deepEqual(empty.visible, []);
@@ -36,7 +37,7 @@ test('invalid or excessive page numbers resolve to an existing page', () => {
     for (const page of [undefined, '', 'invalid', '-3', '1.5', 'Infinity', '999999999999999999999999']) {
         assert.equal(paginateCharacters(profiles, { page }).currentPage, 1);
     }
-    assert.equal(paginateCharacters(profiles, { page: '999' }).currentPage, 2);
+    assert.equal(paginateCharacters(profiles, { page: '999' }).currentPage, Math.ceil(profiles.length / CHARACTER_PAGE_SIZE));
     assert.equal(paginateCharacters([], { page: 999 }).currentPage, 1);
 });
 

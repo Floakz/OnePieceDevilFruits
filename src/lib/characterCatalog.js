@@ -1,12 +1,16 @@
-export const CHARACTER_DESCRIPTION = 'Explore One Piece characters introduced from East Blue through Arabasta, with their abilities, Devil Fruits, and stories across the series.';
-export const CHARACTER_INTRO = 'Devil Fruit users introduced from East Blue through Arabasta.';
-export const CHARACTER_GROUPS = ['Straw Hats', 'Baroque Works', 'Marines', 'Kingdom allies', 'Other pirates', 'Non-canon'];
+export const CHARACTER_DESCRIPTION = 'Explore One Piece characters introduced through Thriller Bark, with their abilities, Devil Fruits, and stories across the series.';
+export const CHARACTER_INTRO = 'Devil Fruit users introduced from East Blue through Thriller Bark.';
+export const CHARACTER_GROUPS = ['Straw Hats', 'Baroque Works', 'Marines', 'World Government', 'Kingdom allies', 'Sky Islands', 'Other pirates', 'Non-canon'];
 export const CHARACTER_PAGE_SIZE = 12;
+
+export function getCharacterFruits(profile) {
+    return [profile, ...(profile.additionalFruits || [])];
+}
 
 export function getCharacterStory(profile) {
     return {
         sections: [
-            { title: profile.canon === false ? 'Warship Island' : 'Through Arabasta', paragraphs: profile.story },
+            { title: profile.storyTitle || (profile.canon === false ? 'Warship Island' : 'Through Arabasta'), paragraphs: profile.story },
             ...(profile.laterStory || []),
         ],
     };
@@ -18,7 +22,8 @@ export function filterCharacters(profiles, query = '', group = 'all') {
     const terms = normalize(query).split(/\s+/).filter(Boolean);
     return profiles.filter(profile => {
         if (group !== 'all' && profile.group !== group) return false;
-        const text = normalize([profile.name, profile.japaneseName, profile.romanizedName, profile.alias, profile.group, profile.role, profile.debutArc, profile.fruitName, profile.fruitRomanizedName].join(' '));
+        const text = normalize([profile.name, profile.japaneseName, profile.romanizedName, profile.alias, profile.group, profile.role, profile.debutArc,
+            ...getCharacterFruits(profile).flatMap(fruit => [fruit.fruitName, fruit.fruitRomanizedName])].join(' '));
         return terms.every(term => text.includes(term));
     });
 }

@@ -1711,5 +1711,2245 @@
     "portrait": "/images/characters/9e2a4f6b-1d8c-4a3e-b7f5-6c8d1a9e3f2b.webp",
     "source": "https://onepiece.fandom.com/wiki/Eric",
     "researchedOn": "2026-11-09"
+  },
+  {
+    "slug": "enel",
+    "name": "Enel",
+    "seoDescription": "Enel rules Skypiea with the Rumble-Rumble Fruit. Read about his lightning, battle with Luffy, and discovery of an ancient city on the moon.",
+    "alias": "God Enel",
+    "group": "Sky Islands",
+    "role": "Ruler of Skypiea",
+    "debutArc": "Skypiea",
+    "fruitId": "27264f75-a52c-4e6b-9bc0-0e8736284228",
+    "fruitName": "Rumble-Rumble Fruit",
+    "fruitType": "Logia",
+    "fruitRomanizedName": "Goro Goro no Mi",
+    "about": "Enel rules Skypiea through fear and calls himself a god. His lightning can reach across the island, but his real goal is a journey to the moon.",
+    "source": "https://onepiece.fandom.com/wiki/Enel",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/27264f75-a52c-4e6b-9bc0-0e8736284228.webp",
+    "japaneseName": "エネル",
+    "romanizedName": "Eneru",
+    "firstAppearance": "Chapter 254; Episode 167",
+    "background": [
+      "Enel comes from Birka, another island in the sky. He destroys his homeland, then takes Skypiea from Gan Fall with a group of followers.",
+      "He forces Gan Fall's soldiers to build the Ark Maxim. The flying ship is meant to carry him to Fairy Vearth, the land he believes belongs to a god. That land is the moon."
+    ],
+    "personality": [
+      "Enel treats his power as proof that he has the right to decide who lives. He spends much of his time resting while his followers enforce his rules.",
+      "He stays calm when opponents cannot touch him. That confidence falls apart when something happens that his power cannot explain."
+    ],
+    "combat": [
+      "The Rumble-Rumble Fruit lets Enel become lightning, travel through conductors, and strike from far away. He can melt gold and use electricity to restart his heart.",
+      "His Mantra is Observation Haki. Combined with his fruit, it lets him listen across Skypiea. Luffy's rubber body resists his lightning, forcing Enel to rely on heat, weapons, and planning."
+    ],
+    "storyTitle": "Skypiea",
+    "story": [
+      "Enel turns the fighting on Upper Yard into a survival game. Wyper briefly stops his heart with a Reject Dial, but Enel revives himself. He then prepares to destroy Skypiea and leave aboard the Maxim.",
+      "Luffy reaches the ship and proves immune to his lightning. Enel traps him in a mass of gold, but Luffy turns that weight into a weapon. His final punch sends Enel into the golden bell, ending his rule and giving Cricket proof that the city in the sky exists."
+    ],
+    "relationships": [
+      {
+        "name": "Gan Fall",
+        "text": "Enel takes his position and forces his soldiers into labor. Gan Fall keeps helping people despite losing power."
+      },
+      {
+        "name": "Luffy and Wyper",
+        "text": "Both threaten his claim to be untouchable. Wyper stops his heart, while Luffy can hit his lightning body."
+      },
+      {
+        "name": "His priests",
+        "text": "They enforce his rule, but he shows little concern when they fall. Their loyalty is not returned."
+      }
+    ],
+    "details": [
+      "The drums on his back carry a design linked to the Japanese thunder god Raijin.",
+      "His giant lightning form is called Amaru.",
+      "His moon journey continues in manga cover pages rather than a full television arc."
+    ],
+    "birthday": "May 6th",
+    "height": "266 cm (8'9\")",
+    "origin": "Sky Islands (Birka)",
+    "laterStory": [
+      {
+        "title": "Enel’s Great Space Operations",
+        "paragraphs": [
+          "Enel reaches the moon and meets small robots called automata. After defeating a group of space pirates, his lightning wakes an underground city and its sleeping machines.",
+          "Murals show that winged people once lived there and left for the blue planet when resources ran out. Enel gains new followers and calls the moon his new empire. This cover story is his latest major manga adventure."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "pierre",
+    "name": "Pierre",
+    "seoDescription": "Pierre is Gan Fall’s Sky Dot Bird and loyal mount. Read about his Horse-Horse Fruit, unusual hybrid form, and part in the fight for Skypiea.",
+    "alias": "Gan Fall’s partner",
+    "group": "Sky Islands",
+    "role": "Gan Fall’s mount",
+    "debutArc": "Skypiea",
+    "fruitId": "e8f68a37-2da5-4660-b0cf-67dee06b1983",
+    "fruitName": "Horse-Horse Fruit",
+    "fruitType": "Zoan",
+    "fruitRomanizedName": "Uma Uma no Mi",
+    "about": "Pierre is Gan Fall’s loyal Sky Dot Bird. He ate the Horse-Horse Fruit, which lets a bird turn into a horse and a spotted flying hybrid.",
+    "source": "https://onepiece.fandom.com/wiki/Pierre",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/e8f68a37-2da5-4660-b0cf-67dee06b1983.webp",
+    "japaneseName": "ピエール",
+    "romanizedName": "Piēru",
+    "firstAppearance": "Chapter 237; Episode 153",
+    "background": [
+      "Pierre lives in Skypiea with Gan Fall. He keeps serving him after Enel takes over and Gan Fall becomes a traveling protector.",
+      "His fruit does not turn a person into a horse. Pierre is already a bird, so his combined form keeps wings and bird features alongside a horse's body."
+    ],
+    "personality": [
+      "Pierre is protective of Gan Fall and can bite people who insult him. He carries others into danger when they need help, even when the enemy is much stronger."
+    ],
+    "combat": [
+      "The Horse-Horse Fruit gives Pierre a full horse form and a hybrid form. His wings make that hybrid useful for carrying riders through the sky.",
+      "He mainly helps with travel and rescue. He can be hurt by Enel's lightning and does not have a Logia user's protection."
+    ],
+    "storyTitle": "Skypiea",
+    "story": [
+      "Pierre carries Gan Fall as he meets the Straw Hats and helps them survive Skypiea's dangers. He also carries Conis away from Enel's attack.",
+      "During the final struggle, he helps Aisa and Luffy escape Nola, the giant snake. He protects Aisa from Enel and is knocked out. He wakes after Luffy wins."
+    ],
+    "relationships": [
+      {
+        "name": "Gan Fall",
+        "text": "His rider and longtime companion. Pierre remains loyal after Gan Fall loses his title."
+      },
+      {
+        "name": "Aisa and Conis",
+        "text": "He carries both girls out of danger during Enel’s attacks."
+      }
+    ],
+    "details": [
+      "His spots remain visible in his horse hybrid form.",
+      "His winged horse shape resembles a Pegasus, but it comes from an ordinary Zoan fruit."
+    ],
+    "birthday": "October 8th",
+    "laterStory": [
+      {
+        "title": "Life after Enel",
+        "paragraphs": [
+          "Cover stories show Pierre back in peaceful Skypiea with Gan Fall and the Shandia chief. He drinks pumpkin juice while they spend time together. The manga has not given him another long adventure."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "bellamy",
+    "name": "Bellamy",
+    "seoDescription": "Bellamy fights with the Spring-Spring Fruit. Follow his defeat on Jaya, loyalty to Doflamingo, and decision to leave piracy after Dressrosa.",
+    "alias": "Bellamy the Hyena",
+    "group": "Other pirates",
+    "role": "Bellamy Pirates captain",
+    "debutArc": "Jaya",
+    "fruitId": "5f0e9472-ea27-4a59-a343-6196a352c27d",
+    "fruitName": "Spring-Spring Fruit",
+    "fruitType": "Paramecia",
+    "fruitRomanizedName": "Bane Bane no Mi",
+    "about": "Bellamy once laughed at pirates who chased dreams. His defeat by Luffy and years spent seeking Doflamingo’s approval slowly change what he wants from life.",
+    "source": "https://onepiece.fandom.com/wiki/Bellamy",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/5f0e9472-ea27-4a59-a343-6196a352c27d.webp",
+    "japaneseName": "ベラミー",
+    "romanizedName": "Beramī",
+    "firstAppearance": "Chapter 222; Episode 146",
+    "background": [
+      "Bellamy leaves the peaceful North Blue town of Notice because he wants a more exciting life. He forms a crew with Sarquiss and earns permission to sail under Doflamingo's symbol.",
+      "Doflamingo warns him that defeat will disgrace that flag. Bellamy builds his reputation by beating weaker pirates and mocking stories about sky islands and the One Piece."
+    ],
+    "personality": [
+      "In Jaya, Bellamy confuses cruelty with strength. He likes having an audience and assumes a higher bounty makes someone the better fighter.",
+      "Later, he becomes quieter and stops laughing at dreams. But he still finds it hard to give up on Doflamingo, even after learning that his loyalty means nothing to him."
+    ],
+    "combat": [
+      "The Spring-Spring Fruit lets Bellamy compress his arms and legs, then release them with force. Spring Hopper sends him bouncing around an enclosed area to build speed.",
+      "He later learns Armament Haki. His attacks hit hard, but a stronger opponent can read his route or stop him before that speed matters."
+    ],
+    "storyTitle": "Jaya and Doflamingo’s punishment",
+    "story": [
+      "Bellamy beats Luffy and Zoro in a bar while they refuse to fight over his insults. When he later attacks Cricket and steals his gold, Luffy comes looking for him. One punch ends the fight.",
+      "Doflamingo punishes Bellamy by making Sarquiss attack him. Bellamy survives, travels to a sky island, and returns with gold for the man who nearly killed him. He loses his crew on that journey."
+    ],
+    "relationships": [
+      {
+        "name": "Doflamingo",
+        "text": "Bellamy builds his life around earning his respect. Doflamingo treats that devotion as something he can throw away."
+      },
+      {
+        "name": "Luffy",
+        "text": "Their first meeting ends in humiliation. In Dressrosa, Luffy sees how much Bellamy has changed and refuses to treat him as an enemy."
+      },
+      {
+        "name": "Sarquiss",
+        "text": "His first mate and companion from Notice. Doflamingo uses him to punish Bellamy."
+      }
+    ],
+    "details": [
+      "He keeps a piece of Luffy’s Vivre Card after Dressrosa.",
+      "He later trains in a town known for making durable flags."
+    ],
+    "birthday": "August 7th",
+    "height": "240 cm (7'10\")",
+    "origin": "North Blue (Notice)",
+    "laterStory": [
+      {
+        "title": "Dressrosa",
+        "paragraphs": [
+          "Bellamy enters the colosseum to win a place among Doflamingo's officers. He recognizes Luffy despite his disguise and no longer mocks his trip to the sky.",
+          "Doflamingo orders his death, then controls his body to make him fight Luffy. Even after the strings are gone, Bellamy insists on one last fight because he cannot easily abandon the person he chose to follow. Luffy defeats him while calling him a friend."
+        ]
+      },
+      {
+        "title": "A different trade",
+        "paragraphs": [
+          "After recovering, Bellamy turns down a place in the Straw Hat Grand Fleet and leaves piracy. His cover story follows him learning to make flags. He eventually makes a Straw Hat flag with fabric meant to survive harsh weather."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "bartholomew-kuma",
+    "name": "Bartholomew Kuma",
+    "seoDescription": "Kuma uses the Paw-Paw Fruit to repel attacks, pain, and people. Read about Bonney, his deal with Vegapunk, and why he protected the Straw Hats.",
+    "alias": "Tyrant Kuma",
+    "group": "Other pirates",
+    "role": "Warlord and Revolutionary",
+    "debutArc": "Jaya",
+    "fruitId": "b19d720c-6991-4445-872b-3580a019c394",
+    "fruitName": "Paw-Paw Fruit",
+    "fruitType": "Paramecia",
+    "fruitRomanizedName": "Nikyu Nikyu no Mi",
+    "about": "Kuma is a former king, Revolutionary, and Warlord. His feared reputation hides years spent helping others, especially his daughter Bonney.",
+    "source": "https://onepiece.fandom.com/wiki/Bartholomew_Kuma",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/b19d720c-6991-4445-872b-3580a019c394.webp",
+    "japaneseName": "バーソロミュー・くま",
+    "romanizedName": "Bāsoromyū Kuma",
+    "firstAppearance": "Chapter 233; Episode 151",
+    "background": [
+      "Kuma is born in the Sorbet Kingdom and inherits Buccaneer ancestry from his father. His family is enslaved, and he grows up hearing stories about Nika, a figure who brings freedom.",
+      "At God Valley, he escapes with Ginny and Ivankov after eating the Paw-Paw Fruit. Back in Sorbet, he uses his power to ease people's pain. He later joins Dragon in building the Revolutionary Army."
+    ],
+    "personality": [
+      "Kuma speaks softly and takes other people's suffering seriously. His title of Tyrant comes from a public story that leaves out much of what he actually did.",
+      "He accepts terrible costs when someone he loves needs help. His choices make more sense once his life with Ginny and Bonney is known."
+    ],
+    "combat": [
+      "The Paw-Paw Fruit can repel objects, air, pain, and memories. Kuma sends people flying inside protective bubbles and compresses air into attacks such as Ursus Shock.",
+      "Vegapunk rebuilds him as a cyborg with powerful armor and laser weapons. Those changes make him harder to stop, but they also become part of the bargain that takes away his freedom."
+    ],
+    "storyTitle": "Thriller Bark and the Straw Hats",
+    "story": [
+      "Kuma first appears at a meeting of the Warlords. At Thriller Bark, he tells Moria that Blackbeard has taken Crocodile's place. He sends Perona away, then confronts the exhausted Straw Hats after Moria loses.",
+      "Zoro offers his life for Luffy's. Kuma removes Luffy's pain and makes Zoro bear it, then leaves the crew alive. At Sabaody, he scatters the Straw Hats across the world before Kizaru and the Pacifistas can destroy them."
+    ],
+    "relationships": [
+      {
+        "name": "Ginny",
+        "text": "His childhood friend and fellow Revolutionary. After her death, Kuma raises her daughter Bonney as his own."
+      },
+      {
+        "name": "Bonney",
+        "text": "His daughter is the reason he accepts the government’s terms for her treatment. Their relationship sits behind his biggest decisions."
+      },
+      {
+        "name": "Vegapunk and Dragon",
+        "text": "Dragon shares his hope of changing the world. Vegapunk treats Bonney and builds the cyborg body that the government demands."
+      },
+      {
+        "name": "The Straw Hats",
+        "text": "Kuma saves them at Sabaody and protects their ship while they train apart."
+      }
+    ],
+    "details": [
+      "The Bible he carries fits his years spent living as a pastor.",
+      "He pushes pain out of people, but it still has to go somewhere.",
+      "His last request as himself is to guard the Thousand Sunny until its crew returns."
+    ],
+    "birthday": "February 9th",
+    "height": "689 cm (22'7\")",
+    "origin": "South Blue (Sorbet Kingdom)",
+    "laterStory": [
+      {
+        "title": "Bonney and the Pacifista bargain",
+        "paragraphs": [
+          "After Ginny dies of Sapphire Scales, Kuma discovers that Bonney has the same illness. Vegapunk can cure her, but Saturn adds conditions: Kuma must become a Warlord, supply the model for the Pacifistas, and eventually lose his free will.",
+          "Kuma agrees to save Bonney. Before his mind is erased, he leaves his memories with Vegapunk. He later spends two years guarding the Sunny, completing the final order Vegapunk lets him choose."
+        ]
+      },
+      {
+        "title": "From Mary Geoise to Egghead",
+        "paragraphs": [
+          "Kuma is made a slave again at Mary Geoise. Sabo and the Revolutionary commanders rescue him, but he suddenly leaves their base and heads for Egghead.",
+          "Bonney has seen his stored memories by the time he arrives. Despite the shutdown built into his body, Kuma reaches her and punches Saturn as the Elder tries to kill her. The Straw Hats and giants help father and daughter escape."
+        ]
+      },
+      {
+        "title": "Elbaph",
+        "paragraphs": [
+          "Bonney travels to Elbaph with Kuma and hopes to restore his mind with Lilith’s help. He is safe beside her, but the story has not shown his full recovery."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "marshall-d-teach",
+    "name": "Marshall D. Teach",
+    "seoDescription": "Blackbeard wields the Dark-Dark and Tremor-Tremor Fruits. Follow Teach from Jaya and Ace’s capture to his rise as an Emperor based on Hachinosu.",
+    "alias": "Blackbeard",
+    "group": "Other pirates",
+    "role": "Blackbeard Pirates captain",
+    "debutArc": "Jaya",
+    "fruitId": "488246a5-5153-416d-bdb7-a1aafc252f57",
+    "fruitName": "Dark-Dark Fruit",
+    "fruitType": "Logia",
+    "fruitRomanizedName": "Yami Yami no Mi",
+    "about": "Teach believes in dreams as strongly as Luffy does, but he is willing to betray anyone to reach his own. He becomes the only known person to wield two Devil Fruits.",
+    "source": "https://onepiece.fandom.com/wiki/Marshall_D._Teach",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/488246a5-5153-416d-bdb7-a1aafc252f57.webp",
+    "japaneseName": "マーシャル・D（ディー）・ティーチ",
+    "romanizedName": "Māsharu Dī Tīchi",
+    "firstAppearance": "Chapter 223; Episode 146",
+    "background": [
+      "Teach spends years aboard Whitebeard's ship while waiting for one particular fruit. When Thatch finds the Dark-Dark Fruit, Teach kills him, takes it, and leaves the crew.",
+      "Later flashbacks identify him as Rocks D. Xebec's son and connect his family to Davy D. Jones. His long plans reach well beyond the small crew Luffy first meets on Jaya."
+    ],
+    "personality": [
+      "Teach can be patient for years, then take a huge risk in a moment. He speaks openly about dreams and fate while looking for an opening that someone else has missed.",
+      "He also panics when an attack hurts or a plan goes wrong. His fear does not stop him from returning to a fight if the prize is worth it."
+    ],
+    "combat": [
+      "The Dark-Dark Fruit pulls people and objects toward Teach. Direct contact lets him stop another person's Devil Fruit power, but he cannot let attacks pass harmlessly through him like most Logia users.",
+      "At Marineford, he takes Whitebeard's Tremor-Tremor power as well. He can then make earthquakes and shock waves. How his body survives two fruits remains unexplained."
+    ],
+    "storyTitle": "Jaya and Ace’s capture",
+    "story": [
+      "Teach meets Luffy in Mock Town, where they argue over food and agree that dreams do not end. Once he learns Luffy's bounty, he tries to catch him for a Warlord position, but the Knock Up Stream carries the Straw Hats out of reach.",
+      "Ace finds him on Banaro Island. Teach reveals his darkness power and defeats him. Handing Ace to the Marines gives Teach the Warlord title and sets the war at Marineford in motion."
+    ],
+    "relationships": [
+      {
+        "name": "Whitebeard",
+        "text": "Teach grows up in his crew, then breaks its strongest rule by killing a crewmate. He later helps kill Whitebeard and takes his power."
+      },
+      {
+        "name": "Ace",
+        "text": "Ace hunts him for Thatch’s murder. Teach turns that fight into a route toward his own goals."
+      },
+      {
+        "name": "Luffy",
+        "text": "They share a belief in dreams but take very different paths. Teach repeatedly targets people important to Luffy."
+      },
+      {
+        "name": "His captains",
+        "text": "He brings together dangerous people whose personal aims can fit his plans. Loyalty is often tied to what each of them can gain."
+      }
+    ],
+    "details": [
+      "He names his flagship the Saber of Xebec.",
+      "His darkness fruit still leaves him vulnerable to physical pain.",
+      "He hunts Devil Fruit powers rather than simply collecting territory."
+    ],
+    "birthday": "August 3rd",
+    "height": "344 cm (11'3\") (debut, after timeskip)",
+    "origin": "Grand Line (Shade Port)",
+    "laterStory": [
+      {
+        "title": "Impel Down and Marineford",
+        "paragraphs": [
+          "Teach uses his Warlord access to enter Impel Down and recruit prisoners from Level 6. Magellan nearly kills the crew, but Shiryu saves them with an antidote.",
+          "At Marineford, Teach and his men attack the wounded Whitebeard. After Whitebeard dies, Teach emerges from beneath a cloth with the Tremor-Tremor power. He abandons the Warlord title and declares his arrival as a major force."
+        ]
+      },
+      {
+        "title": "An Emperor on Hachinosu",
+        "paragraphs": [
+          "Teach defeats the surviving Whitebeard Pirates in the Payback War and takes much of their territory. He also takes Hachinosu after the Rocky Port Incident and recruits Kuzan as his tenth Titanic Captain.",
+          "His crew hunts useful powers and Road Poneglyph copies. Burgess fails to take Luffy's power at Dressrosa, but the crew later destroys the Revolutionaries' former base at Baltigo."
+        ]
+      },
+      {
+        "title": "Amazon Lily, Winner Island, and the final saga",
+        "paragraphs": [
+          "Teach attacks Amazon Lily for Hancock's power, but Rayleigh forces a stand-off. He leaves with Koby as a prisoner. At Winner Island, he defeats Law's crew and takes their Road Poneglyph copies; Bepo manages to escape with Law.",
+          "While Teach is away, Garp's rescue party frees Koby and other prisoners from Hachinosu. Garp is captured in their place. Teach also gains Pudding, whose potential ability to read Poneglyphs interests him, and accepts information from Caribou. His plans remain active as the Elbaph events unfold."
+        ]
+      }
+    ],
+    "seoName": "Blackbeard (Marshall D. Teach)",
+    "additionalFruits": [
+      {
+        "fruitId": "93620d09-4531-4026-b7a9-40aa4bac80f1",
+        "fruitName": "Tremor-Tremor Fruit",
+        "fruitType": "Paramecia",
+        "fruitRomanizedName": "Gura Gura no Mi"
+      }
+    ]
+  },
+  {
+    "slug": "donquixote-doflamingo",
+    "name": "Donquixote Doflamingo",
+    "seoDescription": "Doflamingo uses the String-String Fruit and rules Dressrosa through fear. Read about Corazon, Law, the SMILE trade, and his defeat by Luffy.",
+    "alias": "Heavenly Demon · Joker",
+    "group": "Other pirates",
+    "role": "Warlord and Dressrosa’s king",
+    "debutArc": "Jaya",
+    "fruitId": "3e6cecd7-2a21-4429-a0ea-472655935312",
+    "fruitName": "String-String Fruit",
+    "fruitType": "Paramecia",
+    "fruitRomanizedName": "Ito Ito no Mi",
+    "about": "Doflamingo rules Dressrosa and trades weapons under the name Joker. His strings control bodies, but fear and hidden deals give him a much wider reach.",
+    "source": "https://onepiece.fandom.com/wiki/Donquixote_Doflamingo",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/3e6cecd7-2a21-4429-a0ea-472655935312.webp",
+    "japaneseName": "ドンキホーテ・ドフラミンゴ",
+    "romanizedName": "Donkihōte Dofuramingo",
+    "firstAppearance": "Chapter 233; Episode 151",
+    "background": [
+      "Doflamingo is born a Celestial Dragon. His father gives up that status so the family can live among ordinary people, but people who suffered under the nobles turn on them.",
+      "After his mother's death, Doflamingo kills his father and tries to reclaim his old position. The nobles reject him. Trebol and the future Donquixote officers help him build a criminal family instead."
+    ],
+    "personality": [
+      "He smiles through threats and treats people as pieces he can move. He calls his officers family, yet expects others to die when his plans require it.",
+      "His contempt for the world grows from his lost privilege. He knows how much power the government hides behind its public claim to justice."
+    ],
+    "combat": [
+      "The String-String Fruit makes thin cutting threads, puppets, and strings that can control another person's body. Doflamingo can attach threads to clouds and use them to travel through the air.",
+      "His awakened power turns nearby objects into strings. The Birdcage traps Dressrosa inside a shrinking web, while all three types of Haki add to his strength."
+    ],
+    "storyTitle": "Jaya and the underworld",
+    "story": [
+      "Doflamingo attends the meeting called after Crocodile loses his Warlord position. He later visits Jaya and punishes Bellamy for losing to Luffy.",
+      "Behind that public role, he runs an underworld trade as Joker. He seizes Dressrosa by forcing King Riku to attack his own people, then presents himself as their rescuer. Sugar's power helps him erase victims from public memory."
+    ],
+    "relationships": [
+      {
+        "name": "Rosinante",
+        "text": "His younger brother works against him to save Law. Doflamingo kills him after discovering the betrayal."
+      },
+      {
+        "name": "Law",
+        "text": "A former child recruit who survives because of Rosinante. Law builds his later plans around bringing Doflamingo down."
+      },
+      {
+        "name": "Trebol and the officers",
+        "text": "They help raise Doflamingo into a crime boss and hold key parts of his kingdom."
+      },
+      {
+        "name": "Kaido and Caesar",
+        "text": "Caesar makes artificial fruits and Doflamingo supplies them to Kaido. Destroying that trade puts pressure on all three."
+      }
+    ],
+    "details": [
+      "Joker is his name in the criminal underworld.",
+      "He knows a secret connected to Mary Geoise’s national treasure.",
+      "His pink coat and flamingo name make him easy to recognize even in silhouette."
+    ],
+    "birthday": "October 23rd",
+    "height": "305 cm (10') (debut, after timeskip)",
+    "origin": "Red Line (Mary Geoise)",
+    "laterStory": [
+      {
+        "title": "Marineford and Punk Hazard",
+        "paragraphs": [
+          "At Marineford, Doflamingo fights on the government's side, then receives an order to kill Moria. Absalom helps Moria escape.",
+          "Law later demands that he give up the Warlord title or lose Caesar and the SMILE trade. Doflamingo uses his influence to publish a false resignation, setting a trap at Dressrosa."
+        ]
+      },
+      {
+        "title": "Dressrosa",
+        "paragraphs": [
+          "Law and Luffy expose the trade and break Doflamingo's hold on the country. He wounds Law, fights Luffy, and uses the Birdcage to threaten everyone who could reveal the truth.",
+          "Luffy defeats him with Gear 4. Fujitora lets the world see what happened instead of accepting another cover-up. Doflamingo loses his kingdom, his Warlord title, and his freedom."
+        ]
+      },
+      {
+        "title": "Impel Down",
+        "paragraphs": [
+          "Tsuru escorts him toward prison despite Jack’s attempt to free him. From Impel Down, Doflamingo follows the struggle for the throne of Pirate King. He later listens to Vegapunk’s warning about rising seas and discusses it with Magellan."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "edward-newgate",
+    "name": "Edward Newgate",
+    "seoDescription": "Whitebeard wielded the Tremor-Tremor Fruit and led a crew he called his family. Read about Sphinx, Ace, Roger, and his final battle at Marineford.",
+    "alias": "Whitebeard",
+    "group": "Other pirates",
+    "role": "Whitebeard Pirates captain",
+    "debutArc": "Arabasta",
+    "fruitId": "93620d09-4531-4026-b7a9-40aa4bac80f1",
+    "fruitName": "Tremor-Tremor Fruit",
+    "fruitType": "Paramecia",
+    "fruitRomanizedName": "Gura Gura no Mi",
+    "about": "Whitebeard is one of the great pirates of Roger’s age. He calls his crew his sons and values that family more than the treasure other captains chase.",
+    "source": "https://onepiece.fandom.com/wiki/Edward_Newgate",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/nonFruitCharacters/Edward-Newgate-Anime-Infobox.webp",
+    "japaneseName": "エドワード・二ューゲート",
+    "romanizedName": "Edowādo Nyūgēto",
+    "firstAppearance": "Chapter 159; Episode 95 (silhouette); Chapter 234; Episode 151 (full)",
+    "background": [
+      "Newgate grows up as an orphan on Sphinx, a poor island outside the World Government's protection. Even after becoming a famous pirate, he quietly sends money home to help its people.",
+      "He sails with Rocks before building his own crew. Unlike captains who want a kingdom or a hoard of gold, Whitebeard has wanted a family since he was young."
+    ],
+    "personality": [
+      "Whitebeard is proud and hard to intimidate. He can scold his sons, but he refuses to treat their lives as something he can throw away.",
+      "He gives people a home without demanding that they share his blood. That includes Ace, whose father was once his great rival."
+    ],
+    "combat": [
+      "The Tremor-Tremor Fruit creates earthquakes and shock waves in the air or sea. Whitebeard can cause enormous damage without striking a target directly.",
+      "He also fights with the naginata Murakumogiri and powerful Haki. By Marineford, age and illness limit him, and using his full power near his allies carries its own danger."
+    ],
+    "storyTitle": "Ace, Shanks, and the Whitebeard Pirates",
+    "story": [
+      "Whitebeard takes Ace into his crew after the young pirate repeatedly tries to defeat him. Ace eventually accepts him as a father and becomes his second division commander.",
+      "When Teach murders Thatch, Ace leaves to hunt him. Shanks visits Whitebeard to ask him to call Ace back, warning that Teach is more dangerous than he seems. Ace's capture turns that warning into a crisis."
+    ],
+    "relationships": [
+      {
+        "name": "Ace",
+        "text": "Whitebeard accepts him as a son without blaming him for Roger’s name. He brings his fleet to Marineford to save him."
+      },
+      {
+        "name": "Marco and the divisions",
+        "text": "His commanders protect the crew and the people under its flag. Marco later tries to hold the family together after his death."
+      },
+      {
+        "name": "Roger and Oden",
+        "text": "Roger is both rival and friend. Oden sails with Whitebeard before joining Roger’s final voyage."
+      },
+      {
+        "name": "Teach",
+        "text": "A former son whose murder of Thatch breaks the crew’s bond. Teach later steals Whitebeard’s fruit power."
+      }
+    ],
+    "details": [
+      "His back has no scars from running away.",
+      "He protects Fish-Man Island by declaring it his territory.",
+      "His first appearance is a silhouette during Arabasta; his full introduction comes in Jaya."
+    ],
+    "birthday": "April 6th",
+    "height": "666 cm (21'10\")",
+    "origin": "Grand Line (Sphinx)",
+    "laterStory": [
+      {
+        "title": "Marineford",
+        "paragraphs": [
+          "Whitebeard arrives with his fleet to rescue Ace. Squard is tricked into stabbing him, but Whitebeard forgives him rather than treating the betrayal as proof that their family is false.",
+          "Ace is freed, then killed while protecting Luffy. Whitebeard stays behind to cover his crew's retreat. Teach and his men deliver the final attack. Before dying, Whitebeard declares that the One Piece exists."
+        ]
+      },
+      {
+        "title": "Legacy",
+        "paragraphs": [
+          "Shanks arranges for Whitebeard and Ace to be buried together. Teach takes the Tremor-Tremor power and later defeats the remaining Whitebeard Pirates in the Payback War.",
+          "Marco returns to Sphinx as a doctor and continues protecting the home Whitebeard supported. Later flashbacks revisit Newgate's time with Rocks and Oden, adding to the life he led before his final war."
+        ]
+      }
+    ],
+    "seoName": "Whitebeard (Edward Newgate)"
+  },
+  {
+    "slug": "marco",
+    "name": "Marco",
+    "seoDescription": "Marco the Phoenix served as Whitebeard’s first division commander and doctor. Read about his fruit, Marineford, Sphinx, and his role in Wano.",
+    "alias": "Marco the Phoenix",
+    "group": "Other pirates",
+    "role": "First division commander and doctor",
+    "debutArc": "Jaya",
+    "fruitId": "74d84e97-88df-41eb-ae99-6ed20dfc15f1",
+    "fruitName": "Bird-Bird Fruit, Model: Phoenix",
+    "fruitType": "Mythical Zoan",
+    "fruitRomanizedName": "Tori Tori no Mi, Model: Phoenix",
+    "about": "Marco is Whitebeard’s first division commander and a doctor. His blue phoenix flames let him recover from injuries and help keep others alive.",
+    "source": "https://onepiece.fandom.com/wiki/Marco",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/74d84e97-88df-41eb-ae99-6ed20dfc15f1.webp",
+    "japaneseName": "ポーロ・マルコ",
+    "romanizedName": "Pōro Maruko",
+    "firstAppearance": "Chapter 234; Episode 151",
+    "background": [
+      "Marco joins Whitebeard's crew as an apprentice after his father's death. Later flashbacks reveal his full name as Polo Marco and identify his father as Polo Gram, a former partner of Whitebeard.",
+      "He grows up alongside a crew that treats one another as family. By the time Ace joins, Marco is one of Whitebeard's most trusted commanders."
+    ],
+    "personality": [
+      "Marco usually stays calm while other people argue. He gives direct advice, notices when someone needs help, and can keep working while a battle turns against him.",
+      "He is loyal to Whitebeard's memory without expecting the next generation to live under it. After Wano, he is ready to let younger pirates carry the future."
+    ],
+    "combat": [
+      "His Mythical Zoan fruit lets him become a phoenix or transform parts of his body. Blue flames heal his injuries and can help others, although that support has limits and uses stamina.",
+      "He combines flight, kicks, and Haki in close combat. Seastone can stop his fruit's protection, leaving him vulnerable despite his ability to recover."
+    ],
+    "storyTitle": "Whitebeard’s crew",
+    "story": [
+      "Marco is aboard the Moby Dick when the Marines call a meeting over Crocodile's replacement. When Shanks later visits, Marco warns weaker crewmates to stay back from his Haki.",
+      "Shanks asks him to join the Red Hair Pirates. Marco refuses. His place is still with Whitebeard and the family he grew up in."
+    ],
+    "relationships": [
+      {
+        "name": "Whitebeard",
+        "text": "His captain and father figure. Marco continues protecting Sphinx after Whitebeard’s death."
+      },
+      {
+        "name": "Ace",
+        "text": "A fellow commander whose rescue draws the crew to Marineford. Marco tries to save him and later protects Luffy."
+      },
+      {
+        "name": "Luffy and the alliance",
+        "text": "Marco backs Luffy at Marineford and joins the fight in Wano without asking for authority over its younger fighters."
+      }
+    ],
+    "details": [
+      "He often ends sentences with the sound “yoi.”",
+      "His flames are mainly for recovery rather than ordinary burning.",
+      "He works as a doctor on Sphinx after the Whitebeard Pirates break apart."
+    ],
+    "birthday": "October 5th",
+    "height": "203 cm (6'8\")",
+    "origin": "Grand Line",
+    "laterStory": [
+      {
+        "title": "Marineford and the Payback War",
+        "paragraphs": [
+          "Marco fights the admirals while trying to protect Whitebeard and reach Ace. Kizaru wounds him after a moment of distraction and seastone restraints stop his recovery. When Ace dies, Marco helps cover Luffy's escape.",
+          "He leads the remaining crew against Teach in the Payback War. They lose, and the Whitebeard Pirates separate. Marco settles on Sphinx to care for its people."
+        ]
+      },
+      {
+        "title": "Wano and Sphinx",
+        "paragraphs": [
+          "Marco comes to Wano with Nekomamushi and stops Big Mom's ship from reaching the raid. On Onigashima, he helps control the Ice Oni outbreak and holds off King and Queen so the alliance can keep fighting.",
+          "After the battle, he pays his respects to Izo and travels home with Shanks. On Sphinx, he learns that Weevil protected the village from Marines and was then captured by Ryokugyu. Marco returns to his work as the island's doctor."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "jozu",
+    "name": "Jozu",
+    "seoDescription": "Diamond Jozu is Whitebeard’s third division commander. Read about his Twinkle-Twinkle Fruit, fight at Marineford, and the crew’s later defeat.",
+    "alias": "Diamond Jozu",
+    "group": "Other pirates",
+    "role": "Third division commander",
+    "debutArc": "Jaya",
+    "fruitId": "5f07dd73-36ad-40f5-b38b-488d55a53908",
+    "fruitName": "Twinkle-Twinkle Fruit",
+    "fruitType": "Paramecia",
+    "fruitRomanizedName": "Kira Kira no Mi",
+    "about": "Jozu is Whitebeard’s third division commander. He can turn his body into diamond and often puts that defense between his family and an incoming attack.",
+    "source": "https://onepiece.fandom.com/wiki/Jozu",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/5f07dd73-36ad-40f5-b38b-488d55a53908.webp",
+    "japaneseName": "ジョズ",
+    "romanizedName": "Jozu",
+    "firstAppearance": "Chapter 234; Episode 151",
+    "background": [
+      "Jozu has sailed with Whitebeard for decades. He is already on the crew when Oden joins and later leaves to travel with Roger.",
+      "He becomes the third division commander, one of the officers trusted to defend the Moby Dick and its crew."
+    ],
+    "personality": [
+      "Jozu is quiet and direct. He usually shows concern through action, stepping in front of an attack rather than talking about loyalty."
+    ],
+    "combat": [
+      "The Twinkle-Twinkle Fruit turns parts of his body into diamond. Combined with his strength and Haki, it makes him a dangerous charging fighter as well as a shield.",
+      "That defense does not protect him from every power. Kuzan freezes him after Jozu is distracted during Marineford."
+    ],
+    "storyTitle": "A commander on the Moby Dick",
+    "story": [
+      "Jozu stands with Whitebeard's crew during its early appearances. When Shanks visits, he recognizes how dangerous the Emperor's presence can be for less experienced pirates.",
+      "He also objects when Ace leaves to chase Teach. The crew knows Teach has broken their family apart, but bringing Ace back safely will soon matter more than revenge."
+    ],
+    "relationships": [
+      {
+        "name": "Whitebeard",
+        "text": "His captain for many years. Jozu repeatedly shields him and the crew during the war."
+      },
+      {
+        "name": "Marco and Ace",
+        "text": "His fellow commanders. Concern for them can pull his attention away from his own opponent."
+      }
+    ],
+    "details": [
+      "He blocks a flying slash from Mihawk at Marineford.",
+      "He lifts a huge block of ice and throws it toward the Marines.",
+      "His diamond power belongs to the Paramecia class."
+    ],
+    "birthday": "November 11th",
+    "height": "503 cm (16'6\")",
+    "origin": "West Blue",
+    "laterStory": [
+      {
+        "title": "Marineford and the Payback War",
+        "paragraphs": [
+          "Jozu fights Crocodile and Kuzan at Marineford. When he looks away after Marco is hurt, Kuzan freezes him. Jozu falls and loses an arm, though his crew gets him away alive.",
+          "He survives the war and is later among the remaining Whitebeard Pirates defeated by Teach in the Payback War. The manga has not given him another major role since the crew dispersed."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "sengoku",
+    "name": "Sengoku",
+    "seoDescription": "Sengoku led the Marines at Marineford and wields the Human-Human Fruit, Model: Buddha. Read about Rosinante, Law, and his life after retirement.",
+    "alias": "Sengoku the Buddha",
+    "group": "Marines",
+    "role": "Fleet Admiral",
+    "debutArc": "Jaya",
+    "fruitId": "58056cae-2074-4f51-b3d9-2f0183650396",
+    "fruitName": "Human-Human Fruit, Model: Buddha",
+    "fruitType": "Mythical Zoan",
+    "fruitRomanizedName": "Hito Hito no Mi, Model: Daibutsu",
+    "about": "Sengoku leads the Marines during the hunt for Ace. He is a veteran of Roger’s age, but his bond with Rosinante shows a more personal side to his idea of justice.",
+    "source": "https://onepiece.fandom.com/wiki/Sengoku",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/58056cae-2074-4f51-b3d9-2f0183650396.webp",
+    "japaneseName": "センゴク",
+    "romanizedName": "Sengoku",
+    "firstAppearance": "Chapter 234; Episode 151",
+    "background": [
+      "Sengoku rises through the Marines alongside Garp and Tsuru. He fights pirates from Roger's generation and eventually takes over from Kong as Fleet Admiral.",
+      "He also takes in Donquixote Rosinante, who becomes a Marine working inside his brother's criminal crew. Sengoku comes to care for him as a son."
+    ],
+    "personality": [
+      "Sengoku takes order and public safety seriously. He can approve harsh actions, but he also becomes angry when the government hides dangers simply to protect its image.",
+      "Retirement makes him less guarded. He jokes more openly with Garp and Sakazuki, while his grief over Rosinante never really leaves him."
+    ],
+    "combat": [
+      "His Mythical Zoan fruit lets him become a huge golden Buddha. In that form, he sends powerful shock waves from his hands.",
+      "He is also an experienced commander and Haki user. At Marineford, his plans matter as much as his own attacks."
+    ],
+    "storyTitle": "Leading the Marines",
+    "story": [
+      "Sengoku chairs the meeting called after Crocodile's defeat. Doflamingo's behavior and Lafitte's proposal for Blackbeard show how little control the Marines have over their supposed pirate allies.",
+      "After Enies Lobby falls, Sengoku learns that Luffy is Garp's grandson. He is furious that Garp lets family matters interfere with capturing a pirate who has openly challenged the government."
+    ],
+    "relationships": [
+      {
+        "name": "Garp and Tsuru",
+        "text": "Longtime colleagues who can challenge him directly. Their shared history goes back well before Luffy’s voyage."
+      },
+      {
+        "name": "Rosinante",
+        "text": "His adopted son and undercover agent. His death is one of Sengoku’s deepest personal losses."
+      },
+      {
+        "name": "Law",
+        "text": "Rosinante’s rescue of Law connects them. Sengoku later tells Law that he does not need a reason to deserve that love."
+      }
+    ],
+    "details": [
+      "He often has a pet goat near him.",
+      "His favorite snack is rice crackers.",
+      "After leaving the top job, he stays with the Marines as Inspector General."
+    ],
+    "birthday": "May 9th",
+    "height": "278 cm (9'1\")",
+    "origin": "South Blue",
+    "laterStory": [
+      {
+        "title": "Marineford",
+        "paragraphs": [
+          "Sengoku organizes Ace's execution and reveals that Roger is Ace's father. He uses the battle to draw Whitebeard into a trap, then fights when the rescue reaches the execution platform.",
+          "After Whitebeard dies, he attacks Teach and his crew. Shanks's arrival gives him a chance to end the fighting. Sengoku accepts responsibility for stopping the war and tending to the wounded."
+        ]
+      },
+      {
+        "title": "Retirement and later events",
+        "paragraphs": [
+          "Sengoku resigns and recommends Kuzan as his replacement, but Sakazuki eventually wins the position. At Dressrosa, Sengoku speaks privately with Law about Rosinante and tells him to live freely.",
+          "He later explains the history of Rocks and God Valley to the Marines. Cross Guild's bounties on Marines worry him, as does Garp's trip to Hachinosu. He listens to Vegapunk's broadcast aboard Tsuru's ship."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "tsuru",
+    "name": "Tsuru",
+    "seoDescription": "Tsuru is a veteran Marine Vice Admiral with the Wash-Wash Fruit. Read about her pursuit of Doflamingo, Marineford, and her role after Dressrosa.",
+    "alias": "Great Staff Officer",
+    "group": "Marines",
+    "role": "Vice Admiral",
+    "debutArc": "Jaya",
+    "fruitId": "48dfcd51-08fd-45ea-b5d7-33912aac00bd",
+    "fruitName": "Wash-Wash Fruit",
+    "fruitType": "Paramecia",
+    "fruitRomanizedName": "Woshu Woshu no Mi",
+    "about": "Tsuru is a Marine strategist who has served alongside Garp and Sengoku for decades. Even Doflamingo takes her pursuit seriously.",
+    "source": "https://onepiece.fandom.com/wiki/Tsuru",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/48dfcd51-08fd-45ea-b5d7-33912aac00bd.webp",
+    "japaneseName": "つる",
+    "romanizedName": "Tsuru",
+    "firstAppearance": "Chapter 234; Episode 151",
+    "background": [
+      "Tsuru joins the Marines in the same generation as Garp and Sengoku. She builds a reputation for reading people and making plans rather than relying only on force.",
+      "During Doflamingo's early career, she repeatedly hunts his crew through the North Blue. His fear of being caught by her outlasts those early chases."
+    ],
+    "personality": [
+      "Tsuru is calm enough to tell powerful pirates off without raising her voice. She does not let younger Marines treat her as someone too old to stand on the front line.",
+      "She can be blunt with people she knows well. Her patience does not mean she accepts their excuses."
+    ],
+    "combat": [
+      "The Wash-Wash Fruit lets her wash and flatten people like laundry. She can hang opponents out to dry and weaken the evil in their hearts.",
+      "She combines that power with long experience as an officer. Her role often involves judging an enemy's motives and keeping an operation under control."
+    ],
+    "storyTitle": "The Warlord meeting",
+    "story": [
+      "Tsuru attends the meeting held after Crocodile's defeat. When Doflamingo makes Marines fight one another with his strings, she recognizes what he is doing and tells him to stop.",
+      "She is also quick to recognize Lafitte when he enters to nominate Teach. The meeting places her among the officers trying to manage the unstable Warlord system."
+    ],
+    "relationships": [
+      {
+        "name": "Garp and Sengoku",
+        "text": "Friends and colleagues from her early Marine career. She is comfortable refusing Garp when his requests sound likely to end badly."
+      },
+      {
+        "name": "Doflamingo",
+        "text": "A pirate she pursues for years. After Dressrosa, she is finally the officer guarding him as a prisoner."
+      },
+      {
+        "name": "Kujaku",
+        "text": "Her granddaughter follows her into the Marines and joins SWORD."
+      }
+    ],
+    "details": [
+      "Her justice is described as Cleansing Justice.",
+      "She refuses to lend Garp a ship because he keeps breaking them.",
+      "Doflamingo calls her Tsuru-chan despite their long history as enemies."
+    ],
+    "birthday": "March 26th",
+    "height": "204 cm (6’8”)",
+    "origin": "North Blue",
+    "laterStory": [
+      {
+        "title": "Marineford and Dressrosa",
+        "paragraphs": [
+          "Tsuru fights at Marineford and uses her power on the invading pirates. After Doflamingo falls in Dressrosa, she arrives with Sengoku to help take charge.",
+          "She guards Doflamingo during the voyage to Impel Down and rejects his attempts to talk around his defeat. Jack attacks the escort to free him, but the convoy holds him."
+        ]
+      },
+      {
+        "title": "Cross Guild and Egghead",
+        "paragraphs": [
+          "Tsuru worries with Sengoku about civilians turning against Marines for Cross Guild rewards. Hina tells them that Garp and SWORD have gone to rescue Koby. Later, Tsuru and Sengoku listen to Vegapunk’s worldwide broadcast at sea."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "foxy",
+    "name": "Foxy",
+    "seoDescription": "Foxy uses the Slow-Slow Fruit in Davy Back Fights. Read about his contest with Luffy, his loyal crew, and his later appearance during Egghead.",
+    "alias": "Silver Fox",
+    "group": "Other pirates",
+    "role": "Foxy Pirates captain",
+    "debutArc": "Long Ring Long Land",
+    "fruitId": "36bf8750-7186-48b0-92e2-fccf726aa1a4",
+    "fruitName": "Slow-Slow Fruit",
+    "fruitType": "Paramecia",
+    "fruitRomanizedName": "Noro Noro no Mi",
+    "about": "Foxy wins crewmates through Davy Back Fights. His games look silly, but he uses traps and his Slow-Slow Fruit to make losing costly.",
+    "source": "https://onepiece.fandom.com/wiki/Foxy",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/36bf8750-7186-48b0-92e2-fccf726aa1a4.webp",
+    "japaneseName": "フォクシー",
+    "romanizedName": "Fokushī",
+    "firstAppearance": "Chapter 305; Episode 207",
+    "background": [
+      "Foxy builds his crew by winning Davy Back Fights. The winner can take people from another crew or claim its flag. He travels aboard the Sexy Foxy with Porche and Hamburg.",
+      "His crew prepares traps and machines before a match. Their friendly performance gives challengers little warning of how far they will go to win."
+    ],
+    "personality": [
+      "Foxy is easy to upset when someone insults his looks. His crew knows how to cheer him back up. He enjoys their approval and works hard to keep winning, though he rarely does it fairly."
+    ],
+    "combat": [
+      "His beams slow a target for thirty seconds. Impacts delivered during that time land together when the effect ends.",
+      "The beams can bounce off mirrors. Foxy combines them with disguises, machines, and traps to keep an opponent from fighting back."
+    ],
+    "storyTitle": "Long Ring Long Land",
+    "story": [
+      "Foxy challenges the Straw Hats and briefly takes Chopper into his crew. The Straw Hats have to win their own people back through games that Foxy's side keeps bending.",
+      "Luffy faces him aboard the Sexy Foxy. A mirror reflects a slowing beam and helps Luffy win. He takes Foxy's flag and paints a replacement so the rival crew can still sail."
+    ],
+    "relationships": [
+      {
+        "name": "Porche and Hamburg",
+        "text": "His closest helpers set up tricks and cheer him on. They remain with him in his later manga appearance."
+      },
+      {
+        "name": "Luffy",
+        "text": "Luffy takes the games seriously because his friends are at stake. Foxy keeps wanting a rematch."
+      }
+    ],
+    "details": [
+      "His signature hand pose is part of firing his beam.",
+      "Luffy’s replacement pirate flag leaves the crew deeply unhappy.",
+      "The anime adds more games than the manga."
+    ],
+    "birthday": "April 4th",
+    "height": "180 cm (5'11\")",
+    "origin": "South Blue",
+    "laterStory": [
+      {
+        "title": "Anime-only voyages",
+        "paragraphs": [
+          "The anime brings Foxy back after the main contest and later at Spa Island. Those extra attempts to trick the Straw Hats are separate from his manga history."
+        ]
+      },
+      {
+        "title": "Egghead",
+        "paragraphs": [
+          "Foxy, Porche, and Hamburg reappear aboard a small boat while listening to Vegapunk’s broadcast. They doubt his message. The scene does not explain what happened to the rest of the crew."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "kuzan",
+    "name": "Kuzan",
+    "seoDescription": "Kuzan, once Admiral Aokiji, wields the Ice-Ice Fruit. Read about Ohara, his duel with Sakazuki, and his later place among Blackbeard’s captains.",
+    "alias": "Aokiji",
+    "group": "Marines",
+    "role": "Admiral",
+    "debutArc": "Long Ring Long Land",
+    "fruitId": "34d9afbd-a50a-4879-9422-401c7735bf5b",
+    "fruitName": "Ice-Ice Fruit",
+    "fruitType": "Logia",
+    "fruitRomanizedName": "Hie Hie no Mi",
+    "about": "Kuzan is the admiral the Straw Hats first know as Aokiji. His relaxed manner hides enormous strength and doubts about the government he serves.",
+    "source": "https://onepiece.fandom.com/wiki/Kuzan",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/34d9afbd-a50a-4879-9422-401c7735bf5b.webp",
+    "japaneseName": "クザン",
+    "romanizedName": "Kuzan",
+    "firstAppearance": "Chapter 303; Episode 225",
+    "background": [
+      "Kuzan trains under Garp and rises through the Marines. Garp makes him practice hitting battleships without Haki or a Devil Fruit, building strength beneath his ice power.",
+      "As a Vice Admiral, he takes part in Ohara's destruction. He freezes Saul but lets Robin escape. The gap between Marine orders and what he thinks is right stays with him."
+    ],
+    "personality": [
+      "Kuzan often seems sleepy or unwilling to make an effort. He still notices details and acts fast when he decides something matters.",
+      "He follows a looser idea of justice than Sakazuki. That does not make him harmless, and his later choices put him against people he once respected."
+    ],
+    "combat": [
+      "The Ice-Ice Fruit lets him create ice and turn his body into it. He freezes stretches of sea, forms weapons, and traps people before they react.",
+      "He also has powerful Haki. His duel with Sakazuki leaves him scarred and costs him a leg, which he replaces with ice."
+    ],
+    "storyTitle": "Long Ring Long Land and Water 7",
+    "story": [
+      "Kuzan helps Tonjit cross the sea, then confronts the Straw Hats over Robin. He freezes her and defeats Luffy, showing the crew how far they still have to go.",
+      "He gives Spandam access to the Buster Call later used at Enies Lobby. After Robin returns to the crew, Kuzan speaks to her privately in Water 7. He accepts that she has found people she wants to stay with."
+    ],
+    "relationships": [
+      {
+        "name": "Garp",
+        "text": "His mentor, who trains him and trusts him. They later fight on opposite sides at Hachinosu."
+      },
+      {
+        "name": "Robin and Saul",
+        "text": "His choices at Ohara shape both their lives. Robin’s survival keeps forcing him to reconsider that day."
+      },
+      {
+        "name": "Sakazuki and Teach",
+        "text": "He leaves the Marines rather than serve under Sakazuki. Teach later offers him a place where their personal aims might overlap."
+      }
+    ],
+    "details": [
+      "He crosses the sea on a bicycle by freezing a path.",
+      "Aokiji means Blue Pheasant.",
+      "His duel with Sakazuki permanently changes Punk Hazard’s weather."
+    ],
+    "birthday": "September 21st",
+    "height": "298 cm (9'9¼\")",
+    "origin": "South Blue (Vespa Kingdom territory)",
+    "laterStory": [
+      {
+        "title": "Marineford and leaving the Marines",
+        "paragraphs": [
+          "Kuzan fights Whitebeard's forces and freezes the bay at Marineford. After Sengoku resigns, he fights Sakazuki on Punk Hazard for ten days over the Fleet Admiral position.",
+          "He loses and leaves the Marines. At Punk Hazard, he later saves Smoker from Doflamingo and asks him to warn Sakazuki about the wider danger."
+        ]
+      },
+      {
+        "title": "Blackbeard and Hachinosu",
+        "paragraphs": [
+          "Kuzan meets Teach's crew after leaving the Marines. A tense encounter turns into drinks and an offer to join. He becomes the tenth Titanic Captain and helps Van Augur kidnap Pudding.",
+          "When Garp attacks Hachinosu to rescue Koby, Kuzan fights his old mentor. Garp helps the younger Marines escape but is left wounded and frozen. Teach's crew keeps him as a prisoner. Kuzan's full reasons for joining remain unresolved."
+        ]
+      }
+    ],
+    "seoName": "Kuzan (Aokiji)"
+  },
+  {
+    "slug": "rob-lucci",
+    "name": "Rob Lucci",
+    "seoDescription": "Rob Lucci is a Cipher Pol assassin with the Cat-Cat Fruit, Model: Leopard. Read about Water 7, his fight with Luffy, CP0, and Egghead.",
+    "alias": "Massacre Weapon",
+    "group": "World Government",
+    "role": "CP9 assassin",
+    "debutArc": "Water 7",
+    "fruitId": "e334692a-8ae3-449c-a61e-df45b8876e38",
+    "fruitName": "Cat-Cat Fruit Leopard Model",
+    "fruitType": "Zoan",
+    "fruitRomanizedName": "Neko Neko no Mi, Model: Leopard",
+    "about": "Lucci spends years posing as a quiet shipwright in Water 7. He is really CP9’s strongest assassin, using government authority to justify his love of violence.",
+    "source": "https://onepiece.fandom.com/wiki/Rob_Lucci",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/e334692a-8ae3-449c-a61e-df45b8876e38.webp",
+    "japaneseName": "ロブ・ルッチ",
+    "romanizedName": "Robu Rutchi",
+    "firstAppearance": "Chapter 323; Episode 230",
+    "background": [
+      "Lucci is trained for government service as a child. At thirteen, he kills hostages during a mission rather than accept that their capture should limit his attack.",
+      "He later infiltrates Galley-La with Kaku and Kalifa while Blueno runs a nearby bar. Their target is Pluton's blueprints and the people connected to Tom."
+    ],
+    "personality": [
+      "Lucci is patient enough to maintain a false life for years. In Water 7, he even speaks through his pigeon Hattori to keep up his quiet image.",
+      "Government service gives him permission to kill. Even so, his concern for injured teammates shows that he is not indifferent to every person around him."
+    ],
+    "combat": [
+      "His leopard Zoan adds speed, claws, and strength to the Six Powers. Shigan, Rankyaku, and Rokuogan make him dangerous at close range and at a distance.",
+      "By Egghead, he has awakened his fruit and uses Haki. That still does not make him equal to Luffy's later power."
+    ],
+    "storyTitle": "Water 7 and Enies Lobby",
+    "story": [
+      "Lucci's team reveals itself during the attack on Iceburg and takes Robin and Franky to Enies Lobby. Lucci guards Spandam's escape route while Luffy follows.",
+      "Their fight pushes Luffy through Gear 2 and Gear 3. Lucci badly wounds him with Rokuogan, but Luffy stays standing long enough to finish the fight. Robin escapes with the crew while CP9 is left in the ruins."
+    ],
+    "relationships": [
+      {
+        "name": "Kaku and CP9",
+        "text": "They survive Enies Lobby together and pay for Lucci’s medical care. He later asks an Elder to spare Kaku."
+      },
+      {
+        "name": "Hattori",
+        "text": "His pigeon stays with him through his undercover work and his later missions."
+      },
+      {
+        "name": "Luffy",
+        "text": "Their Enies Lobby fight becomes one of Luffy’s hardest victories. Their rematch shows how much both have changed."
+      }
+    ],
+    "details": [
+      "He uses ventriloquism while disguised as a shipwright.",
+      "The scars on his back form the World Government symbol.",
+      "His awakened leopard form has a dark cloud-like ring."
+    ],
+    "birthday": "June 2nd",
+    "height": "212 cm (6'11\")",
+    "origin": "Grand Line (Guanhao)",
+    "laterStory": [
+      {
+        "title": "CP9’s Independent Report and CP0",
+        "paragraphs": [
+          "Blueno gets the surviving agents away from Enies Lobby. They perform jobs and street acts to pay for Lucci's treatment, protect a town from pirates, and defeat Marines sent to arrest them.",
+          "After further training and government work, the former CP9 agents return as CP0. Lucci works in Dressrosa and later protects the Celestial Dragons during the Levely."
+        ]
+      },
+      {
+        "title": "Egghead",
+        "paragraphs": [
+          "Lucci arrives with Kaku and Stussy to kill Vegapunk. Luffy defeats him in their rematch. Stussy reveals her own hidden allegiance and puts both agents to sleep.",
+          "When the Seraphim attack, Lucci briefly works with Luffy before turning on the Straw Hats again. Zoro defeats him and Jinbe helps end the fight. Lucci gives Marcus Mars information about the escape but asks him to save Kaku. Afterward, Lucci claims he killed Stussy, though the scene does not show it happening."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "kaku",
+    "name": "Kaku",
+    "seoDescription": "Kaku is a Cipher Pol agent who fights with a giraffe Zoan, swords, and the Six Powers. Read about the Going Merry, Enies Lobby, and Egghead.",
+    "alias": "Mountain Wind",
+    "group": "World Government",
+    "role": "Galley-La shipwright and CP9 agent",
+    "debutArc": "Water 7",
+    "fruitId": "66399f13-ab58-43e0-ad8d-5793068b5e8b",
+    "fruitName": "Ox-Ox Fruit, Model: Giraffe",
+    "fruitType": "Zoan",
+    "fruitRomanizedName": "Ushi Ushi no Mi, Model: Giraffe",
+    "about": "Kaku is the shipwright who tells the Straw Hats that the Going Merry cannot be repaired. He is also a CP9 agent hiding years of training behind an easy smile.",
+    "source": "https://onepiece.fandom.com/wiki/Kaku",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/66399f13-ab58-43e0-ad8d-5793068b5e8b.webp",
+    "japaneseName": "カク",
+    "romanizedName": "Kaku",
+    "firstAppearance": "Chapter 323; Episode 230",
+    "background": [
+      "Kaku grows up training for Cipher Pol. He joins the team sent to Water 7 to steal Pluton's blueprints and takes work at Galley-La.",
+      "His shipwright skills are real. He inspects the Merry and tells Usopp that its keel is too damaged to keep sailing safely."
+    ],
+    "personality": [
+      "Kaku is more easygoing than Lucci and seems to enjoy parts of life in Water 7. He takes pride in doing a job well, even while living under cover.",
+      "He is still willing to betray people who trust him. In a fight, he adapts quickly, even when his new giraffe body surprises him."
+    ],
+    "combat": [
+      "He combines two swords with his legs in a four-sword style. His giraffe fruit adds reach and weight to Rankyaku cutting attacks.",
+      "Kaku invents tricks with his neck and body almost as soon as he eats the fruit. By Egghead, he has awakened it and added stronger Haki."
+    ],
+    "storyTitle": "Water 7 and Enies Lobby",
+    "story": [
+      "Kaku helps reveal CP9's mission and leaves Water 7 with Robin and Franky. Spandam gives him the giraffe fruit shortly before the Straw Hats arrive.",
+      "He guards one of the keys to Robin's handcuffs and fights Zoro. Their duel ends when Zoro uses Asura. Kaku accepts defeat and gives up his key."
+    ],
+    "relationships": [
+      {
+        "name": "Lucci",
+        "text": "A teammate through CP9 and CP0. Their partnership continues through the failed Egghead mission."
+      },
+      {
+        "name": "Zoro",
+        "text": "His main opponent at Enies Lobby. Both combine swordsmanship with unusual techniques."
+      },
+      {
+        "name": "Galley-La and Usopp",
+        "text": "His false role includes real work. His judgment of the Merry leaves a lasting mark on Usopp."
+      }
+    ],
+    "details": [
+      "He becomes a giraffe slide for children to raise money for Lucci.",
+      "He defends giraffes when Jabra laughs at his new form.",
+      "His nickname comes from leaping across Water 7."
+    ],
+    "birthday": "August 7th",
+    "height": "193 cm (6'4\")",
+    "origin": "East Blue",
+    "laterStory": [
+      {
+        "title": "CP0",
+        "paragraphs": [
+          "Kaku escapes with CP9, helps pay for Lucci’s treatment, and defeats their pursuers. He later returns as CP0, works in Dressrosa, and attends the Levely."
+        ]
+      },
+      {
+        "title": "Egghead",
+        "paragraphs": [
+          "Kaku arrives with Lucci and Stussy and shows his awakened form. Stussy betrays them and puts him to sleep. He later fights beside Zoro when the Seraphim turn on both groups.",
+          "After being trapped in a seastone-coated bubble, he is freed by Stussy. He refuses her offer of friendship but warns her to leave before Lucci finds her. He survives and reunites with Lucci."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "blueno",
+    "name": "Blueno",
+    "seoDescription": "Blueno is a Cipher Pol agent with the Door-Door Fruit. Read about his Water 7 cover, Luffy’s first Gear 2 fight, and the escape of CP9.",
+    "alias": "Cipher Pol No. 9",
+    "group": "World Government",
+    "role": "Bartender and CP9 agent",
+    "debutArc": "Water 7",
+    "fruitId": "2d8d7116-a89f-4cbf-9893-6e1156045a7e",
+    "fruitName": "Door-Door Fruit",
+    "fruitType": "Paramecia",
+    "fruitRomanizedName": "Doa Doa no Mi",
+    "about": "Blueno runs a Water 7 bar while working under cover for CP9. His Door-Door Fruit gives the team a way through walls, locked rooms, and the air itself.",
+    "source": "https://onepiece.fandom.com/wiki/Blueno",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/2d8d7116-a89f-4cbf-9893-6e1156045a7e.webp",
+    "japaneseName": "ブルーノ",
+    "romanizedName": "Burūno",
+    "firstAppearance": "Chapter 325; Episode 230",
+    "background": [
+      "Blueno trains with CP9 before taking an assignment in Water 7. His bar lets him blend into the city while Lucci, Kaku, and Kalifa work closer to Iceburg.",
+      "His power moves the team through obstacles without an ordinary entrance. The same ability later saves his injured colleagues."
+    ],
+    "personality": [
+      "Blueno is quiet and focused on the mission. He trusts CP9's training and initially thinks a pirate like Luffy cannot overcome it. When his superiors abandon the team, he stays loyal to the other agents."
+    ],
+    "combat": [
+      "The Door-Door Fruit opens doors in solid surfaces and on people's bodies. Air Door leads into a separate space that Blueno uses to move unseen.",
+      "He also uses the Six Powers. Iron Body resists ordinary attacks, but Luffy's increased strength overcomes it."
+    ],
+    "storyTitle": "Water 7 and Enies Lobby",
+    "story": [
+      "Blueno takes part in the attack on Iceburg and helps take Robin and Franky from Water 7. He fights Sanji during the Sea Train pursuit.",
+      "Luffy confronts him on the courthouse roof at Enies Lobby. He uses Gear 2 for the first time and defeats Blueno before declaring war on the government."
+    ],
+    "relationships": [
+      {
+        "name": "The CP9 agents",
+        "text": "His Air Door gets them out of the Buster Call alive. They stay together while being hunted."
+      },
+      {
+        "name": "Luffy",
+        "text": "Blueno is the first opponent to face Gear 2. The fight ends his confidence in CP9’s superiority."
+      }
+    ],
+    "details": [
+      "The horns on his head are part of his hairstyle.",
+      "His fruit can open a door in another person’s face.",
+      "Air Door works for rescue as well as infiltration."
+    ],
+    "birthday": "April 20th",
+    "height": "258 cm (8'5½\")",
+    "origin": "North Blue",
+    "laterStory": [
+      {
+        "title": "Escape and CP0",
+        "paragraphs": [
+          "Blueno gets CP9 away from the Buster Call. They raise money for Lucci's treatment and defeat Marines sent to arrest them.",
+          "He eventually returns as CP0. During the Levely events, he is among the agents in Mary Geoise when Vivi is held captive. Wapol's sudden arrival gives her a chance to escape."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "kalifa",
+    "name": "Kalifa",
+    "seoDescription": "Kalifa is Iceburg’s former secretary and a Cipher Pol agent with the Bubble-Bubble Fruit. Read about her fight with Nami and later role in CP0.",
+    "alias": "Iceburg’s secretary",
+    "group": "World Government",
+    "role": "Secretary and CP9 agent",
+    "debutArc": "Water 7",
+    "fruitId": "4a4af37d-bd12-4366-9f51-a4cfb7cef101",
+    "fruitName": "Bubble-Bubble Fruit",
+    "fruitType": "Paramecia",
+    "fruitRomanizedName": "Awa Awa no Mi",
+    "about": "Kalifa manages Iceburg’s work while secretly helping CP9 hunt Pluton’s blueprints. Her Bubble-Bubble Fruit produces soap that drains an opponent’s strength.",
+    "source": "https://onepiece.fandom.com/wiki/Kalifa",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/4a4af37d-bd12-4366-9f51-a4cfb7cef101.webp",
+    "japaneseName": "カリファ",
+    "romanizedName": "Karifa",
+    "firstAppearance": "Chapter 323; Episode 230",
+    "background": [
+      "Kalifa grows up inside Cipher Pol's training system. Her father Laskey is an agent, though her training keeps family ties from shaping her work.",
+      "In Water 7, she manages Iceburg's schedule and earns his trust. She uses that position to help CP9 search for the plans connected to Tom."
+    ],
+    "personality": [
+      "Kalifa is organized, observant, and quick to accuse people of harassment, even in situations where the complaint makes little sense. She becomes smug once she thinks she has the advantage."
+    ],
+    "combat": [
+      "Her soap cleans away strength and leaves a body too smooth to grip the floor. Bubbles spread that effect without keeping her within punching range.",
+      "She also fights with kicks and the Six Powers. Water washes away the soap's effects, giving an opponent a way to recover."
+    ],
+    "storyTitle": "Water 7 and Enies Lobby",
+    "story": [
+      "Kalifa takes part in the attack on Iceburg and leaves with the other agents. Spandam gives her a Devil Fruit before the Straw Hats reach the tower.",
+      "Sanji refuses to strike her and loses. Nami then fights her, learns how to remove the soap, and wins with the Clima-Tact. Kalifa's key helps the crew free Robin."
+    ],
+    "relationships": [
+      {
+        "name": "Iceburg",
+        "text": "The employer she serves for years as part of her cover. She uses his trust to help CP9."
+      },
+      {
+        "name": "Nami and Sanji",
+        "text": "Sanji’s refusal to hit her gives her an easy victory. Nami studies her power and finds a way around it."
+      },
+      {
+        "name": "The former CP9",
+        "text": "They survive together and later return to government service."
+      }
+    ],
+    "details": [
+      "She helps raise money for Lucci’s medical bills.",
+      "Her younger sister Alpha also works for Cipher Pol.",
+      "She receives her fruit shortly before fighting Nami."
+    ],
+    "birthday": "April 23rd",
+    "height": "185 cm (6'1\")",
+    "origin": "Grand Line",
+    "laterStory": [
+      {
+        "title": "From CP9 to CP0",
+        "paragraphs": [
+          "Kalifa escapes with her teammates and helps them pay for Lucci's treatment. They save St. Poplar from pirates, then defeat the government force sent after them.",
+          "She later joins CP0. In Mary Geoise, she and Jabra guard Vivi after Cobra's death. Wapol breaks through the room and Vivi escapes with him before the agents can stop her."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "jabra",
+    "name": "Jabra",
+    "seoDescription": "Jabra uses a wolf Zoan and the Six Powers as a Cipher Pol agent. Read about his rivalry with Kaku, fight with Sanji, and later work in CP0.",
+    "alias": "CP9 agent",
+    "group": "World Government",
+    "role": "CP9 assassin",
+    "debutArc": "Enies Lobby",
+    "fruitId": "c40cd64d-f137-4ba2-b717-768a10bc5771",
+    "fruitName": "Mutt-Mutt Fruit Wolf Model",
+    "fruitType": "Zoan",
+    "fruitRomanizedName": "Inu Inu no Mi, Model: Wolf",
+    "about": "Jabra is a CP9 assassin who fights as a wolf. He likes to trick opponents into lowering their guard, even when he is strong enough to fight them directly.",
+    "source": "https://onepiece.fandom.com/wiki/Jabra",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/c40cd64d-f137-4ba2-b717-768a10bc5771.webp",
+    "japaneseName": "ジャブラ",
+    "romanizedName": "Jabura",
+    "firstAppearance": "Chapter 375; Episode 264",
+    "background": [
+      "Jabra trains with Cipher Pol from childhood. He works alongside Lucci, Blueno, and the other agents, though he does not join their long Water 7 assignment.",
+      "When that team returns, he is waiting at Enies Lobby with Fukurou and Kumadori. He already has his wolf fruit and takes pride in the experience it gives him."
+    ],
+    "personality": [
+      "Jabra lies easily and enjoys making others feel foolish. He can also fall for silly rumors himself, including the claim that two fruit users will explode if they get too close.",
+      "His rivalry with Kaku gets in the way of teamwork. He is especially annoyed when Kaku's measured strength places him slightly higher."
+    ],
+    "combat": [
+      "The wolf Zoan gives him claws, fangs, and a stronger hybrid body. Unlike most CP9 agents, he can keep moving while using Iron Body.",
+      "He combines that defense with finger strikes and other Six Powers attacks. His tricks aim to create an opening before his opponent understands the fight."
+    ],
+    "storyTitle": "Enies Lobby",
+    "story": [
+      "Jabra guards one of the keys to Robin's handcuffs. He attacks Usopp and becomes involved in the fight between Kaku and Zoro before Sanji steps in.",
+      "He claims Robin is his long-lost sister, hoping Sanji will hesitate. Sanji sees through the story and defeats him with Diable Jambe."
+    ],
+    "relationships": [
+      {
+        "name": "Kaku and Lucci",
+        "text": "He competes with both and resents being ranked below them. Their rivalry does not stop the group escaping together."
+      },
+      {
+        "name": "Sanji",
+        "text": "His opponent refuses to fall for his story about Robin and overcomes his Iron Body."
+      },
+      {
+        "name": "Kalifa",
+        "text": "They later work together in CP0 and guard Vivi in Mary Geoise."
+      }
+    ],
+    "details": [
+      "His moving Iron Body is called Tekkai Kenpo.",
+      "His wolf form contrasts with Lucci’s leopard form.",
+      "He laughs at Kaku’s giraffe before learning how dangerous it can be."
+    ],
+    "birthday": "June 5th",
+    "height": "212 cm (6'11½\")",
+    "origin": "North Blue",
+    "laterStory": [
+      {
+        "title": "CP9’s escape and CP0",
+        "paragraphs": [
+          "Jabra survives the Buster Call with the other agents and helps pay for Lucci's recovery. The group defeats Marines sent after them and later returns as CP0.",
+          "During the Levely events, Jabra and Kalifa guard the captured Vivi. He tells her about the clashes involving the admirals and the Straw Hat Grand Fleet. Wapol then breaks through the room, allowing Vivi to escape."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "funkfreed",
+    "name": "Funkfreed",
+    "seoDescription": "Funkfreed is Spandam’s sword with the Eleph-Eleph Fruit. Read about this living weapon, his elephant form, and his encounter with Franky.",
+    "alias": "Elephant Sword",
+    "group": "World Government",
+    "role": "Spandam’s sword and companion",
+    "debutArc": "Water 7",
+    "fruitId": "f9d2f630-bb40-49e7-9f05-b239c76f2aa6",
+    "fruitName": "Eleph-Eleph Fruit",
+    "fruitType": "Zoan",
+    "fruitRomanizedName": "Zo Zo no Mi",
+    "about": "Funkfreed is Spandam’s sword, brought to life by the Eleph-Eleph Fruit. He can act as a weapon or an elephant and is far stronger than his owner.",
+    "source": "https://onepiece.fandom.com/wiki/Funkfreed",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/f9d2f630-bb40-49e7-9f05-b239c76f2aa6.webp",
+    "japaneseName": "ファンクフリード",
+    "romanizedName": "Fankufurīdo",
+    "firstAppearance": "Chapter 365; Episode 254",
+    "background": [
+      "Funkfreed is an object that has been given a Zoan fruit. The result is a living sword with an elephant's behavior, rather than a person who has eaten a fruit.",
+      "He serves as Spandam's companion and bodyguard at Enies Lobby. His strength helps make up for his owner's lack of fighting ability."
+    ],
+    "personality": [
+      "Away from battle, Funkfreed is affectionate toward Spandam. He can also become frightened and back down when an opponent threatens him."
+    ],
+    "combat": [
+      "He changes between a sword, a full elephant, and a combined form with a blade-like trunk. That lets Spandam threaten people from beyond a normal sword's reach."
+    ],
+    "storyTitle": "Water 7 and Enies Lobby",
+    "story": [
+      "Funkfreed waits with Spandam while CP9 returns from Water 7. Spandam takes him along as he tries to deliver Robin to the Marine convoy.",
+      "On the Bridge of Hesitation, Franky points his weapon at Funkfreed and makes him surrender. Franky then lifts him by the trunk and throws him onto Spandam, knocking both out. Funkfreed has no later major manga story."
+    ],
+    "relationships": [
+      {
+        "name": "Spandam",
+        "text": "His owner and closest companion. Spandam relies on his power to threaten stronger people."
+      },
+      {
+        "name": "Franky and Robin",
+        "text": "Funkfreed helps block Robin’s escape until Franky turns him against Spandam."
+      }
+    ],
+    "details": [
+      "Funkfreed is the fruit user; Spandam is not.",
+      "Like Lassoo, he is an example of a weapon brought to life by a Zoan."
+    ],
+    "birthday": "April 28th (Elephant Day)"
+  },
+  {
+    "slug": "shu",
+    "name": "Shu",
+    "seoDescription": "Shu is the Marine captain who destroys Zoro’s Yubashiri with the Rust-Rust Fruit. Read about his brief but lasting role in the Enies Lobby battle.",
+    "alias": "Marine Captain Shu",
+    "group": "Marines",
+    "role": "Captain",
+    "debutArc": "Enies Lobby",
+    "fruitId": "43dfb53e-510b-48eb-aa9e-77bbc03e0e0a",
+    "fruitName": "Rust-Rust Fruit",
+    "fruitType": "Paramecia",
+    "fruitRomanizedName": "Sabi Sabi no Mi",
+    "about": "Shu is a Marine captain sent to Enies Lobby during the Buster Call. His brief fight with Zoro leaves one of the swordsman’s weapons beyond repair.",
+    "source": "https://onepiece.fandom.com/wiki/Shu",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/43dfb53e-510b-48eb-aa9e-77bbc03e0e0a.webp",
+    "japaneseName": "シュウ",
+    "romanizedName": "Shū",
+    "firstAppearance": "Chapter 426; Episode 309",
+    "background": [
+      "Shu joins the force ordered to recapture Robin during the Buster Call. The manga gives little information about his life before this mission."
+    ],
+    "personality": [
+      "He goes into close combat with the escaping pirates. His short appearance establishes him as a Marine officer, but gives little evidence of his personal beliefs beyond his duty."
+    ],
+    "combat": [
+      "The Rust-Rust Fruit corrodes metal on contact. Against a swordsman, Shu can attack the weapon itself rather than trying to win a contest of strength."
+    ],
+    "storyTitle": "Enies Lobby",
+    "story": [
+      "Shu attacks Zoro on the Bridge of Hesitation and catches Yubashiri. His power rusts the blade until it crumbles, permanently destroying a sword Zoro received in Loguetown.",
+      "The anime extends their fight and has Sogeking knock Shu away. That extra exchange is not shown in the manga. Zoro later lays Yubashiri to rest at Thriller Bark; Shu has no further major manga role."
+    ],
+    "relationships": [
+      {
+        "name": "Zoro",
+        "text": "Shu destroys Yubashiri rather than one of Zoro’s stronger blades. The loss lasts beyond the battle."
+      },
+      {
+        "name": "The Buster Call captains",
+        "text": "He fights alongside officers such as Very Good and Sharinguru during the attempt to stop the escape."
+      }
+    ],
+    "details": [
+      "He wears a cloth covering his lower face.",
+      "Yubashiri’s destruction happens during Enies Lobby, before its later burial."
+    ]
+  },
+  {
+    "slug": "very-good",
+    "name": "Very Good",
+    "seoDescription": "Very Good is a Marine captain with the Berry-Berry Fruit. Read about his fight with Franky and his pursuit of CP9 in the manga cover story.",
+    "alias": "Marine Captain Very Good",
+    "group": "Marines",
+    "role": "Captain",
+    "debutArc": "Enies Lobby",
+    "fruitId": "6a3ec262-9076-470a-ab62-f9fa857793b3",
+    "fruitName": "Berry-Berry Fruit",
+    "fruitType": "Paramecia",
+    "fruitRomanizedName": "Beri Beri no Mi",
+    "about": "Very Good is a Marine captain whose Berry-Berry Fruit splits him into round pieces. After Enies Lobby, he is sent to capture the surviving CP9 agents.",
+    "source": "https://onepiece.fandom.com/wiki/Very_Good",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/6a3ec262-9076-470a-ab62-f9fa857793b3.webp",
+    "japaneseName": "ベリーグッド",
+    "romanizedName": "Berīguddo",
+    "firstAppearance": "Chapter 426; Episode 309",
+    "background": [
+      "Very Good takes part in the Buster Call against Enies Lobby. He is one of the captains sent onto the bridge to stop Robin and the Straw Hats from escaping."
+    ],
+    "personality": [
+      "He is willing to face the pirates directly and later leads another government mission. His appearances focus on those orders rather than his private life."
+    ],
+    "combat": [
+      "His fruit divides his body into berry-like balls. A hit can scatter those pieces without ending the fight, though his head remains a target."
+    ],
+    "storyTitle": "Enies Lobby",
+    "story": [
+      "Very Good confronts Franky on the Bridge of Hesitation. Franky's Strong Hammer breaks his body into separate balls, revealing how his fruit changes the effect of a heavy blow.",
+      "He and the other captains fail to prevent the Straw Hats from escaping. His story continues in the cover pages rather than a long main-story fight."
+    ],
+    "relationships": [
+      {
+        "name": "Franky",
+        "text": "His opponent during the escape from Enies Lobby."
+      },
+      {
+        "name": "The former CP9",
+        "text": "They become his targets after the government blames them for losing Robin and the island."
+      }
+    ],
+    "details": [
+      "The round pieces of his body can move separately.",
+      "His pursuit of CP9 is part of CP9’s Independent Report."
+    ],
+    "birthday": "September 10th",
+    "laterStory": [
+      {
+        "title": "CP9’s Independent Report",
+        "paragraphs": [
+          "Very Good leads Marines and government agents to the island where CP9 trained as children. The former agents defeat his force and take his ship. Lucci uses the captured Den Den Mushi to send Spandam a warning."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "sharinguru",
+    "name": "Sharinguru",
+    "seoDescription": "Sharinguru is a Marine captain with the Wheel-Wheel Fruit. Read about his spinning attacks and brief fight with Franky during the Buster Call.",
+    "alias": "Marine Captain Sharinguru",
+    "group": "Marines",
+    "role": "Captain",
+    "debutArc": "Enies Lobby",
+    "fruitId": "d16638d1-7d68-488c-8fef-07b8b14d6869",
+    "fruitName": "Wheel-Wheel Fruit",
+    "fruitType": "Paramecia",
+    "fruitRomanizedName": "Shari Shari no Mi",
+    "about": "Sharinguru is one of the Marine captains who attacks the escaping Straw Hats at Enies Lobby. He turns his limbs into wheels with the Wheel-Wheel Fruit.",
+    "source": "https://onepiece.fandom.com/wiki/Sharinguru",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/d16638d1-7d68-488c-8fef-07b8b14d6869.webp",
+    "japaneseName": "シャリングル",
+    "romanizedName": "Sharinguru",
+    "firstAppearance": "Chapter 428; Episode 310",
+    "background": [
+      "Sharinguru joins the Buster Call force at Enies Lobby. He is among the officers ordered onto the Bridge of Hesitation when the pirates attempt to escape."
+    ],
+    "personality": [
+      "He takes part in the attack without hesitation. The manga has not explored his background or given him enough dialogue to establish a fuller personality."
+    ],
+    "combat": [
+      "The Wheel-Wheel Fruit lets him rotate parts of his body like wheels. He uses the spinning movement to attack at close range rather than fighting with a separate weapon."
+    ],
+    "storyTitle": "Enies Lobby",
+    "story": [
+      "Sharinguru attacks Franky as the Straw Hats try to get Robin away from the island. Franky defeats him in a brief exchange.",
+      "Unlike Very Good, Sharinguru does not receive a later cover-story mission. His known manga story remains this short part in the failed effort to stop the escape."
+    ],
+    "relationships": [
+      {
+        "name": "Franky",
+        "text": "The Straw Hat he attacks and loses to on the bridge."
+      },
+      {
+        "name": "Shu and Very Good",
+        "text": "Fellow Marine captains involved in the same Buster Call operation."
+      }
+    ],
+    "details": [
+      "His fruit turns his own limbs into wheels.",
+      "His debut is Chapter 428, near the end of Enies Lobby."
+    ]
+  },
+  {
+    "slug": "sakazuki",
+    "name": "Sakazuki",
+    "seoDescription": "Sakazuki, known as Akainu, wields the Mag-Mag Fruit. Read about Ohara, Ace’s death, his duel with Kuzan, and his command of the Marines.",
+    "alias": "Akainu",
+    "group": "Marines",
+    "role": "Vice Admiral at Ohara; later Admiral",
+    "debutArc": "Enies Lobby",
+    "fruitId": "7982c730-2937-4a9d-9371-cc22f1c90a52",
+    "fruitName": "Mag-Mag Fruit",
+    "fruitType": "Logia",
+    "fruitRomanizedName": "Magu Magu no Mi",
+    "about": "Sakazuki follows Absolute Justice even when civilians are caught in its path. First shown in Robin’s past, he later becomes the Marines’ Fleet Admiral.",
+    "source": "https://onepiece.fandom.com/wiki/Sakazuki",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/7982c730-2937-4a9d-9371-cc22f1c90a52.webp",
+    "japaneseName": "サカズキ",
+    "romanizedName": "Sakazuki",
+    "firstAppearance": "Chapter 397; Episode 278",
+    "background": [
+      "Sakazuki comes from the North Blue and joins the Marines as a young adult. His harsh view of justice is already clear by the time he becomes a Vice Admiral.",
+      "His first manga appearance is in the flashback about Ohara. The younger officer is already willing to sacrifice civilians to remove any chance that a target escapes."
+    ],
+    "personality": [
+      "He sees doubt as a weakness when orders or justice are at stake. That certainty makes him dangerous to enemies, civilians, and even Marines who try to retreat.",
+      "As Fleet Admiral, he also struggles with orders from above. His power does not free him from the government's secrecy or its political demands."
+    ],
+    "combat": [
+      "The Mag-Mag Fruit lets him create magma and become it. He launches molten fists and fills a battlefield with heat that can destroy ships and burn through bodies.",
+      "He also has powerful Haki and endurance. His ten-day duel with Kuzan turns one side of Punk Hazard into a lasting volcanic wasteland."
+    ],
+    "storyTitle": "Ohara",
+    "story": [
+      "During the Buster Call on Ohara, Vice Admiral Sakazuki destroys the evacuation ship. He argues that a scholar might be hiding among the civilians and decides not to leave that possibility open.",
+      "Kuzan is disturbed by the act. The two officers' disagreement over justice becomes more important as they rise through the Marines."
+    ],
+    "relationships": [
+      {
+        "name": "Kuzan",
+        "text": "A fellow admiral who opposes his promotion. Their duel ends with Sakazuki taking the top job and Kuzan leaving."
+      },
+      {
+        "name": "Ace and Luffy",
+        "text": "He kills Ace when Ace shields Luffy, then continues hunting Luffy through Marineford."
+      },
+      {
+        "name": "Kizaru and Fujitora",
+        "text": "Fellow officers he commands after promotion. Their choices can bring him into open arguments with them."
+      }
+    ],
+    "details": [
+      "Akainu means Red Dog.",
+      "He moves Marine Headquarters into the New World.",
+      "His first on-page appearance is a flashback, before his present-day introduction."
+    ],
+    "birthday": "August 16th",
+    "height": "306 cm (10’)",
+    "origin": "North Blue",
+    "laterStory": [
+      {
+        "title": "Marineford",
+        "paragraphs": [
+          "Sakazuki fights Whitebeard's fleet and helps deceive Squard into turning on his captain. When Ace is freed, Sakazuki provokes him by insulting Whitebeard.",
+          "He attacks Luffy and Ace takes the blow. After killing Ace, Sakazuki keeps pursuing Luffy despite Whitebeard's attacks. Koby tries to stop the bloodshed, and Shanks blocks Sakazuki's strike at him."
+        ]
+      },
+      {
+        "title": "Fleet Admiral",
+        "paragraphs": [
+          "After Sengoku resigns, Sakazuki defeats Kuzan in a ten-day duel. He moves headquarters into the New World and takes a harder line against the growing pirate threat.",
+          "Doflamingo's false resignation and Fujitora's public apology over Dressrosa expose the limits of his authority. He argues with both the Five Elders and Fujitora over the government's handling of the truth."
+        ]
+      },
+      {
+        "title": "Egghead",
+        "paragraphs": [
+          "Kuma passes through Mary Geoise on his way to Egghead, and Sakazuki tries to stop him. Back at headquarters, Sakazuki listens to Vegapunk's broadcast.",
+          "After the Egghead battle, he angrily demands an explanation from Kizaru. Kizaru, grieving over killing a close friend, challenges his lack of understanding. Sakazuki briefly apologizes."
+        ]
+      }
+    ],
+    "seoName": "Sakazuki (Akainu)"
+  },
+  {
+    "slug": "brook",
+    "name": "Brook",
+    "seoDescription": "Brook is the Straw Hats’ musician and user of the Revive-Revive Fruit. Read about Laboon, Thriller Bark, his soul powers, and later adventures.",
+    "alias": "Soul King",
+    "group": "Straw Hats",
+    "role": "Musician and swordsman",
+    "debutArc": "Thriller Bark",
+    "fruitId": "5ae785ae-edd9-436e-ae59-cea5cd6ede18",
+    "fruitName": "Revive-Revive Fruit",
+    "fruitType": "Paramecia",
+    "fruitRomanizedName": "Yomi Yomi no Mi",
+    "about": "Brook is the Straw Hats’ musician, a swordsman, and a living skeleton. He carries a promise to Laboon that survived the death of his first crew.",
+    "source": "https://onepiece.fandom.com/wiki/Brook",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/5ae785ae-edd9-436e-ae59-cea5cd6ede18.webp",
+    "japaneseName": "ブルック",
+    "romanizedName": "Burukku",
+    "firstAppearance": "Chapter 442; Episode 337",
+    "background": [
+      "Before becoming a pirate, Brook serves as a battle convoy captain in the Esperia Kingdom. He later joins the Rumbar Pirates as a musician and becomes their captain after Yorki falls ill.",
+      "The crew befriends Laboon in the West Blue and leaves him with Crocus at Reverse Mountain. They promise to return after sailing around the world. That promise keeps Brook going long after the others die."
+    ],
+    "personality": [
+      "Brook jokes about his missing organs and asks rude questions at the wrong moment. The humor sits alongside decades of loneliness, and music often brings his grief close to the surface.",
+      "He can be courteous and deeply brave when his friends need him. His cheerfulness does not mean he has forgotten the people he lost."
+    ],
+    "combat": [
+      "The Revive-Revive Fruit brings his soul back after his first death. By the time he finds his body, it is a skeleton. His light frame lets him move quickly and run across water, though he still cannot swim.",
+      "After training, he can leave his body as a soul and bring the chill of the underworld into his sword attacks. Music can also affect listeners and some soul-based creatures."
+    ],
+    "storyTitle": "The Rumbar Pirates and Thriller Bark",
+    "story": [
+      "Poisoned weapons wipe out Brook's crew in the Florian Triangle. Knowing his fruit may revive him, the dying musicians record Binks' Sake on a Tone Dial for Laboon. Brook spends years alone after returning to his body.",
+      "Moria steals his shadow and puts it in Ryuma's corpse. When the Straw Hats arrive, Zoro defeats Ryuma and returns the shadow. Brook learns that Laboon is still waiting, then joins Luffy as the crew's musician."
+    ],
+    "relationships": [
+      {
+        "name": "Laboon and the Rumbar Pirates",
+        "text": "His oldest promise is to return to the whale with the crew’s final song. He protects the recording even after decades alone."
+      },
+      {
+        "name": "Luffy and the Straw Hats",
+        "text": "They give him a new place to belong without asking him to forget his first crew."
+      },
+      {
+        "name": "Ryuma",
+        "text": "The zombie carries Brook’s shadow and some of his habits, but is a different person. Zoro’s victory frees Brook to sail again."
+      }
+    ],
+    "details": [
+      "His afro is a feature he hopes Laboon will recognize.",
+      "His cane hides the sword Soul Solid.",
+      "Binks’ Sake is recorded by the Rumbar Pirates as their final performance."
+    ],
+    "birthday": "April 3rd",
+    "height": "266 cm (8'9\") (debut) ; 277 cm (9'1\") (after timeskip)",
+    "origin": "West Blue (Esperia Kingdom)",
+    "laterStory": [
+      {
+        "title": "Separation and Soul King",
+        "paragraphs": [
+          "Kuma sends Brook away from Sabaody. He eventually becomes a popular musician under the name Soul King, then leaves his concert career to rejoin the Straw Hats after two years.",
+          "On Fish-Man Island and Punk Hazard, he uses his new soul abilities alongside his swordsmanship. He later travels ahead to Zou while part of the crew stays in Dressrosa."
+        ]
+      },
+      {
+        "title": "Zou, Whole Cake Island, and Wano",
+        "paragraphs": [
+          "Brook helps defend Zou, then joins the trip to bring Sanji back. He gets copies of Big Mom's Poneglyphs and stands against her despite the difference in their strength. His soul power also lets him hurt her homies.",
+          "He breaks Mother Carmel's photograph at the wedding and helps the crew escape. In Wano, he gathers information, joins the raid on Onigashima, and protects Robin while she fights Black Maria and recovers afterward."
+        ]
+      },
+      {
+        "title": "Egghead",
+        "paragraphs": [
+          "Brook helps search the laboratory, fights the Seraphim, and protects Robin from Saturn. He uses an ice path to move the Sunny across the island clouds, though stopping the ship takes help from the others. He escapes with the crew."
+        ]
+      },
+      {
+        "title": "Elbaph and Esperia",
+        "paragraphs": [
+          "On Elbaph, Brook recognizes Gunko as someone connected to his life before piracy. The encounter brings back his time in Esperia and his bond with Shuri, whom he regards as a daughter.",
+          "He tells the Straw Hats about that past and asks for help freeing her from control. His effort to reach her continues even when she denies being the person he remembers. Their story is still unfolding."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "gecko-moria",
+    "name": "Gecko Moria",
+    "seoDescription": "Gecko Moria uses the Shadow-Shadow Fruit to build a zombie army. Read about Thriller Bark, his lost crew, Marineford, and his escape from Hachinosu.",
+    "alias": "Master of Thriller Bark",
+    "group": "Other pirates",
+    "role": "Warlord and Thriller Bark captain",
+    "debutArc": "Thriller Bark",
+    "fruitId": "f483ef8b-474e-406d-8c47-d55e4c714b73",
+    "fruitName": "Shadow-Shadow Fruit",
+    "fruitType": "Paramecia",
+    "fruitRomanizedName": "Kage Kage no Mi",
+    "about": "Moria steals shadows to build an army of zombies. After losing his old crew to Kaido, he wants servants who can fight without making him fear another loss.",
+    "source": "https://onepiece.fandom.com/wiki/Gecko_Moria",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/f483ef8b-474e-406d-8c47-d55e4c714b73.webp",
+    "japaneseName": "ゲッコー・モリア",
+    "romanizedName": "Gekkō Moria",
+    "firstAppearance": "Chapter 449; Episode 343",
+    "background": [
+      "Moria is born in the West Blue. Later history connects his childhood to an adoptive family in Ringo, Wano. He sets out as captain of the Gecko Pirates and eventually returns to challenge Kaido.",
+      "That battle destroys his crew. Moria later builds Thriller Bark around corpses animated with stolen shadows, hoping that an army already dead will spare him the same grief."
+    ],
+    "personality": [
+      "He delegates fighting and wants power without risking himself. He can be cruel to the people whose shadows he takes, treating their lives as fuel for his plans.",
+      "His losses still matter to him. He becomes furious when his servants fail, but his later search for Absalom also shows that he cares about the companions he has left."
+    ],
+    "combat": [
+      "The Shadow-Shadow Fruit removes and controls shadows. A stolen shadow can animate a corpse, which picks up habits and skills from the shadow's owner.",
+      "Moria fights through his own shadow double and can absorb shadows to grow stronger. Salt purifies the zombies, while taking in too many shadows makes his power harder to control."
+    ],
+    "storyTitle": "Thriller Bark",
+    "story": [
+      "Moria takes Luffy's shadow and puts it in Oars, a huge corpse recovered from the ice. The Straw Hats have to fight their own stolen abilities while people without shadows risk dying in sunlight.",
+      "Luffy briefly borrows many shadows to become Nightmare Luffy. The crew defeats Oars together, and Luffy finally brings Moria down before sunrise. The stolen shadows return to their owners."
+    ],
+    "relationships": [
+      {
+        "name": "Hogback",
+        "text": "The surgeon prepares the corpses that Moria animates. Their work combines medicine with shadow theft."
+      },
+      {
+        "name": "Perona and Absalom",
+        "text": "His officers remain connected to him after Thriller Bark falls. Perona later risks Hachinosu to free him."
+      },
+      {
+        "name": "Kaido",
+        "text": "The enemy who kills his old crew and changes how Moria thinks about fighting."
+      },
+      {
+        "name": "Luffy",
+        "text": "Their battle ends the zombie army and returns the shadows, including Brook’s."
+      }
+    ],
+    "details": [
+      "Thriller Bark is a ship large enough to hold an island-like landscape.",
+      "His shadow double is called Doppelman.",
+      "Oars carries Luffy’s shadow but keeps the strength of his own giant body."
+    ],
+    "birthday": "September 6th",
+    "height": "692 cm (22'8\") (debut, after timeskip)",
+    "origin": "West Blue",
+    "laterStory": [
+      {
+        "title": "Marineford and losing his title",
+        "paragraphs": [
+          "Moria fights Whitebeard's forces at Marineford. After the war, Doflamingo and Pacifistas attack him under orders to remove him from the Warlords.",
+          "Absalom's invisibility helps him escape. Reports of his death are false, and he spends time hiding in the New World."
+        ]
+      },
+      {
+        "title": "Hachinosu",
+        "paragraphs": [
+          "Moria travels to Hachinosu looking for Absalom. Shiryu has already taken Absalom's fruit, and Catarina Devon cruelly impersonates his dead friend. Teach offers Moria a place in his crew.",
+          "Moria is later held prisoner on the island. Perona frees Koby in exchange for help rescuing him. After the Marine raid, Pizarro confirms that Moria escaped. His next destination has not been shown."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "perona",
+    "name": "Perona",
+    "seoDescription": "Perona uses the Hollow-Hollow Fruit to create ghosts and leave her body. Read about Usopp, her years with Mihawk and Zoro, and Moria’s rescue.",
+    "alias": "Ghost Princess",
+    "group": "Other pirates",
+    "role": "Thriller Bark zombie commander",
+    "debutArc": "Thriller Bark",
+    "fruitId": "c2bf5737-535a-4037-a348-5ef97fe8ce6b",
+    "fruitName": "Hollow-Hollow Fruit",
+    "fruitType": "Paramecia",
+    "fruitRomanizedName": "Horo Horo no Mi",
+    "about": "Perona commands ghosts that drain an enemy’s will to fight. She starts as Moria’s officer, then becomes an unlikely helper to Zoro after Thriller Bark falls.",
+    "source": "https://onepiece.fandom.com/wiki/Perona",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/c2bf5737-535a-4037-a348-5ef97fe8ce6b.webp",
+    "japaneseName": "ペローナ",
+    "romanizedName": "Perōna",
+    "firstAppearance": "Chapter 442; Episode 337 (ghost); Chapter 449; Episode 343",
+    "background": [
+      "Perona grows up under Moria's care and becomes one of Thriller Bark's main officers. She commands the Wild Zombies and Surprise Zombies and keeps the bear zombie Kumashi as her servant.",
+      "Her dream home is a gloomy castle with servants and cute creatures. Kuma later sends her to a place that fits the description rather more literally than she expects."
+    ],
+    "personality": [
+      "Perona is bossy and demanding about what she finds cute. She complains when someone needs help, but repeatedly looks after Zoro despite treating him as a nuisance.",
+      "Her loyalty to Moria lasts beyond the loss of Thriller Bark. News that he may be alive is enough to make her leave a safe home and search for him."
+    ],
+    "combat": [
+      "Negative Hollows leave people overwhelmed by gloomy thoughts. Other ghosts explode, and her projected ghost body can pass through solid objects.",
+      "Her real body remains vulnerable while she travels outside it. Usopp also discovers that someone already deeply negative can resist her main attack."
+    ],
+    "storyTitle": "Thriller Bark",
+    "story": [
+      "Perona disables several Straw Hats with her ghosts, but Usopp resists them. He finds her physical body and frightens her into passing out with tricks she mistakes for real dangers.",
+      "She later tries to leave the failing ship with supplies from the Sunny. Kuma appears, asks where she wants to go, and sends her away before she can attack him."
+    ],
+    "relationships": [
+      {
+        "name": "Moria",
+        "text": "The person who raises her and remains important after his defeat. She later goes to Hachinosu to rescue him."
+      },
+      {
+        "name": "Usopp",
+        "text": "Her main power fails against him. He wins by finding her real body and using fear rather than strength."
+      },
+      {
+        "name": "Zoro and Mihawk",
+        "text": "She lives with them on Kuraigana, tends Zoro’s wounds, and helps him return to Sabaody."
+      }
+    ],
+    "details": [
+      "Kumashi’s voice annoys her because it does not match his appearance.",
+      "Her ghost form can travel while her body rests elsewhere.",
+      "She helps hold off Marines when the Straw Hats leave Sabaody after training."
+    ],
+    "birthday": "June 7th",
+    "height": "160 cm (5'3\")",
+    "origin": "West Blue",
+    "laterStory": [
+      {
+        "title": "Kuraigana and the reunion",
+        "paragraphs": [
+          "Kuma sends Perona to Kuraigana Island, where she finds Mihawk's castle. Zoro arrives later, and she bandages him despite their earlier hostility.",
+          "She stays during his training and helps him get back to Sabaody. After helping the Straw Hats escape, she returns to Kuraigana and later reads that Moria is alive."
+        ]
+      },
+      {
+        "title": "Rescuing Moria",
+        "paragraphs": [
+          "Perona leaves to find Moria and reaches Hachinosu. She offers to free Koby if he helps release her former captain. Koby agrees, and Moria’s escape is later confirmed. Her connection to him has outlasted both their old home and the Warlord system."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "absalom",
+    "name": "Absalom",
+    "seoDescription": "Absalom was the Clear-Clear Fruit user before Shiryu. Read about Thriller Bark, his work as the reporter Absa, and his death on Hachinosu.",
+    "alias": "Absalom of the Graveyard",
+    "group": "Other pirates",
+    "role": "Thriller Bark zombie commander",
+    "debutArc": "Thriller Bark",
+    "fruitId": "93e3a3b9-ac96-41bc-a098-7a12283c3ca5",
+    "fruitName": "Clear-Clear Fruit",
+    "fruitType": "Paramecia",
+    "fruitRomanizedName": "Suke Suke no Mi",
+    "about": "Absalom commands part of Moria’s zombie army and uses invisibility to stalk people. He later turns the same power into a career gathering secret news.",
+    "source": "https://onepiece.fandom.com/wiki/Absalom",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/nonFruitCharacters/Absalom-Anime-Infobox.webp",
+    "japaneseName": "アブサロム",
+    "romanizedName": "Abusaromu",
+    "firstAppearance": "Chapter 444; Episode 339",
+    "background": [
+      "Hogback rebuilds Absalom's body with animal parts, including a lion's face and powerful muscles. He becomes one of the main officers aboard Thriller Bark.",
+      "He is a living man, not one of Moria's zombies. His fruit belongs to him, while the soldiers under his command move through stolen shadows."
+    ],
+    "personality": [
+      "Absalom is vain about his altered body and obsessed with finding a bride. He disregards consent and uses invisibility to spy on women and attack without warning.",
+      "He also stays loyal to Moria after the defeat. His power proves useful for getting his captain away from enemies who think he has nowhere to hide."
+    ],
+    "combat": [
+      "The Clear-Clear Fruit hides Absalom and objects he touches. He conceals weapons on his body, making their attacks seem to come from nowhere.",
+      "Invisibility does not remove his sound, scent, or physical presence. Sanji can still find ways to hit him."
+    ],
+    "storyTitle": "Thriller Bark",
+    "story": [
+      "Absalom abducts Nami and tries to force her into a wedding. Sanji defeats him, but he gets up and takes her again. Nami finally knocks him out with a lightning attack.",
+      "After Moria loses, Absalom escapes with him and Hogback aboard a ship hidden by his power. Their defeat ends the zombie army without ending their partnership."
+    ],
+    "relationships": [
+      {
+        "name": "Moria and Hogback",
+        "text": "His captain and the surgeon who changes his body. He helps both escape Thriller Bark."
+      },
+      {
+        "name": "Nami and Sanji",
+        "text": "Nami is his victim rather than a willing bride. Sanji fights to rescue her, and Nami lands the final blow."
+      },
+      {
+        "name": "Shiryu",
+        "text": "He later receives Absalom’s fruit after the Blackbeard Pirates kill him."
+      }
+    ],
+    "details": [
+      "His reporter name is Absa.",
+      "The cannons in his arms can be hidden along with his body.",
+      "His invisibility helps Moria survive the attack after Marineford."
+    ],
+    "birthday": "December 30th",
+    "height": "195 cm (6'5\")",
+    "origin": "West Blue",
+    "laterStory": [
+      {
+        "title": "Absa and Hachinosu",
+        "paragraphs": [
+          "Absalom becomes a reporter and uses invisibility to obtain information others cannot reach. He leaks news of the alliance between Kid, Hawkins, and Apoo.",
+          "He is later captured and killed by the Blackbeard Pirates. Shiryu gains the Clear-Clear Fruit, while Devon uses Absalom's appearance to deceive Moria. Absalom's own story ends there."
+        ]
+      }
+    ],
+    "showFruitGallery": false
+  },
+  {
+    "slug": "captain-john",
+    "name": "John",
+    "seoDescription": "Captain John sailed with Rocks and once wielded the Magnet-Magnet Fruit. Read about his hidden treasure, zombie body, and the map sought by Buggy.",
+    "alias": "Captain John",
+    "group": "Other pirates",
+    "role": "Pirate captain; later General Zombie",
+    "debutArc": "Thriller Bark",
+    "fruitId": "8d4c1aa7-e798-412b-85c7-2e7302970c9a",
+    "fruitName": "Magnet-Magnet Fruit",
+    "fruitType": "Paramecia",
+    "fruitRomanizedName": "Jiki Jiki no Mi",
+    "about": "Captain John is remembered for a treasure that pirates still hunt. By the time the Straw Hats meet him, his corpse is serving in Moria’s zombie army.",
+    "source": "https://onepiece.fandom.com/wiki/John",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/character-placeholder.svg",
+    "japaneseName": "ジョン",
+    "romanizedName": "Jon",
+    "firstAppearance": "Chapter 450; Episode 344 (zombie) ; Chapter 1096; Episode 1130 (flashback)",
+    "background": [
+      "John sails with Rocks D. Xebec before forming his own crew. Later flashbacks show that he once held the Magnet-Magnet Fruit, the power now used by Kid.",
+      "He builds a large treasure but refuses to share it. His crew mutinies and kills him, leaving the hidden riches to become a story that draws other pirates in."
+    ],
+    "personality": [
+      "In life, John is greedy enough to put treasure above his crewmates. At God Valley, that greed also sets him against members of the Rocks Pirates.",
+      "His zombie body behaves like a slow-moving drunk. That corpse is animated by someone else's shadow and should not be treated as the living John restored."
+    ],
+    "combat": [
+      "The Magnet-Magnet Fruit lets the living John attract and repel metal. The power appears in flashbacks to God Valley, where he uses it to gather treasure.",
+      "His Thriller Bark zombie does not retain that fruit. Like the other General Zombies, it relies on its prepared body and the shadow Moria puts inside it."
+    ],
+    "storyTitle": "Thriller Bark",
+    "story": [
+      "Hogback recovers and modifies John's corpse for Moria's General Zombies. John is sent after the Straw Hats and attends Absalom's attempted wedding.",
+      "Oars crushes the General Zombies when they try to stop him. Moria later recalls the shadow animating John's body. Luffy finds John's armband among the ship's treasure without knowing what it really marks."
+    ],
+    "relationships": [
+      {
+        "name": "Rocks and his crew",
+        "text": "John is part of the crew before its collapse at God Valley. His hunger for treasure causes conflict even among them."
+      },
+      {
+        "name": "Moria and Hogback",
+        "text": "They turn his corpse into a General Zombie long after his life as a pirate ends."
+      },
+      {
+        "name": "Buggy",
+        "text": "Buggy searches for John’s treasure and later recognizes the importance of his armband."
+      }
+    ],
+    "details": [
+      "His armband is a map connected to his treasure.",
+      "Luffy gives that armband to Buggy in Impel Down.",
+      "His fruit later passes to Eustass Kid, who is outside this roster’s debut cutoff."
+    ],
+    "laterStory": [
+      {
+        "title": "God Valley and his legacy",
+        "paragraphs": [
+          "Later flashbacks revisit John's time in the Rocks Pirates. At God Valley, he uses magnetism to collect treasure for himself and is attacked by crewmate Ganzui.",
+          "In the present, Buggy bargains for John's armband after noticing it on Luffy in Impel Down. The treasure remains part of John's legacy even though the man himself has long been dead."
+        ]
+      }
+    ],
+    "seoName": "Captain John",
+    "showFruitGallery": false
+  },
+  {
+    "slug": "jesus-burgess",
+    "name": "Jesus Burgess",
+    "seoDescription": "Jesus Burgess is Blackbeard’s helmsman and user of the Strong-Strong Fruit. Read about Jaya, Dressrosa, Baltigo, and the battle at Winner Island.",
+    "alias": "Champion",
+    "group": "Other pirates",
+    "role": "Blackbeard Pirates helmsman",
+    "debutArc": "Jaya",
+    "fruitId": "93e9dfa7-40d9-405d-bba0-37da07d0254c",
+    "fruitName": "Strong-Strong Fruit",
+    "fruitType": "Paramecia",
+    "fruitRomanizedName": "Riki Riki no Mi",
+    "about": "Burgess is Blackbeard’s loud, confident helmsman. He starts as a powerful wrestler and later gains a Devil Fruit that pushes his strength much further.",
+    "source": "https://onepiece.fandom.com/wiki/Jesus_Burgess",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/93e9dfa7-40d9-405d-bba0-37da07d0254c.webp",
+    "japaneseName": "ジーザス・バージェス",
+    "romanizedName": "Jīzasu Bājesu",
+    "firstAppearance": "Chapter 222; Episode 146",
+    "background": [
+      "Burgess is one of Teach's original companions when the crew appears in Jaya. He calls himself Champion and looks for people willing to test his strength.",
+      "He later becomes captain of the crew's first ship. That position makes him one of the Ten Titanic Captains as Teach builds a much larger fleet."
+    ],
+    "personality": [
+      "Burgess is boastful and enjoys a fight with an audience. He trusts physical power and can underestimate an opponent who has a better technique.",
+      "He is persistent after defeat. At Dressrosa, he turns a badly injured retreat into a chance to find an enemy's hidden base."
+    ],
+    "combat": [
+      "He uses wrestling throws, heavy blows, and Haki. At Dressrosa, he is still fighting without the Strong-Strong Fruit.",
+      "By Winner Island, the fruit lets him lift and throw a mountain. It increases his strength rather than giving him protection from other powers."
+    ],
+    "storyTitle": "Jaya and Ace’s capture",
+    "story": [
+      "Burgess makes a spectacle of fighting people in Mock Town. He is later revealed as part of Teach's crew when they try to catch the Straw Hats before the Knock Up Stream carries them away.",
+      "He is also with Teach on Banaro Island when Ace arrives. Teach handles the fight himself, while Burgess and the others see the power their captain has been waiting to obtain."
+    ],
+    "relationships": [
+      {
+        "name": "Teach",
+        "text": "His captain trusts him with the first ship and sends him after useful powers."
+      },
+      {
+        "name": "Sabo",
+        "text": "Sabo defeats him in Dressrosa and stops him attacking Luffy after the main battle."
+      },
+      {
+        "name": "Van Augur",
+        "text": "His teleportation helps place Burgess where his new strength can do the most damage."
+      }
+    ],
+    "details": [
+      "His first ship is part of Blackbeard’s fleet of Titanic Captains.",
+      "His strength fruit is revealed long after his own debut.",
+      "He finds Baltigo by hiding aboard a Revolutionary ship."
+    ],
+    "birthday": "December 25th",
+    "height": "355 cm (11'8\")",
+    "origin": "Grand Line",
+    "laterStory": [
+      {
+        "title": "Marineford, Dressrosa, and Baltigo",
+        "paragraphs": [
+          "Burgess joins the raid on Impel Down and the attack on Whitebeard at Marineford. After Teach becomes an Emperor, Burgess enters Dressrosa's colosseum to win the Flame-Flame Fruit.",
+          "Sabo defeats him and takes the fruit. Burgess later tries to attack the exhausted Luffy but loses to Sabo again. He hides on a Revolutionary ship and reports Baltigo's location, allowing Teach's crew to attack the base."
+        ]
+      },
+      {
+        "title": "Winner Island and Hachinosu",
+        "paragraphs": [
+          "With the Strong-Strong Fruit, Burgess joins the ambush on Law's crew at Winner Island. Van Augur warps him into position and Burgess throws a mountain, which Law cuts apart.",
+          "The Blackbeard Pirates win, though Bepo escapes with Law. Burgess later returns to Hachinosu, where the captains discuss their gains and the capture of Garp."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "van-augur",
+    "name": "Van Augur",
+    "seoDescription": "Van Augur is Blackbeard’s sniper and user of the Warp-Warp Fruit. Read about his long-range aim, Pudding’s capture, Winner Island, and Egghead.",
+    "alias": "The Supersonic",
+    "group": "Other pirates",
+    "role": "Blackbeard Pirates sniper",
+    "debutArc": "Jaya",
+    "fruitId": "124f8eea-223f-4de1-a6e3-5c727179a5a6",
+    "fruitName": "Warp-Warp Fruit",
+    "fruitType": "Paramecia",
+    "fruitRomanizedName": "Wapu Wapu no Mi",
+    "about": "Van Augur is Blackbeard’s sniper. His calm aim can reach targets far beyond ordinary sight, and his later Warp-Warp Fruit makes his position even harder to predict.",
+    "source": "https://onepiece.fandom.com/wiki/Van_Augur",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/124f8eea-223f-4de1-a6e3-5c727179a5a6.webp",
+    "japaneseName": "ヴァン・オーガー",
+    "romanizedName": "Van Ōgā",
+    "firstAppearance": "Chapter 222; Episode 146",
+    "background": [
+      "Van Augur comes from the East Blue and joins Teach's original crew. The Straw Hats see the results of his shooting before they ever learn who fired.",
+      "He later commands the third ship of Blackbeard's fleet. His role grows from long-range support into moving other crewmates around a battlefield."
+    ],
+    "personality": [
+      "Augur is reserved and talks about events as matters of fate. He does not need Burgess's audience or Teach's speeches to stay confident.",
+      "He can still criticize his captain's recklessness. When Teach gets hurt at Winner Island, Augur questions the decision to rush in without a plan."
+    ],
+    "combat": [
+      "He uses the long rifle Senriku to strike from extreme distances. His accuracy makes him dangerous even before gaining a fruit.",
+      "The Warp-Warp Fruit lets him teleport himself and others. His range is limited, and he admits at Egghead that he has not fully mastered it."
+    ],
+    "storyTitle": "Jaya",
+    "story": [
+      "Augur shoots seabirds from Jaya while the Straw Hats are still far offshore. The shots make Usopp realize that a sniper with extraordinary range may be nearby.",
+      "He is revealed as one of Teach's men when they set out after Luffy. The crew misses its chance when the Going Merry rides the Knock Up Stream to Skypiea."
+    ],
+    "relationships": [
+      {
+        "name": "Teach",
+        "text": "He supports his captain at range and can move him out of danger. He is also willing to question a poor battle plan."
+      },
+      {
+        "name": "Kuzan",
+        "text": "They work together to kidnap Pudding from Big Mom’s territory."
+      },
+      {
+        "name": "Catarina Devon",
+        "text": "They travel to Egghead together and leave after Devon touches Saturn."
+      }
+    ],
+    "details": [
+      "His rifle is called Senriku.",
+      "He shoots the birds near Jaya from a distance the Straw Hats initially cannot explain.",
+      "His fruit can move other people as well as himself."
+    ],
+    "birthday": "October 5th",
+    "height": "340 cm (11'2\")",
+    "origin": "East Blue",
+    "laterStory": [
+      {
+        "title": "Impel Down to the New World",
+        "paragraphs": [
+          "Augur joins Teach at Impel Down and Marineford, then helps the crew seize territory after Whitebeard’s death. He becomes the third Titanic Captain."
+        ]
+      },
+      {
+        "title": "Pudding, Winner Island, and Egghead",
+        "paragraphs": [
+          "Augur and Kuzan invade Cacao Island and kidnap Pudding. He later supports the attack on Law at Winner Island, moving Burgess and Teach into position.",
+          "At Egghead, he and Devon approach Saturn after the Elder is struck down. Devon touches Saturn and Augur warps them away from his attack. They agree to take Caribou to Teach with his information about the Ancient Weapons, then return to Hachinosu."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "doc-q",
+    "name": "Doc Q",
+    "seoDescription": "Doc Q is Blackbeard’s doctor and user of the Sick-Sick Fruit. Read about his explosive apples, horse Stronger, and attack on Law’s crew.",
+    "alias": "Death God",
+    "group": "Other pirates",
+    "role": "Blackbeard Pirates doctor",
+    "debutArc": "Jaya",
+    "fruitId": "3e8cf042-7e01-47ea-a3db-81bdb3b904df",
+    "fruitName": "Sick-Sick Fruit",
+    "fruitType": "Paramecia",
+    "fruitRomanizedName": "Shiku Shiku no Mi",
+    "about": "Doc Q is Blackbeard’s sickly doctor, usually carried by his equally frail horse Stronger. He treats luck and disease as ways to decide who survives.",
+    "source": "https://onepiece.fandom.com/wiki/Doc_Q",
+    "researchedOn": "2026-12-03",
+    "canon": true,
+    "portrait": "/images/characters/3e8cf042-7e01-47ea-a3db-81bdb3b904df.webp",
+    "japaneseName": "ドクQ",
+    "romanizedName": "Doku Kyū",
+    "firstAppearance": "Chapter 223; Episode 146",
+    "background": [
+      "Doc Q says he has been seriously ill since birth. He travels on Stronger because his own body makes getting around difficult.",
+      "He is one of Teach's original crewmates and later becomes captain of the ninth ship. His medical title does not stop him using sickness and hidden weapons against strangers."
+    ],
+    "personality": [
+      "He speaks about luck as if survival is a test people must pass. In Jaya, he can offer someone an apple while knowing that a wrong choice may kill them.",
+      "He accepts his own illness with a bleak sense of humor. His suffering does not make him sympathetic toward the people he endangers."
+    ],
+    "combat": [
+      "The Sick-Sick Fruit spreads diseases and strange conditions through a group. Strong enough Haki can break its effects, as Law demonstrates.",
+      "Doc Q also carries explosive apples and a double-bladed scythe. Stronger later gains a Pegasus fruit and can carry him through the air."
+    ],
+    "storyTitle": "Jaya and Banaro Island",
+    "story": [
+      "Luffy and his friends help Doc Q back onto Stronger in Mock Town. He offers Luffy an apple from a basket containing hidden explosives. Luffy happens to choose a harmless one.",
+      "Doc Q later appears with Teach's crew as they try to pursue the Straw Hats. He is also on Banaro Island when Ace confronts Teach."
+    ],
+    "relationships": [
+      {
+        "name": "Stronger",
+        "text": "His horse and constant companion. Both struggle with illness even after gaining new powers."
+      },
+      {
+        "name": "Teach",
+        "text": "His captain places him in charge of the ninth ship and takes him on the ambush at Winner Island."
+      },
+      {
+        "name": "Law",
+        "text": "A rival doctor whose Haki overcomes the condition Doc Q spreads through the Heart Pirates."
+      }
+    ],
+    "details": [
+      "Not every apple in his basket is a bomb.",
+      "He attacks Whitebeard with a scythe at Marineford.",
+      "His horse has a separate Devil Fruit from his own."
+    ],
+    "birthday": "October 18th",
+    "height": "342 cm (11’3”)",
+    "origin": "North Blue",
+    "laterStory": [
+      {
+        "title": "Impel Down and Marineford",
+        "paragraphs": [
+          "Doc Q is poisoned with the crew at Impel Down and saved by Shiryu’s antidote. He joins the attack that kills Whitebeard and later becomes a Titanic Captain as Teach takes territory."
+        ]
+      },
+      {
+        "title": "Winner Island and Hachinosu",
+        "paragraphs": [
+          "Doc Q uses his fruit on the Heart Pirates during the ambush at Winner Island. Law breaks the effect with Haki. Doc Q also attacks from Stronger's back, but the Heart Pirates fight off several of his attempts.",
+          "Teach's crew eventually wins, while Bepo escapes with Law. Doc Q returns to Hachinosu and attends the captains' discussion of their next moves."
+        ]
+      }
+    ]
   }
 ]
