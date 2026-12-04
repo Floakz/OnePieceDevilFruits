@@ -40,6 +40,8 @@ test('each listing page has matching canonical and structured data URLs', () => 
     assert.equal(first.canonical, 'https://onepiecedevilfruits.com/characters');
     assert.equal(second.canonical, 'https://onepiecedevilfruits.com/characters/page/2');
     assert.notEqual(first.title, second.title);
+    assert.match(first.title, /Thriller Bark/);
+    assert.match(first.description, /Thriller Bark/);
     assert.equal(second.jsonLd.url, second.canonical);
 });
 
@@ -57,4 +59,13 @@ test('fruit links match the named current or previous user rather than assuming 
     assert.equal(findFruitUserCharacter(index, ace.fruitId, 'Gem'), undefined);
     assert.equal(findFruitUserCharacter(index, gem.fruitId, 'Unknown'), undefined);
     assert.equal(findFruitUserCharacter(index, gem.fruitId, ''), undefined);
+    const tremor = fruits.find(fruit => fruit.name === 'Tremor-Tremor Fruit');
+    assert.equal(findFruitUserCharacter(index, tremor.id, 'Marshall D. Teach')?.slug, 'marshall-d-teach');
+    assert.equal(findFruitUserCharacter(index, tremor.id, 'Edward Newgate')?.slug, 'edward-newgate');
+    const clear = fruits.find(fruit => fruit.name === 'Clear-Clear Fruit');
+    assert.equal(findFruitUserCharacter(index, clear.id, 'Absalom')?.slug, 'absalom');
+    assert.equal(findFruitUserCharacter(index, clear.id, 'Shiryu'), undefined);
+    const magnet = fruits.find(fruit => fruit.name === 'Magnet-Magnet Fruit');
+    assert.equal(findFruitUserCharacter(index, magnet.id, 'Captain John')?.slug, 'captain-john');
+    assert.equal(findFruitUserCharacter(index, magnet.id, 'Eustass Kid'), undefined);
 });

@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 import { BLIND_RANKING_PAGE } from '../src/lib/blindRanking.js';
 import { FINDER_PAGE } from '../src/lib/fruitFinder.js';
 import { GUESSER_PAGE } from '../src/lib/fruitGuesser.js';
-import { paginateCharacters, characterPageUrl, CHARACTER_INTRO, getCharacterStory } from '../src/lib/characterCatalog.js';
+import { paginateCharacters, characterPageUrl, CHARACTER_INTRO, getCharacterFruits, getCharacterStory } from '../src/lib/characterCatalog.js';
 import { getCharacterSeo, getCharactersSeo } from '../src/lib/characterSeo.js';
 import { findFruitUserCharacter } from '../src/lib/characterLinks.js';
 import { FOOTER_NAVIGATION } from '../src/lib/footerNavigation.js';
@@ -223,13 +223,12 @@ for (const character of characterData) {
         <img src="${character.portrait}" alt="${escapeHtml(character.name)}" width="200" height="260">
         <p>${escapeHtml(character.about)}</p>
         <h2>Quick facts</h2><dl>${facts.map(([label, value]) => `<dt>${label}</dt><dd>${escapeHtml(value)}</dd>`).join('')}</dl>
-        <section id="background"><h2>Background</h2>${paragraphs(character.background)}</section>
-        <section id="personality"><h2>Personality</h2>${paragraphs(character.personality)}</section>
-        <section id="abilities"><h2>Abilities and fighting style</h2><h3>${escapeHtml(character.fruitName)}</h3>${paragraphs(character.combat)}
-        <a href="/fruit/${slugify(character.fruitName)}">View fruit details</a></section>
-        <section id="relationships"><h2>Relationships</h2><dl>${character.relationships.map(relationship => `<dt>${escapeHtml(relationship.name)}</dt><dd>${escapeHtml(relationship.text)}</dd>`).join('')}</dl></section>
-        <h2>Details and trivia</h2><ul>${character.details.map(detail => `<li>${escapeHtml(detail)}</li>`).join('')}</ul>
         <section id="story" aria-labelledby="story-title"><h2 id="story-title">${escapeHtml(character.name)}’s story</h2>${story.sections.map(section => `<section><h3>${escapeHtml(section.title)}</h3>${paragraphs(section.paragraphs)}</section>`).join('')}</section>
+        <section id="abilities"><h2>Devil Fruit and fighting style</h2><h3>${escapeHtml(character.fruitName)}</h3>${paragraphs(character.combat)}
+        ${getCharacterFruits(character).map(fruit => `<a href="/fruit/${slugify(fruit.fruitName)}">${escapeHtml(fruit.fruitName)} details</a>`).join(' ')}</section>
+        <section id="personality"><h2>Personality and relationships</h2><section><h3>Personality</h3>${paragraphs(character.personality)}</section>
+        <section id="relationships"><h3>Relationships</h3><dl>${character.relationships.map(relationship => `<dt>${escapeHtml(relationship.name)}</dt><dd>${escapeHtml(relationship.text)}</dd>`).join('')}</dl></section></section>
+        <h2>Details and trivia</h2><ul>${character.details.map(detail => `<li>${escapeHtml(detail)}</li>`).join('')}</ul>
         </article><section><h2>More familiar faces</h2>${characterLinks(related)}</section></main>`;
     await writeRoute(route, renderDocument({ ...seo, structuredData: seo.jsonLd }, content));
 }

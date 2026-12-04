@@ -14,6 +14,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--scraper", required=True, type=Path)
     parser.add_argument("--output", type=Path, default=Path(".character-research.local"))
+    parser.add_argument("--sources", type=Path, help="Optional JSON array of article URLs to research before publishing new profiles")
     args = parser.parse_args()
     sys.path.insert(0, str(args.scraper.resolve()))
 
@@ -23,16 +24,20 @@ def main():
 
     root = Path(__file__).resolve().parent.parent
     profiles = json.loads((root / "src/data/characterProfiles.json").read_text(encoding="utf-8"))
+    sources = json.loads(args.sources.read_text(encoding="utf-8")) if args.sources else [profile["source"] for profile in profiles]
+    if not sources or not all(isinstance(url, str) and OnepieceSpider.character_link(url) for url in sources):
+        raise SystemExit("Sources must be a nonempty JSON array of One Piece Wiki article URLs.")
+    sources = list(dict.fromkeys(sources))
     output = args.output.resolve()
     temporary = output.with_name(output.name + ".partial.local")
     temporary.unlink(missing_ok=True)
 
     class RosterSpider(OnepieceSpider):
-        name = "arabasta_roster"
+        name = "character_roster"
 
         async def start(self):
-            for profile in profiles:
-                yield self.article_request(profile["source"])
+            for url in sources:
+                yield self.article_request(url)
 
     settings = Settings()
     settings.setmodule("one_piece_character_data_scraper.settings")
@@ -45,9 +50,9 @@ def main():
         raise SystemExit("No research exported. Check the crawl errors above.")
     records = json.loads(temporary.read_text(encoding="utf-8"))
     fetched = {record["article"]["url"] for item in records for record in item.values()}
-    missing = {profile["source"] for profile in profiles} - fetched
+    missing = set(sources) - fetched
     failures = [error for item in records for record in item.values() for error in record.get("crawl_errors", [])]
-    print(f"Exported {len(records)}/{len(profiles)} profiles; {len(failures)} section errors.")
+    print(f"Exported {len(records)}/{len(sources)} profiles; {len(failures)} section errors.")
     if missing or failures:
         raise SystemExit(f"Incomplete research. Missing pages: {sorted(missing)}; section errors: {failures}")
     temporary.replace(output)
