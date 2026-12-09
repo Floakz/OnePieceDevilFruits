@@ -1,11 +1,16 @@
 # Characters
 
 The Characters tab lives at `/characters`, separate from the fruit catalog.
-Its 23 profiles cover Devil Fruit users introduced by the end of Arabasta
-whose fruits already exist in `public/data/fruits_v16.json`. Ace represents the
-Flame-Flame Fruit in this period, even though the fruit catalog lists Sabo as its
-current user. Apis and Eric are labeled non-canon and cover the anime-only
-Warship Island story. Users introduced after Arabasta are excluded.
+Its 54 profiles cover Devil Fruit users introduced by the end of Thriller Bark
+whose fruits already exist in `public/data/fruits_v16.json`. Eligibility follows
+the character's first appearance, not the fruit's debut. For example, Van Augur
+appears in Jaya even though his fruit is not revealed until much later. Blamenco
+and Shiryu debut after the cutoff and are excluded.
+
+Previous fruit users are included when they meet the cutoff: Ace, Whitebeard,
+Absalom, and Captain John have their own profiles. Apis and Eric are labeled
+non-canon and cover the anime-only Warship Island story. No other pre-cutoff
+anime-only users currently have fruits in the catalog.
 
 `src/data/characterProfiles.json` is the curated content source. Profiles have
 Japanese and romanized names, a short card description, background, personality,
@@ -15,13 +20,34 @@ several years. Fruit classifications reflect what was known in the early story.
 Character introductions can precede their fruit's debut: Alvida first
 appears in Romance Dawn, for example.
 
-Character stories are displayed as regular sections with arc headings.
-`story` covers events through Arabasta or Warship Island. The optional
+Profiles read in this order: quick facts, story, Devil Fruit and fighting style,
+personality and relationships, details and trivia, then the gallery and related
+characters. There is no contents navigation or collapsed story content. The
+fruit panels retain the same styling and links, including both of Blackbeard's
+fruits. The `combat` paragraphs are displayed below them.
+
+`getCharacterStory` combines `background` as an Origins subsection, `story`, and
+`laterStory` into one continuous biography after quick facts. An empty `background`
+omits the Origins heading for characters without a separate early history.
+`story` contains the main introductory arc. Set `storyTitle` for its heading;
+older profiles default to Through Arabasta or Warship Island. The optional
 `laterStory` array contains titled sections with `paragraphs` covering later
 manga events, including cover stories and ongoing arcs where relevant.
-The full story is visible in both React and the prerendered HTML.
-Source metadata is retained
-for research and is not displayed on the website.
+Keep earlier events in Origins even if they were revealed by a later flashback;
+the later section should describe its own events rather than repeat the backstory.
+Use connected paragraphs with clear causes and consequences, while keeping
+relationship notes focused on the people involved rather than repeating plot.
+React and prerendered pages use the same story order and section grouping.
+
+The debut cutoff does not limit biographies. Later events through each character's
+latest researched appearance are visible in both React and the prerendered HTML.
+Short-lived characters are kept brief where the source has little to add.
+The authored file retains `source` and `researchedOn` for research. The asset
+generator includes only an explicit list of public profile fields, excluding
+research URLs, research dates, and any unlisted editorial fields from the JSON
+sent to browsers in both development and production. Those references are also
+absent from the compact index and prerendered pages. Research-only edits do not
+change the published biography's content hash.
 
 Cards reuse the fruit card styles, including the floating fruit image, large
 name, original names below it, and portrait beside the text. Detail pages reuse
@@ -70,16 +96,26 @@ character's data cannot stay behind.
 Fruit detail pages link current and previous users to published profiles when
 both the name and fruit match. Names can match the profile's English, Japanese,
 romanized name, or alias. This keeps Sabo's name separate from Ace's profile.
-No separate link list is needed for new profiles.
+No separate link list is needed for new profiles. An optional `additionalFruits`
+array uses the same `fruitId`, `fruitName`, `fruitType`, and `fruitRomanizedName`
+fields as the primary fruit. Blackbeard uses it for the Tremor-Tremor Fruit.
+Both fruits appear on his profile, work in search, and link back to him from
+their fruit pages. Matching still checks the named user, so Whitebeard and
+Blackbeard can share a fruit without sharing a profile.
 
 ## Research
 
-The user's existing scraper was run on 2026-10-25. All 21 profiles were exported,
+The user's existing scraper was run on 2026-10-25. The initial 21 canon profiles were exported,
 with 47 responses and no section errors. Full articles and available linked tabs
 were used for the expanded biographies and later stories. The Warship Island
 profiles use the existing fruit records and episode references. Later manga
 coverage is a summary of each character’s major events, including Elbaph for
 characters still active in that arc.
+
+On 2026-12-03, the same scraper exported 32 additional candidate pages with no
+section errors. Thirty-one were published; Blamenco was excluded after his debut
+was checked. This export is `.thriller-bark-research.local`. The original research
+and existing 23 authored profiles were retained.
 
 To refresh research from PowerShell at the website root:
 
@@ -94,10 +130,17 @@ profiles or section failures cause a nonzero exit. The raw export is
 `.character-research.local`, ignored by Git and outside the published files.
 Refreshing research does not overwrite the authored profiles.
 
-Portraits reuse the site's local art. Some depict later outfits; they have not
-all been replaced with Arabasta-era portraits. Ace uses his own local portrait
-rather than the Flame-Flame Fruit's current-user image. Fandom's image CDN
-returned HTTP 403 during this session, so no new portraits were downloaded.
+To research candidates before adding them to the published roster, put their
+wiki article URLs in a local JSON array and pass `--sources <file>` and
+`--output <file.local>`. Source URLs are validated before crawling. This keeps
+unreviewed profiles out of the website.
+
+Portraits reuse the site's local art and may depict later outfits. Ace,
+Whitebeard, and Absalom use their own portraits instead of the current fruit
+owner's image. Captain John uses the site's neutral placeholder: the wiki's
+image CDN returned HTTP 403 when his portrait was requested. Set `showFruitGallery`
+to `false` when a fruit's shared gallery shows a different user, as with Absalom
+and Captain John. This does not affect the fruit page's own gallery.
 
 ## Checks
 

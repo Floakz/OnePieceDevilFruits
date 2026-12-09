@@ -1,3 +1,5 @@
+import { siteUrl } from './siteUrls.js';
+
 function legalDocument(path, label, description) {
     return {
         path,
@@ -5,7 +7,7 @@ function legalDocument(path, label, description) {
         seo: {
             title: `${label} | One Piece Devil Fruits`,
             description,
-            canonical: `https://onepiecedevilfruits.com${path}`,
+            canonical: siteUrl(path),
         },
     };
 }

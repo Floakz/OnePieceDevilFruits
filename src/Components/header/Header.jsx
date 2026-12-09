@@ -111,7 +111,7 @@ export default function Header({ headerShown, headerTitle, compact = false }) {
     const location = useLocation();
 
     const isMiniGamesActive =
-        location.pathname === "/blind-ranking" ||
+        location.pathname.startsWith("/blind-ranking") ||
         location.pathname.startsWith("/fruit-finder") ||
         location.pathname.startsWith("/fruit-guesser") ||
         location.pathname.startsWith("/grand-run") ||
@@ -164,7 +164,7 @@ export default function Header({ headerShown, headerTitle, compact = false }) {
                                     </NavLink>
 
                                     <NavLink
-                                        to="/paramecia"
+                                        to="/paramecia/"
                                         className={({ isActive }) =>
                                             ` ${isActive ? styles.dropItemActive : ""} ${styles.dropdownItem}`
                                         }
@@ -173,7 +173,7 @@ export default function Header({ headerShown, headerTitle, compact = false }) {
                                     </NavLink>
 
                                     <NavLink
-                                        to="/logia"
+                                        to="/logia/"
                                         className={({ isActive }) =>
                                             ` ${isActive ? styles.dropItemActive : ""} ${styles.dropdownItem}`
                                         }
@@ -182,7 +182,7 @@ export default function Header({ headerShown, headerTitle, compact = false }) {
                                     </NavLink>
 
                                     <NavLink
-                                        to="/zoan"
+                                        to="/zoan/"
                                         className={({ isActive }) =>
                                             ` ${isActive ? styles.dropItemActive : ""} ${styles.dropdownItem}`
                                         }
@@ -191,7 +191,7 @@ export default function Header({ headerShown, headerTitle, compact = false }) {
                                     </NavLink>
 
                                     <NavLink
-                                        to="/community"
+                                        to="/community/"
                                         className={({ isActive }) =>
                                             ` ${isActive ? styles.dropItemActive : ""} ${styles.dropdownItem}`
                                         }
@@ -201,7 +201,7 @@ export default function Header({ headerShown, headerTitle, compact = false }) {
                                 </div>
                             </div>
 
-                            <NavLink to="/characters" className={({ isActive }) => `menuOption ${styles.menuOptionWrapper} ${isActive ? "isActive" : ""}`}>
+                            <NavLink to="/characters/" className={({ isActive }) => `menuOption ${styles.menuOptionWrapper} ${isActive ? "isActive" : ""}`}>
                                 Characters
                             </NavLink>
 
@@ -212,7 +212,7 @@ export default function Header({ headerShown, headerTitle, compact = false }) {
 
                                 <div className={styles.menuItemDropdownWrapper}>
                                     <NavLink
-                                        to="/fruit-finder"
+                                        to="/fruit-finder/"
                                         className={({ isActive }) =>
                                             ` ${isActive ? styles.dropItemActive : ""} ${styles.dropdownItem}`
                                         }
@@ -220,15 +220,15 @@ export default function Header({ headerShown, headerTitle, compact = false }) {
                                         FRUIT FINDER
                                     </NavLink>
 
-                                    <NavLink to="/blind-ranking" className={({ isActive }) => `${isActive ? styles.dropItemActive : ''} ${styles.dropdownItem}`}>
+                                    <NavLink to="/blind-ranking/" className={({ isActive }) => `${isActive ? styles.dropItemActive : ''} ${styles.dropdownItem}`}>
                                         BLIND RANKING
                                     </NavLink>
 
-                                    <NavLink to="/fruit-guesser" className={({ isActive }) => `${isActive ? styles.dropItemActive : ''} ${styles.dropdownItem}`}>
+                                    <NavLink to="/fruit-guesser/" className={({ isActive }) => `${isActive ? styles.dropItemActive : ''} ${styles.dropdownItem}`}>
                                         FRUIT GUESSER
                                     </NavLink>
                                     <NavLink
-                                        to="/grand-run"
+                                        to="/grand-run/"
                                         className={({ isActive }) =>
                                             ` ${isActive ? styles.dropItemActive : ""} ${styles.dropdownItem}`
                                         }
@@ -242,7 +242,7 @@ export default function Header({ headerShown, headerTitle, compact = false }) {
                             </div>
 
                             <NavLink
-                                to="/crew-wars"
+                                to="/crew-wars/"
                                 className={({ isActive }) =>
                                     `menuOption ${isActive ? "isActive" : ""}`
                                 }
@@ -253,7 +253,7 @@ export default function Header({ headerShown, headerTitle, compact = false }) {
 
                             <div className={styles.menuOptionWrapper}>
                                 <NavLink
-                                    to="/quizzes"
+                                    to="/quizzes/"
                                     className={({ isActive }) =>
                                         `menuOption ${isActive ? "isActive" : ""}`
                                     }
@@ -263,7 +263,7 @@ export default function Header({ headerShown, headerTitle, compact = false }) {
                             </div>
 
                             <NavLink
-                                to="/daily-fight"
+                                to="/daily-fight/"
                                 className={({ isActive }) =>
                                     `menuOption ${isActive ? "isActive" : ""}`
                                 }
@@ -272,7 +272,7 @@ export default function Header({ headerShown, headerTitle, compact = false }) {
                             </NavLink>
 
                             {POLL_ENABLED && <NavLink
-                                to="/poll"
+                                to="/poll/"
                                 className={({ isActive }) => `${styles.pollNavLink} ${styles.menuOptionWrapper} ${isActive ? styles.pollNavLinkActive : ""}`}
                             >
                                 COMMUNITY POLL <span className={styles.newMenuItem}>NEW</span>
@@ -295,7 +295,7 @@ export default function Header({ headerShown, headerTitle, compact = false }) {
                                 </NavLink>
 
                                 <NavLink
-                                    to="/paramecia"
+                                    to="/paramecia/"
                                     onClick={() => setIsMobileMenuOpen(false)}
                                     className={({ isActive }) =>
                                         ` ${isActive ? styles.dropItemActive : ""} ${styles.dropdownItem}`
@@ -305,7 +305,7 @@ export default function Header({ headerShown, headerTitle, compact = false }) {
                                 </NavLink>
 
                                 <NavLink
-                                    to="/logia"
+                                    to="/logia/"
                                     onClick={() => setIsMobileMenuOpen(false)}
                                     className={({ isActive }) =>
                                         ` ${isActive ? styles.dropItemActive : ""} ${styles.dropdownItem}`
@@ -315,7 +315,7 @@ export default function Header({ headerShown, headerTitle, compact = false }) {
                                 </NavLink>
 
                                 <NavLink
-                                    to="/zoan"
+                                    to="/zoan/"
                                     onClick={() => setIsMobileMenuOpen(false)}
                                     className={({ isActive }) =>
                                         ` ${isActive ? styles.dropItemActive : ""} ${styles.dropdownItem}`
@@ -325,7 +325,7 @@ export default function Header({ headerShown, headerTitle, compact = false }) {
                                 </NavLink>
 
                                 <NavLink
-                                    to="/community"
+                                    to="/community/"
                                     onClick={() => setIsMobileMenuOpen(false)}
                                     className={({ isActive }) =>
                                         ` ${isActive ? styles.dropItemActive : ""} ${styles.dropdownItem}`
@@ -334,13 +334,13 @@ export default function Header({ headerShown, headerTitle, compact = false }) {
                                     COMMUNITY
                                 </NavLink>
 
-                                <NavLink to="/characters" onClick={() => setIsMobileMenuOpen(false)}
+                                <NavLink to="/characters/" onClick={() => setIsMobileMenuOpen(false)}
                                     className={({ isActive }) => `${isActive ? styles.dropItemActive : ""} ${styles.dropdownItem}`}>
                                     Characters
                                 </NavLink>
 
                                 {POLL_ENABLED && <NavLink
-                                    to="/poll"
+                                    to="/poll/"
                                     onClick={() => setIsMobileMenuOpen(false)}
                                     className={({ isActive }) => `${styles.pollNavLink} ${styles.mobilePollNavLink} ${styles.newFeatureLink} ${isActive ? styles.pollNavLinkActive : ""}`}
                                 >
@@ -350,7 +350,7 @@ export default function Header({ headerShown, headerTitle, compact = false }) {
                                 <div className={styles.mobileGameLinks} role="group" aria-label="Pirate Games">
                                     <div className={styles.mobileGamesHeading}>Pirate Games</div>
                                     <NavLink
-                                        to="/fruit-finder"
+                                        to="/fruit-finder/"
                                         onClick={() => setIsMobileMenuOpen(false)}
                                         className={({ isActive }) =>
                                             ` ${isActive ? styles.dropItemActive : ""} ${styles.dropdownItem}`
@@ -358,19 +358,19 @@ export default function Header({ headerShown, headerTitle, compact = false }) {
                                     >
                                         FRUIT FINDER
                                     </NavLink>
-                                    <NavLink to="/blind-ranking" onClick={() => setIsMobileMenuOpen(false)} className={({ isActive }) => `${isActive ? styles.dropItemActive : ''} ${styles.dropdownItem}`}>
+                                    <NavLink to="/blind-ranking/" onClick={() => setIsMobileMenuOpen(false)} className={({ isActive }) => `${isActive ? styles.dropItemActive : ''} ${styles.dropdownItem}`}>
                                         BLIND RANKING
                                     </NavLink>
-                                    <NavLink to="/fruit-guesser" onClick={() => setIsMobileMenuOpen(false)} className={({ isActive }) => `${isActive ? styles.dropItemActive : ''} ${styles.dropdownItem}`}>
+                                    <NavLink to="/fruit-guesser/" onClick={() => setIsMobileMenuOpen(false)} className={({ isActive }) => `${isActive ? styles.dropItemActive : ''} ${styles.dropdownItem}`}>
                                         FRUIT GUESSER
                                     </NavLink>
-                                    <NavLink to="/crew-wars" onClick={() => setIsMobileMenuOpen(false)} className={({ isActive }) => `${isActive ? styles.dropItemActive : ''} ${styles.dropdownItem}`}>
+                                    <NavLink to="/crew-wars/" onClick={() => setIsMobileMenuOpen(false)} className={({ isActive }) => `${isActive ? styles.dropItemActive : ''} ${styles.dropdownItem}`}>
                                         CREW WARS
                                     </NavLink>
                                 </div>
 
                                 <NavLink
-                                    to="/quizzes"
+                                    to="/quizzes/"
                                     onClick={() => setIsMobileMenuOpen(false)}
                                     className={({ isActive }) =>
                                         ` ${isActive ? styles.dropItemActive : ""} ${styles.dropdownItem}`
@@ -380,7 +380,7 @@ export default function Header({ headerShown, headerTitle, compact = false }) {
                                 </NavLink>
 
                                 <NavLink
-                                    to="/grand-run"
+                                    to="/grand-run/"
                                     onClick={() => setIsMobileMenuOpen(false)}
                                     className={({ isActive }) =>
                                         ` ${isActive ? styles.dropItemActive : ""} ${styles.dropdownItem}`
@@ -390,7 +390,7 @@ export default function Header({ headerShown, headerTitle, compact = false }) {
                                 </NavLink>
 
                                 <NavLink
-                                    to="/daily-fight"
+                                    to="/daily-fight/"
                                     onClick={() => setIsMobileMenuOpen(false)}
                                     className={({ isActive }) =>
                                         ` ${isActive ? styles.dropItemActive : ""} ${styles.dropdownItem}`

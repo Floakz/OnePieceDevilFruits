@@ -1,3 +1,4 @@
+import { withTrailingSlash } from '../../lib/siteUrls.js';
 import { Link } from 'react-router-dom';
 import FruitImage from '../../Components/FruitImage.jsx';
 import CharacterPortrait from './CharacterPortrait.jsx';
@@ -5,7 +6,7 @@ import '../../Components/fruitcardstyle.css';
 import styles from './characters.module.css';
 
 export default function CharacterCard({ profile }) {
-    return <Link to={`/characters/${profile.slug}`} className={`fruitCard-wrapper cardClickable ${styles.characterCard}`}>
+    return <Link to={withTrailingSlash(`/characters/${profile.slug}`)} className={`fruitCard-wrapper cardClickable ${styles.characterCard}`}>
         <div className={`info-wrapper ${styles.cardInfo}`}>
             <div>
                 <FruitImage fruit={{ id: profile.fruitId, name: profile.fruitName }} className="fruitImg" loading="lazy" />

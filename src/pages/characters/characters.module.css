@@ -296,6 +296,12 @@
     font-size: 1.4rem;
 }
 
+.fruitPanels {
+    display: grid;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
 .powerPanel {
     display: grid;
     grid-template-columns: 160px minmax(0, 1fr) minmax(0, 1fr);

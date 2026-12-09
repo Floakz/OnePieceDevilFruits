@@ -1,3 +1,4 @@
+import { withTrailingSlash } from '../../../lib/siteUrls.js';
 import FruitImage from '../../../Components/FruitImage.jsx';
 import styles from './dailyFight.module.css'
 import Header from '../../../Components/header/Header'
@@ -320,7 +321,7 @@ export default function DailyFight() {
             <Seo
                 title="Daily One Piece Matchup – Vote Your Winner in Today's 1v1 Battle!"
                 description="Who wins today's One Piece 1v1 fight? Vote between two random characters and their Devil Fruits. New battles every day — join the fight and see which side wins!"
-                canonical="https://onepiecedevilfruits.com/daily-fight"
+                canonical="https://onepiecedevilfruits.com/daily-fight/"
             />
 
             <Header headerShown={false} />
@@ -364,7 +365,7 @@ export default function DailyFight() {
                                     className={styles.fruitName}
                                     onClick={(e) => {
                                         e.stopPropagation();
-                                        navigate(`/fruit/${leftOption.fruitId}`)
+                                        navigate(withTrailingSlash(`/fruit/${leftOption.fruitId}`))
                                     }}
                                 >
                                     {leftOption.fruit}
@@ -382,7 +383,7 @@ export default function DailyFight() {
                                     className={styles.fruitName}
                                     onClick={(e) => {
                                         e.stopPropagation();
-                                        navigate(`/fruit/${rightOption.fruitId}`)
+                                        navigate(withTrailingSlash(`/fruit/${rightOption.fruitId}`))
                                     }}
                                 >
                                     {rightOption.fruit}

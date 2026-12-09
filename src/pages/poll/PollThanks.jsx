@@ -16,7 +16,7 @@ export default function PollThanks() {
 
     useEffect(() => {
         if (session.status === 'ready' && !session.ballot) {
-            navigate('/poll', { replace: true });
+            navigate('/poll/', { replace: true });
         }
     }, [navigate, session.ballot, session.status]);
 
@@ -35,7 +35,7 @@ export default function PollThanks() {
             <Seo
                 title={`Thanks for Voting - Community Poll ${POLL_YEAR}`}
                 description="Your Devil Fruit poll ballot has been recorded."
-                canonical="https://onepiecedevilfruits.com/poll/thanks"
+                canonical="https://onepiecedevilfruits.com/poll/thanks/"
                 noindex
             />
             <PollLayout>

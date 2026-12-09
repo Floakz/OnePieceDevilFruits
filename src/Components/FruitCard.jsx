@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { withTrailingSlash } from '../lib/siteUrls.js';
 import './fruitcardstyle.css';
 import { slugify } from '../lib/slugify.js';
 import FruitImage from './FruitImage.jsx';
@@ -7,7 +8,7 @@ import { GUESSER_PREVIEW_FRUIT_ID } from '../lib/fruitGuesser.js';
 export default function FruitCard(props) {
 
     const Wrapper = props.clickable ? Link : 'div';
-    const wrapperProps = props.clickable ? { to: `/fruit/${slugify(props.name)}` } : {};
+    const wrapperProps = props.clickable ? { to: withTrailingSlash(`/fruit/${slugify(props.name)}`) } : {};
     const about = props.about || '';
     const displayedAbout = about.length > 215
         ? `${about.slice(0, 212).trimEnd()}...`

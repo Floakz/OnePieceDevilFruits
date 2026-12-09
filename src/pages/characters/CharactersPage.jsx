@@ -59,7 +59,7 @@ export default function CharactersPage() {
             </div>
             {!visible.length && <div className={styles.empty}>
                 <h2>No characters found</h2><p>Try another name or clear the filters to see everyone.</p>
-                <button className={styles.button} type="button" onClick={() => navigate('/characters', { replace: true })}>Show all characters</button>
+                <button className={styles.button} type="button" onClick={() => navigate('/characters/', { replace: true })}>Show all characters</button>
             </div>}
         </main>
         <FruitPagination basePath="/characters" currentPage={currentPage} totalPages={totalPages} queryParams={queryParams}

@@ -1,3 +1,4 @@
+import { withTrailingSlash } from '../../lib/siteUrls.js';
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import Header from '../../Components/header/Header.jsx';
@@ -215,7 +216,7 @@ function GuesserGame({ fruits, run, onGuess, onPlayAgain, onMenu }) {
         {complete && <section className={`${styles.result} ${round.phase === 'won' ? styles.resultWon : ''}`} aria-labelledby="guesser-result-title">
             <div>
                 <h1 id="guesser-result-title" ref={resultHeading} tabIndex={-1}>{round.phase === 'won' ? `Correct! ${round.guesses.length}/${MAX_GUESSES} guesses` : 'Out of guesses'}</h1>
-                <Link className={styles.answerLink} to={`/fruit/${slugify(target.name)}`}>{target.name} <span aria-hidden="true">↗</span></Link>
+                <Link className={styles.answerLink} to={withTrailingSlash(`/fruit/${slugify(target.name)}`)}>{target.name} <span aria-hidden="true">↗</span></Link>
                 {target.romanizedName && <p className={styles.originalName}>{target.romanizedName}</p>}
             </div>
             <button className={`${styles.primaryButton} ${styles.desktopReplay}`} type="button" onClick={playAgain}>Play again <span aria-hidden="true">↻</span></button>

@@ -1,5 +1,6 @@
 import { POLL_ENABLED } from './pollConfig.js';
 import { LEGAL_DOCUMENTS } from './legalDocuments.js';
+import { withTrailingSlash } from './siteUrls.js';
 
 export const FOOTER_NAVIGATION = [
     ['Explore', [
@@ -21,4 +22,4 @@ export const FOOTER_NAVIGATION = [
         ['Quizzes', '/quizzes'],
     ]],
     ['Legal', Object.values(LEGAL_DOCUMENTS).map(({ label, path }) => [label, path])],
-];
+].map(([heading, links]) => [heading, links.map(([label, path]) => [label, withTrailingSlash(path)])]);

@@ -7,7 +7,7 @@ export default function PageNotFound() {
 
     return (
         <>
-            <Seo title="Page not found" noindex canonical="https://onepiecedevilfruits.com/404" />
+            <Seo title="Page not found" noindex canonical="https://onepiecedevilfruits.com/404/" />
 
             <Header headerShown={false} />
             <div className={styles.errorWrapper}>

@@ -6,7 +6,7 @@ export const GUESSER_PREVIEW_FRUIT_ID = 'db98e40b-2313-4acd-82e2-599f6694f100';
 export const GUESSER_PREVIEW_FRUIT_NAME = 'Flame-Flame Fruit';
 export const GUESSER_PAGE = {
     path: '/fruit-guesser',
-    url: 'https://onepiecedevilfruits.com/fruit-guesser',
+    url: 'https://onepiecedevilfruits.com/fruit-guesser/',
     title: 'Fruit Guesser — One Piece Devil Fruit Guessing Game',
     description: 'Guess the mystery One Piece Devil Fruit from its silhouette in seven tries. Compare types, abilities, arcs and stats, then play again with a new random fruit.',
 };

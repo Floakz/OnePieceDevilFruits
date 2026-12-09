@@ -1,3 +1,4 @@
+import { withTrailingSlash } from '../../lib/siteUrls.js';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import FruitImage from '../../Components/FruitImage.jsx';
@@ -66,7 +67,7 @@ export default function PollVote() {
 
     useEffect(() => {
         if (session.status === 'ready' && session.ballot) {
-            navigate('/poll/thanks', { replace: true });
+            navigate('/poll/thanks/', { replace: true });
         }
     }, [navigate, session.ballot, session.status]);
 
@@ -128,7 +129,7 @@ export default function PollVote() {
         setSubmitError('');
         try {
             await createPollBallot(session.user.uid, slots);
-            navigate('/poll/thanks', { replace: true });
+            navigate('/poll/thanks/', { replace: true });
         } catch (error) {
             console.error('Poll ballot submission failed:', error);
             setSubmitError(errorText(error));
@@ -145,7 +146,7 @@ export default function PollVote() {
             <Seo
                 title={`Vote - Community's Favorite Devil Fruits ${POLL_YEAR}`}
                 description={`Choose and rank your top three Devil Fruits in the ${POLL_YEAR} community poll.`}
-                canonical="https://onepiecedevilfruits.com/poll/vote"
+                canonical="https://onepiecedevilfruits.com/poll/vote/"
                 noindex
             />
             <PollLayout>
@@ -303,7 +304,7 @@ export default function PollVote() {
                                             </button>
                                             <a
                                                 className={styles.fruitDetailsLink}
-                                                href={`/fruit/${slugify(fruit.name)}`}
+                                                href={withTrailingSlash(`/fruit/${slugify(fruit.name)}`)}
                                                 target="_blank"
                                                 rel="noopener noreferrer"
                                                 aria-label={`View ${fruit.name} details in a new tab`}
