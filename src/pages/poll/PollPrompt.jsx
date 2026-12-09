@@ -66,7 +66,7 @@ export default function PollPrompt() {
                     ×
                 </button>
                 <div className={styles.pollPromptActions}>
-                    <Link className={styles.primaryButton} to="/poll/vote" onClick={dismiss}>
+                    <Link className={styles.primaryButton} to="/poll/vote/" onClick={dismiss}>
                         Vote now
                     </Link>
                 </div>

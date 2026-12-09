@@ -43,6 +43,6 @@ export function paginateCharacters(profiles, { query = '', group = 'all', page =
 export function characterPageUrl(page, queryParams = {}) {
     const params = new URLSearchParams(queryParams);
     params.delete('page');
-    const path = page > 1 ? `/characters/page/${page}` : '/characters';
+    const path = page > 1 ? `/characters/page/${page}/` : '/characters/';
     return params.size ? `${path}?${params}` : path;
 }

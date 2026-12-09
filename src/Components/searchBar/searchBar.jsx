@@ -1,3 +1,4 @@
+import { withTrailingSlash } from '../../lib/siteUrls.js';
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import useFruits from '../../hooks/useFruits.js';
@@ -115,7 +116,7 @@ function FruitSearchBar() {
     }, [query, fruits]);
 
     return <SearchBarContent query={query} setQuery={setQuery} results={results} items={fruits} status={status} retry={retry}
-        select={fruit => navigate(`/fruit/${slugify(fruit.name)}`)}
+        select={fruit => navigate(withTrailingSlash(`/fruit/${slugify(fruit.name)}`))}
         getKey={fruit => fruit.id} getLabel={fruit => `${fruit.name}${fruit.romanizedName ? ` · ${fruit.romanizedName}` : ''}`}
         placeholder="Fruit name or user…" searchLabel="Search fruits by name or user"
         randomLabel="Discover a random fruit" randomTitle="Random fruit" resultLabel="Matching fruits"
@@ -127,7 +128,7 @@ function CharacterSearchBar({ query = '', onQueryChange = () => {}, group = 'all
     const results = useMemo(() => query.trim() ? filterCharacters(characterIndex, query, group).slice(0, 10) : [], [query, group]);
 
     return <SearchBarContent query={query} setQuery={onQueryChange} results={results} items={characterIndex} status="ready"
-        select={profile => navigate(`/characters/${profile.slug}`)}
+        select={profile => navigate(withTrailingSlash(`/characters/${profile.slug}`))}
         getKey={profile => profile.slug}
         getLabel={profile => `${profile.name}${profile.romanizedName ? ` · ${profile.romanizedName}` : ''}`}
         placeholder="Name, alias, or Devil Fruit…" searchLabel="Search characters by name, alias, or Devil Fruit"

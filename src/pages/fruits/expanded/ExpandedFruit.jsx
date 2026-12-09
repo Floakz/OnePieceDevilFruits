@@ -1,3 +1,4 @@
+import { withTrailingSlash } from '../../../lib/siteUrls.js';
 import Header from '../../../Components/header/Header';
 import Footer from '../../../Components/footer/footer';
 import Seo from '../../../Components/Seo';
@@ -37,7 +38,7 @@ function SectionTitle({ id, as: heading = 'h2', emoji, children }) {
 
 function FruitUser({ fruitId, name }) {
     const character = findFruitUserCharacter(characterIndex, fruitId, name);
-    return character ? <Link className={styles.arcLink} to={`/characters/${character.slug}`}>{name}</Link>
+    return character ? <Link className={styles.arcLink} to={withTrailingSlash(`/characters/${character.slug}`)}>{name}</Link>
         : <span>{name || 'Unknown'}</span>;
 }
 
@@ -58,7 +59,7 @@ export default function ExpandedFruit() {
 
     useEffect(() => {
         if (matchedFruit && id !== slugify(matchedFruit.name)) {
-            navigate({ pathname: `/fruit/${slugify(matchedFruit.name)}`, search: location.search, hash: location.hash }, { replace: true });
+            navigate({ pathname: withTrailingSlash(`/fruit/${slugify(matchedFruit.name)}`), search: location.search, hash: location.hash }, { replace: true });
         }
     }, [matchedFruit, id, navigate, location.search, location.hash]);
 
@@ -70,9 +71,9 @@ export default function ExpandedFruit() {
     }, [status, fruitInfo, location.hash]);
 
     const isReady = status === 'ready' && fruitInfo;
-    const categoryPath = fruitInfo?.type?.includes('Logia') ? '/logia' : fruitInfo?.type?.includes('Zoan') ? '/zoan' : '/paramecia';
+    const categoryPath = fruitInfo?.type?.includes('Logia') ? '/logia/' : fruitInfo?.type?.includes('Zoan') ? '/zoan/' : '/paramecia/';
     const title = isReady ? `${fruitInfo.name}${fruitInfo.romanizedName ? ` (${fruitInfo.romanizedName})` : ''} | One Piece Devil Fruits` : 'One Piece Devil Fruits — details, users and stats';
-    const canonical = isReady ? `${SITE}/fruit/${slugify(fruitInfo.name)}` : `${SITE}/`;
+    const canonical = withTrailingSlash(isReady ? `${SITE}/fruit/${slugify(fruitInfo.name)}` : `${SITE}${location.pathname}`);
     const summary = fruitInfo ? (fruitInfo.abilities?.[0] || fruitInfo.about || '').split(/(?<=[.!?])\s+/)[0] : '';
     const tags = fruitInfo ? getAbilityTags(fruitInfo) : [];
     const cdn = import.meta.env.VITE_CDN_BASE;
@@ -164,7 +165,7 @@ export default function ExpandedFruit() {
             </section>}
             {otherFruits.length > 0 && <section className={styles.sectionWrapper} aria-labelledby="related-title">
                 <SectionTitle id="related-title" emoji="✨">Worth a look next</SectionTitle>
-                <div className={styles.otherFruitsWrapper}>{otherFruits.map(fruit => <Link key={fruit.id} to={`/fruit/${slugify(fruit.name)}`} className={styles.otherFruitsSingle}>
+                <div className={styles.otherFruitsWrapper}>{otherFruits.map(fruit => <Link key={fruit.id} to={withTrailingSlash(`/fruit/${slugify(fruit.name)}`)} className={styles.otherFruitsSingle}>
                     <FruitImage fruit={fruit} kind="character" loading="lazy" className={styles.relatedCharacter} alt="" aria-hidden="true" />
                     <FruitImage fruit={fruit} loading="lazy" className={styles.otherfruitImg} />
                     <h3>{fruit.name}</h3><p className={styles.relatedReason}>{fruit.reason}</p>

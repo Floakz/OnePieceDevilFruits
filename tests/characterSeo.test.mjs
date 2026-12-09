@@ -12,6 +12,7 @@ const { index } = createCharacterAssets(profiles);
 test('compact profiles and full biographies produce identical metadata before and after loading', () => {
     for (const [position, profile] of profiles.entries()) {
         const seo = getCharacterSeo(profile);
+        assert.equal(seo.canonical, `https://onepiecedevilfruits.com/characters/${profile.slug}/`);
         assert.deepEqual(getCharacterSeo(index[position]), seo);
         assert.match(seo.image, /^https:\/\/onepiecedevilfruits\.com\//);
         assert.equal(seo.type, 'article');
@@ -37,8 +38,8 @@ test('familiar agent names lead titles while regular names stay intact', () => {
 test('each listing page has matching canonical and structured data URLs', () => {
     const first = getCharactersSeo();
     const second = getCharactersSeo(2);
-    assert.equal(first.canonical, 'https://onepiecedevilfruits.com/characters');
-    assert.equal(second.canonical, 'https://onepiecedevilfruits.com/characters/page/2');
+    assert.equal(first.canonical, 'https://onepiecedevilfruits.com/characters/');
+    assert.equal(second.canonical, 'https://onepiecedevilfruits.com/characters/page/2/');
     assert.notEqual(first.title, second.title);
     assert.match(first.title, /Thriller Bark/);
     assert.match(first.description, /Thriller Bark/);

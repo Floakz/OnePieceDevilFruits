@@ -1,3 +1,4 @@
+import { withTrailingSlash } from '../../../lib/siteUrls.js';
 import { useEffect, useState, useRef } from "react";
 import Header from "../../../Components/header/Header";
 import Footer from "../../../Components/footer/footer";
@@ -86,7 +87,7 @@ export default function ExpandedQuizz() {
 
     useEffect(() => {
         if (Quizz && slug !== Quizz.slug) {
-            navigate(`/quizzes/${Quizz.slug}${location.search}${location.hash}`, { replace: true });
+            navigate(withTrailingSlash(`/quizzes/${Quizz.slug}${location.search}${location.hash}`), { replace: true });
             return;
         }
 
@@ -107,7 +108,7 @@ export default function ExpandedQuizz() {
                 <Seo
                     title="Quiz not found | One Piece Devil Fruits"
                     description="The requested One Piece quiz could not be found."
-                    canonical="https://onepiecedevilfruits.com/quizzes"
+                    canonical="https://onepiecedevilfruits.com/quizzes/"
                 />
                 <Header headerShown={false} />
                 <div className="mainFull">
@@ -214,7 +215,7 @@ export default function ExpandedQuizz() {
                         <div className={styles.otherQuizzList}>
                             {otherQuizzes.map((quiz) => (
                                 <Link
-                                    to={`/quizzes/${quiz.slug}`}
+                                    to={withTrailingSlash(`/quizzes/${quiz.slug}`)}
                                     key={quiz.id}
                                     className={styles.otherQuizzItem}
                                     style={{ backgroundImage: `url(${imgUrl}${quiz.id}/cover.webp)` }}

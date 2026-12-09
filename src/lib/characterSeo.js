@@ -1,18 +1,17 @@
 import { CHARACTER_DESCRIPTION, characterPageUrl } from './characterCatalog.js';
-
-const SITE = 'https://onepiecedevilfruits.com';
+import { SITE_ORIGIN as SITE, siteUrl } from './siteUrls.js';
 
 export function getCharacterSeo(character) {
     if (!character) return {
         title: 'Character not found | One Piece Devil Fruits',
         description: 'This character is not in our collection.',
-        canonical: `${SITE}/characters`,
+        canonical: siteUrl('/characters'),
         noindex: true,
     };
 
     const name = character.seoName || character.name;
     const description = character.seoDescription || character.about;
-    const canonical = `${SITE}/characters/${character.slug}`;
+    const canonical = siteUrl(`/characters/${character.slug}`);
     const image = character.portrait ? new URL(character.portrait, SITE).href : undefined;
     return {
         title: `${name} | One Piece Devil Fruits`,
@@ -25,7 +24,7 @@ export function getCharacterSeo(character) {
                 {
                     '@type': 'BreadcrumbList', itemListElement: [
                         { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
-                        { '@type': 'ListItem', position: 2, name: 'Characters', item: `${SITE}/characters` },
+                        { '@type': 'ListItem', position: 2, name: 'Characters', item: siteUrl('/characters') },
                         { '@type': 'ListItem', position: 3, name: character.name, item: canonical },
                     ],
                 },
@@ -39,7 +38,7 @@ export function getCharacterSeo(character) {
 }
 
 export function getCharactersSeo(page = 1) {
-    const canonical = `${SITE}${characterPageUrl(page)}`;
+    const canonical = siteUrl(characterPageUrl(page));
     return {
         title: `${page > 1 ? `Page ${page} — ` : ''}Characters — East Blue to Thriller Bark | One Piece Devil Fruits`,
         description: CHARACTER_DESCRIPTION,

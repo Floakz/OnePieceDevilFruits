@@ -1,3 +1,4 @@
+import { withTrailingSlash } from '../../lib/siteUrls.js';
 import FruitImage from '../../Components/FruitImage.jsx';
 // pages/games/FruitBattlePage.jsx
 import { useEffect, useState, useRef } from "react";
@@ -158,7 +159,7 @@ export default function GrandRun() {
             <Seo
                 title="Grand Run – Build Your Crew and Race to become Pirate King!"
                 description="Assemble your dream crew, collect Devil Fruits and sail the Grand Line in Grand Run. See how far you can go on the quest to become Pirate King!"
-                canonical="https://onepiecedevilfruits.com/grand-run"
+                canonical="https://onepiecedevilfruits.com/grand-run/"
             />
 
 
@@ -183,7 +184,7 @@ export default function GrandRun() {
                                 <span>NEW FRUIT</span>
                                 <h3>
                                     <a
-                                        href={`/fruit/${ slugify(fruitDrafted.name) }`}
+                                        href={withTrailingSlash(`/fruit/${ slugify(fruitDrafted.name) }`)}
                                         target="_blank"
                                         rel="noreferrer"
                                         className={styles.fruitTitleLink}

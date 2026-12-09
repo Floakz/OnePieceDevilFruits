@@ -50,7 +50,7 @@ export default function PollLanding() {
             <Seo
                 title={`Community's Favorite Devil Fruits ${POLL_YEAR} | One Piece Devil Fruits`}
                 description={`Rank your top three Devil Fruits in the ${POLL_YEAR} community poll. Your vote is final; results are hidden until the end-of-year reveal.`}
-                canonical="https://onepiecedevilfruits.com/poll"
+                canonical="https://onepiecedevilfruits.com/poll/"
             />
             <PollLayout>
                 <section className={styles.hero}>
@@ -64,13 +64,13 @@ export default function PollLanding() {
                                         Retry vote check
                                     </button>
                                 ) : session.ballot ? (
-                                    <Link className={styles.primaryButton} to="/poll/thanks">View my vote</Link>
+                                    <Link className={styles.primaryButton} to="/poll/thanks/">View my vote</Link>
                                 ) : session.status === 'loading' ? (
                                     <button type="button" className={styles.primaryButton} disabled>
                                         Checking vote status...
                                     </button>
                                 ) : (
-                                    <Link className={styles.primaryButton} to="/poll/vote">Vote now</Link>
+                                    <Link className={styles.primaryButton} to="/poll/vote/">Vote now</Link>
                                 )}
                             </div>
                         )}

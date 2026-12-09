@@ -43,9 +43,9 @@ test('invalid or excessive page numbers resolve to an existing page', () => {
 
 test('page links retain search and group filters and use the canonical first page', () => {
     const params = new URLSearchParams({ q: 'Mr. 2', group: 'Baroque Works', page: '99' });
-    assert.equal(characterPageUrl(1), '/characters');
+    assert.equal(characterPageUrl(1), '/characters/');
     const next = new URL(characterPageUrl(2, params), 'https://example.com');
-    assert.equal(next.pathname, '/characters/page/2');
+    assert.equal(next.pathname, '/characters/page/2/');
     assert.equal(next.searchParams.get('q'), 'Mr. 2');
     assert.equal(next.searchParams.get('group'), 'Baroque Works');
     assert.equal(next.searchParams.has('page'), false);

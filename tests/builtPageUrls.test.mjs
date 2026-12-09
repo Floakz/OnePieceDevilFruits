@@ -1,0 +1,77 @@
+// Run after npm run build: verify what crawlers receive, not just URL helpers.
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+
+const origin = 'https://onepiecedevilfruits.com';
+const sitemap = readFileSync(new URL('../dist/sitemap.xml', import.meta.url), 'utf8');
+const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
+
+function htmlFor(url) {
+    const { pathname } = new URL(url);
+    return readFileSync(new URL(`../dist${pathname}index.html`, import.meta.url), 'utf8');
+}
+
+function assertPageUrl(value) {
+    if (typeof value !== 'string' || (!value.startsWith('/') && !value.startsWith(`${origin}/`)) || value.startsWith('//')) return;
+    const url = new URL(value.replaceAll('&amp;', '&'), origin);
+    if (/\/[^/]+\.[^/]+$/.test(url.pathname)) return;
+    assert.ok(url.pathname.endsWith('/'), `Page URL must end in a slash: ${value}`);
+}
+
+test('every sitemap page has a generated file and matching canonical, social and structured data URLs', () => {
+    assert.ok(urls.length > 200);
+    assert.equal(new Set(urls).size, urls.length);
+    for (const url of urls) {
+        assertPageUrl(url);
+        const html = htmlFor(url);
+        const canonicals = [...html.matchAll(/<link rel="canonical" href="([^"]+)"/g)];
+        assert.equal(canonicals.length, 1, url);
+        assert.equal(canonicals[0][1], url, url);
+        assert.equal(html.match(/<meta property="og:url" content="([^"]+)"/)?.[1], url, url);
+        const structuredData = html.match(/<script[^>]*type="application\/ld\+json"[^>]*>(.*?)<\/script>/s);
+        function check(value) {
+            if (typeof value === 'string') assertPageUrl(value);
+            else if (Array.isArray(value)) value.forEach(check);
+            else if (value && typeof value === 'object') Object.values(value).forEach(check);
+        }
+        if (structuredData) {
+            assert.equal(html.match(/data-page-url="([^"]+)"/)?.[1], url, url);
+            const json = JSON.parse(structuredData[1]);
+            const page = [json, ...(json['@graph'] || [])].find(item => ['WebPage', 'CollectionPage', 'WebApplication'].includes(item['@type']));
+            assert.equal(page?.url, url, url);
+            check(json);
+        }
+        for (const match of html.matchAll(/\bhref="([^"]+)"/g)) assertPageUrl(match[1]);
+    }
+});
+
+test('all reported character pages point to their own slash URL', () => {
+    for (const slug of ['bentham', 'crocodile', 'dalton', 'hina', 'lassoo', 'galdino', 'tony-tony-chopper', 'wapol']) {
+        const url = `${origin}/characters/${slug}/`;
+        assert.ok(urls.includes(url), url);
+        assert.ok(htmlFor(url).includes(`<link rel="canonical" href="${url}">`), url);
+    }
+});
+
+test('catalog filters remain outside the sitemap and the catalog keeps its root canonical', () => {
+    assert.ok(urls.every(url => !new URL(url).search));
+    assert.ok(htmlFor(`${origin}/`).includes(`<link rel="canonical" href="${origin}/">`));
+    assert.match(sitemap, /<image:loc>[^<]+\.webp<\/image:loc>/);
+});
+
+test('legacy redirects reach a final page directly in either source format', () => {
+    const redirects = readFileSync(new URL('../dist/_redirects', import.meta.url), 'utf8').trim().split(/\r?\n/);
+    const sources = new Set();
+    for (const line of redirects) {
+        const [from, to, status] = line.split(/\s+/);
+        assert.equal(sources.has(from), false, `Duplicate redirect source: ${from}`);
+        sources.add(from);
+        if (status !== '301') continue;
+        assertPageUrl(to);
+        assert.ok(urls.includes(`${origin}${to}`), `Redirect target is not a sitemap page: ${line}`);
+        assert.notEqual(from, to);
+    }
+    assert.ok(redirects.includes('/game /blind-ranking/ 301'));
+    assert.ok(redirects.includes('/game/ /blind-ranking/ 301'));
+});

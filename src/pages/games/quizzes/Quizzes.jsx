@@ -1,3 +1,4 @@
+import { withTrailingSlash } from '../../../lib/siteUrls.js';
 // pages/games/Quizzes.jsx
 import Header from "../../../Components/header/Header";
 import Footer from "../../../Components/footer/footer";
@@ -15,7 +16,7 @@ export default function Quizzes() {
             <Seo
                 title="OnePiece Quizzes"
                 description="Test your knowledge of the One Piece universe and One Piece DevilFruits with our fun quizzes!"
-                canonical="https://onepiecedevilfruits.com/quizzes"
+                canonical="https://onepiecedevilfruits.com/quizzes/"
             />
 
 
@@ -29,7 +30,7 @@ export default function Quizzes() {
                     <div className={styles.fullQuizzGrid}>
                         {quizzes.map((quiz) => (
                             <Link
-                                to={`/quizzes/${quiz.slug}`}
+                                to={withTrailingSlash(`/quizzes/${quiz.slug}`)}
                                 key={quiz.id}
                                 className={styles.quizCard}>
 

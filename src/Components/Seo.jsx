@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { normalizeStructuredDataUrls, withTrailingSlash } from '../lib/siteUrls.js';
 
 function setMeta(attribute, key, content) {
     let element = document.querySelector(`meta[${attribute}="${key}"]`);
@@ -37,14 +38,15 @@ export default function Seo({
     noindex = false,
     jsonLd,
 }) {
+    const canonicalUrl = withTrailingSlash(canonical);
     useEffect(() => {
         if (title) document.title = title;
         setMeta("name", "description", description);
-        setLinkRel("canonical", canonical);
+        setLinkRel("canonical", canonicalUrl);
 
         setMeta("property", "og:title", title);
         setMeta("property", "og:description", description);
-        setMeta("property", "og:url", canonical);
+        setMeta("property", "og:url", canonicalUrl);
         setMeta("property", "og:type", type);
         setMeta("property", "og:image", image);
         setMeta("name", "twitter:card", image ? "summary_large_image" : "summary");
@@ -57,7 +59,7 @@ export default function Seo({
         if (!jsonLd) {
             // Keep matching prerendered data on pages without a client schema.
             // A route change must never leave the previous page's data behind.
-            if (noindex || structuredData?.dataset.pageUrl !== canonical) structuredData?.remove();
+            if (noindex || structuredData?.dataset.pageUrl !== canonicalUrl) structuredData?.remove();
         } else {
             if (!structuredData) {
                 structuredData = document.createElement("script");
@@ -65,10 +67,10 @@ export default function Seo({
                 structuredData.type = "application/ld+json";
                 document.head.appendChild(structuredData);
             }
-            structuredData.dataset.pageUrl = canonical || "";
-            structuredData.textContent = JSON.stringify(jsonLd);
+            structuredData.dataset.pageUrl = canonicalUrl || "";
+            structuredData.textContent = JSON.stringify(normalizeStructuredDataUrls(jsonLd));
         }
-    }, [title, description, canonical, image, type, noindex, jsonLd]);
+    }, [title, description, canonicalUrl, image, type, noindex, jsonLd]);
 
     return null;
 }

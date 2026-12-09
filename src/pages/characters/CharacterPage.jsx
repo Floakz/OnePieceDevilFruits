@@ -1,3 +1,4 @@
+import { withTrailingSlash } from '../../lib/siteUrls.js';
 import { useEffect } from 'react';
 import { Link, useLocation, useParams } from 'react-router-dom';
 import Header from '../../Components/header/Header.jsx';
@@ -35,7 +36,7 @@ export default function CharacterPage() {
         <Header headerShown={false} />
         <main className={`${fruitStyles.pageDetailWrapper} ${styles.detailPage}`}>
             <nav className={fruitStyles.breadcrumbs} aria-label="Breadcrumb">
-                <Link to="/characters">Characters</Link>
+                <Link to="/characters/">Characters</Link>
                 {entry && <><span aria-hidden="true">/</span><span aria-current="page">{entry.name}</span></>}
             </nav>
             {status === 'loading' && <div className={styles.empty} role="status"><p>Loading character…</p></div>}
@@ -64,7 +65,7 @@ export default function CharacterPage() {
                                 ].filter(([, value]) => value).map(([label, value]) => <div key={label}><dt>{label}</dt><dd>
                                     {label === 'Devil Fruit'
                                         ? fruits.map((fruit, index) => <span key={fruit.fruitId}>
-                                            {index > 0 && ', '}<Link className={styles.fruitFactLink} to={`/fruit/${slugify(fruit.fruitName)}`}>{fruit.fruitName}</Link>
+                                            {index > 0 && ', '}<Link className={styles.fruitFactLink} to={withTrailingSlash(`/fruit/${slugify(fruit.fruitName)}`)}>{fruit.fruitName}</Link>
                                         </span>)
                                         : value}
                                 </dd></div>)}
@@ -90,7 +91,7 @@ export default function CharacterPage() {
                                 <h3 className={styles.fruitName}>{fruit.fruitName}<span>{fruit.fruitRomanizedName} · {fruit.fruitType}</span></h3>
                             </div>
                             <div className={styles.fruitActions}>
-                                <Link className={styles.button} to={`/fruit/${slugify(fruit.fruitName)}`}>View fruit details <span aria-hidden="true">→</span></Link>
+                                <Link className={styles.button} to={withTrailingSlash(`/fruit/${slugify(fruit.fruitName)}`)}>View fruit details <span aria-hidden="true">→</span></Link>
                             </div>
                         </div>)}
                     </div>
@@ -119,7 +120,7 @@ export default function CharacterPage() {
                 </section>}
                 {related.length > 0 && <section className={`${fruitStyles.sectionWrapper} ${styles.more}`} aria-labelledby="more-characters">
                     <h2 id="more-characters" className={fruitStyles.sectionTitle}>More familiar faces</h2>
-                    <div className={styles.relatedGrid}>{related.map(other => <Link key={other.slug} to={`/characters/${other.slug}`} className={styles.relatedCard}>
+                    <div className={styles.relatedGrid}>{related.map(other => <Link key={other.slug} to={withTrailingSlash(`/characters/${other.slug}`)} className={styles.relatedCard}>
                         <CharacterPortrait profile={other} loading="lazy" />
                         <div><h3>{other.name}</h3><p lang="ja">{other.japaneseName}</p><p>{other.romanizedName}</p><span>{other.alias}</span></div>
                     </Link>)}</div>

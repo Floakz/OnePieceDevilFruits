@@ -9,6 +9,7 @@ import { getCharacterSeo, getCharactersSeo } from '../src/lib/characterSeo.js';
 import { findFruitUserCharacter } from '../src/lib/characterLinks.js';
 import { FOOTER_NAVIGATION } from '../src/lib/footerNavigation.js';
 import { LEGAL_DOCUMENTS } from '../src/lib/legalDocuments.js';
+import { normalizeStructuredDataUrls, siteUrl, withTrailingSlash } from '../src/lib/siteUrls.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DIST = path.join(ROOT, "dist");
@@ -82,6 +83,13 @@ const footerNavigation = `<footer class="site-footer"><p class="footer-brand">On
     </nav></footer>`;
 
 function renderDocument(metadata, content) {
+    const normalizedMetadata = {
+        ...metadata,
+        canonical: withTrailingSlash(metadata.canonical),
+        structuredData: normalizeStructuredDataUrls(metadata.structuredData),
+    };
+    const pageContent = `${content}${footerNavigation}`.replace(/(\bhref=")([^"<>]+)(")/g,
+        (_match, before, href, after) => `${before}${withTrailingSlash(href)}${after}`);
     const withoutManagedHead = shell
         .replace(/<title>[\s\S]*?<\/title>/i, "")
         .replace(/\s*<meta name="description"[^>]*>/gi, "")
@@ -90,8 +98,8 @@ function renderDocument(metadata, content) {
         .replace(/\s*<meta name="twitter:[^"]+"[^>]*>/gi, "");
 
     return withoutManagedHead
-        .replace("</head>", `    ${headTags(metadata)}\n</head>`)
-        .replace('<div id="root"></div>', () => `<div id="root">${content}${footerNavigation}</div>`);
+        .replace("</head>", `    ${headTags(normalizedMetadata)}\n</head>`)
+        .replace('<div id="root"></div>', () => `<div id="root">${pageContent}</div>`);
 }
 
 async function writeRoute(route, html) {
@@ -293,7 +301,7 @@ ${sitemapUrls.map((route) => {
         : quiz
             ? `<image:image><image:loc>${escapeXml(`${CDN}/quizzes/${quiz.id}/cover.webp`)}</image:loc><image:title>${escapeXml(quiz.title)}</image:title></image:image>`
             : "";
-    return `  <url><loc>${escapeXml(`${SITE}${route}`)}</loc>${imageEntry}</url>`;
+    return `  <url><loc>${escapeXml(siteUrl(route))}</loc>${imageEntry}</url>`;
 }).join("\n")}
 </urlset>\n`;
 await writeFile(path.join(DIST, "sitemap.xml"), sitemap, "utf8");
@@ -310,11 +318,18 @@ for (const quiz of quizData) {
     redirects.set(`/quizzes/${quiz.id}`, `/quizzes/${slugify(quiz.title)}`);
 }
 const redirectLines = [
-    "/game /blind-ranking 301",
-    "/fruits / 301",
-    "/fruits/community /community 301",
-    "/fruit-battle /crew-wars 301",
-    ...[...redirects].map(([from, to]) => `${from} ${to} 301`),
+    ...[
+        ['/game', '/blind-ranking'],
+        ['/fruits', '/'],
+        ['/fruits/community', '/community'],
+        ['/fruit-battle', '/crew-wars'],
+        ...redirects,
+    ].flatMap(([from, to]) => {
+        const target = withTrailingSlash(to);
+        return [...new Set([from, withTrailingSlash(from)])]
+            .filter(source => source !== target)
+            .map(source => `${source} ${target} 301`);
+    }),
     "/* /404.html 404",
 ];
 await writeFile(path.join(DIST, "_redirects"), `${redirectLines.join("\n")}\n`, "utf8");
