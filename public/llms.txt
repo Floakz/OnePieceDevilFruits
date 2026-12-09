@@ -1,0 +1,35 @@
+# One Piece Devil Fruits
+
+> An unofficial, fan-made One Piece website with a Devil Fruit catalog, character profiles, fan-created fruits, games, quizzes, and community polls.
+
+Fruit pages describe names, users, types, abilities, strengths, weaknesses, and appearances. Character profiles cover a growing selection of Devil Fruit users, rather than every One Piece character. Content can include anime and manga spoilers.
+
+Power, attack, defense, utility, and rarity ratings are the site's editorial estimates, not official One Piece statistics. Community-created fruits are fan concepts, separate from the catalog's canon and non-canon franchise entries.
+
+## Devil Fruits and characters
+
+- [All Devil Fruits](https://onepiecedevilfruits.com/): Browse and search the catalog, with links to individual fruit pages and filters for debut arc, canon status, awakening, and abilities.
+- [Paramecia fruits](https://onepiecedevilfruits.com/paramecia/): Paramecia-type Devil Fruits.
+- [Zoan fruits](https://onepiecedevilfruits.com/zoan/): Zoan-type Devil Fruits and their subtypes.
+- [Logia fruits](https://onepiecedevilfruits.com/logia/): Logia-type Devil Fruits.
+- [Characters](https://onepiecedevilfruits.com/characters/): Character profiles, backgrounds, abilities, and stories.
+- [Community-made fruits](https://onepiecedevilfruits.com/community/): Original Devil Fruit concepts submitted by fans.
+- [Fruit catalog data](https://onepiecedevilfruits.com/data/fruits_v16.json): Public JSON catalog used by the website.
+
+## Games and community
+
+- [Fruit Finder](https://onepiecedevilfruits.com/fruit-finder/): Answer questions to find a Devil Fruit that fits your preferences.
+- [Fruit Guesser](https://onepiecedevilfruits.com/fruit-guesser/): Guess a mystery Devil Fruit using its silhouette and comparison clues.
+- [Blind Ranking](https://onepiecedevilfruits.com/blind-ranking/): Rank randomly revealed fruits for different scenarios.
+- [Crew Wars](https://onepiecedevilfruits.com/crew-wars/): Build a crew in a fan game using the site's editorial ratings.
+- [Grand Run](https://onepiecedevilfruits.com/grand-run/): A One Piece fan game.
+- [Daily Fight](https://onepiecedevilfruits.com/daily-fight/): Vote in character matchups and view community results.
+- [Quizzes](https://onepiecedevilfruits.com/quizzes/): One Piece knowledge quizzes.
+- [Community Poll](https://onepiecedevilfruits.com/poll/): Information about the community's ranked Devil Fruit poll and voting availability.
+
+## Site information
+
+- [Sitemap](https://onepiecedevilfruits.com/sitemap.xml): Index of public, indexable page URLs, including individual fruit and character profiles.
+- [Privacy Policy](https://onepiecedevilfruits.com/privacy-policy/): Information about data handling.
+- [Terms of Service](https://onepiecedevilfruits.com/terms-of-service/): Terms for using the website and its games.
+- [Legal Notice](https://onepiecedevilfruits.com/legal-notice/): Fan-site status, franchise credits, and rights information.
