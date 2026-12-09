@@ -2954,5 +2954,65 @@
         "isAwakened": false,
         "isCanon": false,
         "debutArc": "Warship Island (Non-canon)"
+    },
+    {
+        "id": "ed604f0a-9adf-4722-afb5-792c8cead4f1",
+        "previousUser": "Unknown",
+        "name": "Gold-Gold Fruit",
+        "romanizedName": "Goru Goru no Mi",
+        "japaneseName": "ゴルゴルの実",
+        "nameMeaning": "Gold",
+        "type": "Paramecia",
+        "user": "Gild Tesoro",
+        "power": 88,
+        "rarity": 4,
+        "img": {
+            "fruit": "",
+            "user": ""
+        },
+        "about": "A Paramecia fruit that grants the power to manipulate gold at will, shifting it between solid, liquid, and powder forms. The user can forge weapons, encase enemies in golden statues, and clad themselves in colossal golden armor. Once awakened, even an entire city of gold can become an extension of their senses.",
+        "isAwakened": true,
+        "isCanon": false,
+        "debutArc": "One Piece Film: Gold"
+    },
+    {
+        "id": "b8e3f6a2-7c91-4d58-a2f4-9e6c1b7d3058",
+        "previousUser": "Unknown",
+        "name": "Whip-Whip Fruit",
+        "romanizedName": "Muchi Muchi no Mi",
+        "japaneseName": "ムチムチの実",
+        "nameMeaning": "Whip",
+        "type": "Paramecia",
+        "user": "Kujaku",
+        "power": 70,
+        "rarity": 3,
+        "img": {
+            "fruit": "",
+            "user": ""
+        },
+        "about": "A Paramecia fruit that grants the power to command anything struck by a whip. Even lifeless objects and towering buildings bend to the user's orders, moving against the very laws of physics. With a single lash, the battlefield itself becomes an obedient servant.",
+        "isAwakened": false,
+        "isCanon": true,
+        "debutArc": "Egghead"
+    },
+    {
+        "id": "c7a92e4b-5f38-4d61-b8a2-3e9f607d1254",
+        "previousUser": "Unknown",
+        "name": "Dragon-Dragon Fruit, Model: Pachycephalosaurus",
+        "romanizedName": "Ryu Ryu no Mi, Model: Pachycephalosaurus",
+        "japaneseName": "リュウリュウの実 モデル パキケファロサウルス",
+        "nameMeaning": "Dragon, Dinosaur",
+        "type": "Ancient Zoan",
+        "user": "Ulti",
+        "power": 82,
+        "rarity": 4,
+        "img": {
+            "fruit": "",
+            "user": ""
+        },
+        "about": "An Ancient Zoan fruit that allows the user to transform into a pachycephalosaurus or a human-dinosaur hybrid. Its exceptionally thick skull becomes a devastating natural weapon, capable of shattering stone walls with powerful headbutts. The transformation also grants immense physical strength, remarkable endurance, and enhanced recovery.",
+        "isAwakened": false,
+        "isCanon": true,
+        "debutArc": "Wano Country"
     }
 ]

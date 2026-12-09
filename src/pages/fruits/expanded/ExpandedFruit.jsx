@@ -32,6 +32,12 @@ function DetailList({ items, empty }) {
         : <p className={styles.muted}>{empty}</p>;
 }
 
+function TechniqueList({ items }) {
+    return <ul className={styles.detailList}>{items.map((technique, index) => <li key={index}>
+        <strong>{technique.name}</strong>{technique.description && <> — {technique.description}</>}
+    </li>)}</ul>;
+}
+
 function SectionTitle({ id, as: heading = 'h2', emoji, children }) {
     return createElement(heading, { id, className: styles.sectionTitle }, <span aria-hidden="true">{emoji}</span>, ' ', children);
 }
@@ -141,7 +147,7 @@ export default function ExpandedFruit() {
             <section id="fruit-abilities" tabIndex={-1} className={styles.sectionWrapper} aria-labelledby="abilities-title">
                 <SectionTitle id="abilities-title" emoji="🌪️">Abilities</SectionTitle>
                 <DetailList items={fruitInfo.abilities?.length ? fruitInfo.abilities : fruitInfo.about ? [fruitInfo.about] : []} empty="We haven’t added the abilities yet." />
-                {fruitInfo.techniques?.length > 0 && <><SectionTitle as="h3" emoji="⚔️">Named techniques</SectionTitle><DetailList items={fruitInfo.techniques} /></>}
+                {fruitInfo.techniques?.length > 0 && <><SectionTitle as="h3" emoji="⚔️">Named techniques</SectionTitle><TechniqueList items={fruitInfo.techniques} /></>}
             </section>
             <div className={styles.sectionWrapper}>
                 <div className={styles.wrapper1x3}>

@@ -4420,7 +4420,150 @@ const fruitsExpandedInfo = [
             "Tony Tony Chopper has a similar ability, but only because he is a reindeer who gained human intelligence from the Hito Hito no Mi, and he can only understand animals when they actually speak."
         ],
         "images": []
+    },
+    {
+        "id": "ed604f0a-9adf-4722-afb5-792c8cead4f1",
+        "name": "Gold-Gold Fruit",
+        "firstAppearance": "One Piece Film: Gold",
+        "abilities": [
+            "A Paramecia fruit that allows the user to telekinetically manipulate any gold they have previously touched",
+            "Gold can be freely shifted between solid, liquid, and powder forms, allowing the user to create weapons, armor, and massive constructs",
+            "The user can immobilize opponents by encasing their bodies in gold, effectively turning them into living statues",
+            "Actively manipulated gold becomes exceptionally durable, capable of withstanding powerful physical attacks",
+            "Once awakened, the user gains an extended range of control and can use manipulated gold as a vast sensory network"
+        ],
+        "techniques": [],
+        "strengths": [
+            "Exceptional battlefield control — can reshape entire gold-covered environments at will",
+            "Can create powerful weapons, defensive barriers, and colossal golden constructs",
+            "Golden armor significantly enhances offensive power and physical defense",
+            "Gold dust can infiltrate the bodies of opponents, allowing the user to restrict their movements and immobilize them",
+            "Can expand small quantities of existing gold into much larger constructs",
+            "Awakening grants an extensive sensory network, allowing the user to detect disturbances across controlled gold",
+            "Large golden constructs can unleash devastating explosive energy beams"
+        ],
+        "weaknesses": [
+            "Cannot generate gold from nothing — requires an existing supply of the precious metal",
+            "Can only manipulate gold that the user has previously touched",
+            "Overall combat effectiveness depends heavily on the amount of gold available",
+            "Direct contact between manipulated gold and seawater nullifies the user's control over it",
+            "Unlike a Logia, the fruit does not grant elemental intangibility",
+            "Standard Devil Fruit weaknesses: seawater and Seastone"
+        ],
+        "ratings": {
+            "attack": 92,
+            "defense": 90,
+            "utility": 85
+        },
+        "trivia": [
+            "Goru is derived from gorudo, the Japanese pronunciation of the English word gold.",
+            "The official English name of the Goru Goru no Mi is the Gol-Gol Fruit.",
+            "The fruit's abilities resemble the legendary golden touch of King Midas from Greek mythology.",
+            "The fruit was originally held by the Donquixote Pirates before being acquired by Gild Tesoro.",
+            "Enel demonstrated a similar ability to reshape gold through his Grom Puddling technique, although his method requires heat to melt the metal.",
+            "Some of its abilities resemble those of the Wax-Wax Fruit and the Lick-Lick Fruit, which use wax and candy instead of gold."
+        ],
+        "images": []
+    },
+    {
+        "id": "b8e3f6a2-7c91-4d58-a2f4-9e6c1b7d3058",
+        "name": "Whip-Whip Fruit",
+        "firstAppearance": "Episode 1113",
+        "abilities": [
+            "A Paramecia fruit that allows the user to instill obedience into anything struck with a whip",
+            "The user can verbally command affected objects to move and behave according to their orders",
+            "Even inanimate structures such as buildings can be forced to move in physically impossible ways",
+            "The surrounding environment can be manipulated to trap enemies and control the battlefield"
+        ],
+        "techniques": [],
+        "strengths": [
+            "Exceptional battlefield control — can turn surrounding structures into obedient tools",
+            "Can manipulate massive inanimate objects, including entire buildings",
+            "Particularly powerful in urban environments where large structures are readily available",
+            "Can trap groups of enemies without directly engaging them",
+            "Allows objects to perform movements that would normally be physically impossible",
+            "Highly versatile for ambushes, defensive strategies, and crowd control"
+        ],
+        "weaknesses": [
+            "Requires the target to be struck with a whip to establish control",
+            "Environmental versatility depends on the objects and structures available",
+            "The duration of the obedience effect remains unknown",
+            "The maximum range and scale of its abilities remain unknown",
+            "Standard Devil Fruit weaknesses: seawater and Seastone"
+        ],
+        "ratings": {
+            "attack": 70,
+            "defense": 75,
+            "utility": 90
+        },
+        "trivia": [
+            "Muchi is the Japanese word for whip.",
+            "The fruit turns its eater into a Training Human, also known as a Discipline-Woman in English adaptations.",
+            "Its abilities were first demonstrated in Chapter 1080 of the manga.",
+            "The fruit shares thematic similarities with the Millet-Millet Fruit, Ride-Ride Fruit, and the non-canon Pet-Pet Fruit.",
+            "Unlike the Millet-Millet Fruit, its obedience-based abilities can affect inanimate objects.",
+            "Its ability to command lifeless objects resembles the Soul-Soul Fruit's creation of Homies, although commanded objects do not develop personalities or anthropomorphic features."
+        ],
+        "images": []
+    },
+    {
+        "id": "c7a92e4b-5f38-4d61-b8a2-3e9f607d1254",
+        "name": "Dragon-Dragon Fruit, Model: Pachycephalosaurus",
+        "firstAppearance": "Episode 990",
+        "abilities": [
+            "An Ancient Zoan fruit that allows the user to transform into a full pachycephalosaurus or a human-dinosaur hybrid",
+            "Both transformations significantly increase the user's body size, physical strength, and durability",
+            "The user's skull becomes exceptionally thick and hard, enabling devastating headbutts",
+            "Enhanced leg strength allows the user to leap and move at remarkable speeds, particularly in hybrid form",
+            "The transformation grants extraordinary endurance and accelerated recovery from injuries",
+            "The full Beast Form provides enough physical strength to restrain exceptionally powerful opponents"
+        ],
+        "techniques": [
+            {
+                "name": "Ulti-Mortar (Ul-Zugan)",
+                "description": "The user launches themselves toward an opponent and delivers a devastating headbutt reinforced with Armament Haki. Its destructive force increases considerably when performed in hybrid form."
+            },
+            {
+                "name": "Ulti-Meteor (Ul-Meteor)",
+                "description": "The user restrains an opponent and prepares to unleash what appears to be an enhanced version of Ulti-Mortar. The technique's full power remains unknown, as its demonstrated execution was interrupted."
+            }
+        ],
+        "strengths": [
+            "Exceptional physical strength, capable of restraining powerful opponents",
+            "Extremely durable skull that serves as both a natural weapon and protection against impacts",
+            "Devastating headbutts capable of breaking through thick stone walls",
+            "Enhanced speed and jumping ability, particularly in hybrid form",
+            "Remarkable endurance and resistance to severe physical damage",
+            "Accelerated recovery from injuries and powerful attacks",
+            "Increased body size provides significant advantages in close-range combat",
+            "Headbutting attacks can be further enhanced with Armament Haki"
+        ],
+        "weaknesses": [
+            "Abilities are primarily focused on physical and close-range combat",
+            "The full Beast Form is heavier and less agile than the hybrid form",
+            "The dinosaur's proportionally small arms may limit certain movements",
+            "The large size of the full Beast Form can cause unintended collateral damage",
+            "No unique Devil Fruit weaknesses have been confirmed",
+            "Standard Devil Fruit weaknesses: seawater and Seastone"
+        ],
+        "ratings": {
+            "attack": 88,
+            "defense": 94,
+            "utility": 60
+        },
+        "trivia": [
+            "Ryu is the Japanese word for dragon and forms part of the Japanese word for dinosaur, kyoryu.",
+            "Ulti originally stole this fruit and the Spinosaurus Model from Kaido, giving the latter to her younger brother, Page One.",
+            "The Pachycephalosaurus was a herbivorous dinosaur distinguished by its unusually thick, dome-shaped skull.",
+            "Ulti's fighting style references the scientific hypothesis that pachycephalosaurs used their thick skulls for headbutting during combat.",
+            "The dinosaur's skin is depicted as brownish-orange in the Vivre Card but yellow-green in the anime.",
+            "In the anime, Ulti's irises turn red when she transforms.",
+            "Despite the real Pachycephalosaurus being relatively short, Ulti grows considerably larger in both her hybrid and full Beast Forms.",
+            "Ulti's physical strength in Beast Form was sufficient to make Luffy consider activating Gear 4 to escape her grasp."
+        ],
+        "images": []
     }
+
 ]
 
 
