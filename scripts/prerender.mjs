@@ -9,6 +9,7 @@ import { getCharacterSeo, getCharactersSeo } from '../src/lib/characterSeo.js';
 import { findFruitUserCharacter } from '../src/lib/characterLinks.js';
 import { FOOTER_NAVIGATION } from '../src/lib/footerNavigation.js';
 import { LEGAL_DOCUMENTS } from '../src/lib/legalDocuments.js';
+import { POLL_ENABLED, POLL_YEAR } from '../src/lib/pollConfig.js';
 import { normalizeStructuredDataUrls, siteUrl, withTrailingSlash } from '../src/lib/siteUrls.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -260,6 +261,35 @@ for (const [route, heading, description] of utilityPages) {
     await writeRoute(route, renderDocument({ title: page?.title || `${heading} | One Piece Devil Fruits`, description, canonical, structuredData }, content));
 }
 
+// Direct visits need real files so Netlify does not serve the 404 shell before React loads.
+const pollPages = POLL_ENABLED ? [
+    {
+        route: '/poll',
+        heading: `Community's Favorite Devil Fruits ${POLL_YEAR}`,
+        title: `Community's Favorite Devil Fruits ${POLL_YEAR} | One Piece Devil Fruits`,
+        description: `Rank your top three Devil Fruits in the ${POLL_YEAR} community poll. Your vote is final; results are hidden until the end-of-year reveal.`,
+    },
+    {
+        route: '/poll/vote',
+        heading: 'Build your top 3',
+        title: `Vote - Community's Favorite Devil Fruits ${POLL_YEAR}`,
+        description: `Choose and rank your top three Devil Fruits in the ${POLL_YEAR} community poll.`,
+        noindex: true,
+    },
+    {
+        route: '/poll/thanks',
+        heading: 'Checking for your ballot...',
+        title: `Thanks for Voting - Community Poll ${POLL_YEAR}`,
+        description: 'Check your Devil Fruit community poll ballot.',
+        noindex: true,
+    },
+] : [];
+
+for (const { route, heading, ...metadata } of pollPages) {
+    const content = `${prerenderStyle}<main class="prerender-page"><h1>${escapeHtml(heading)}</h1><p>${escapeHtml(metadata.description)}</p></main>`;
+    await writeRoute(route, renderDocument({ ...metadata, canonical: siteUrl(route) }, content));
+}
+
 const legalPages = Object.values(LEGAL_DOCUMENTS);
 for (const { path: route, seo } of legalPages) {
     const html = await readFile(path.join(ROOT, `${route.slice(1)}.txt`), 'utf8');
@@ -288,7 +318,7 @@ for (const quiz of quizData) {
     await writeRoute(route, renderDocument({ title, description, canonical, image, type: "article", structuredData }, content));
 }
 
-const sitemapUrls = ["/", ...listingPages.slice(1).map((page) => page.route), ...utilityPages.map(([route]) => route), ...legalPages.map(page => page.path), ...characterRoutes, ...fruitData.map((fruit) => `/fruit/${slugify(fruit.name)}`), ...quizData.map((quiz) => `/quizzes/${slugify(quiz.title)}`)];
+const sitemapUrls = ["/", ...listingPages.slice(1).map((page) => page.route), ...utilityPages.map(([route]) => route), ...pollPages.filter(page => !page.noindex).map(page => page.route), ...legalPages.map(page => page.path), ...characterRoutes, ...fruitData.map((fruit) => `/fruit/${slugify(fruit.name)}`), ...quizData.map((quiz) => `/quizzes/${slugify(quiz.title)}`)];
 const fruitByRoute = new Map(fruitData.map((fruit) => [`/fruit/${slugify(fruit.name)}`, fruit]));
 const quizByRoute = new Map(quizData.map((quiz) => [`/quizzes/${slugify(quiz.title)}`, quiz]));
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
@@ -337,4 +367,4 @@ await writeFile(path.join(DIST, "_redirects"), `${redirectLines.join("\n")}\n`, 
 const notFoundContent = `${prerenderStyle}<main class="prerender-page"><h1>Page not found</h1><p>The page you requested does not exist.</p><p><a href="/">Browse all Devil Fruits</a></p></main>`;
 await writeFile(path.join(DIST, "404.html"), renderDocument({ title: "Page Not Found | One Piece Devil Fruits", description: "The requested page could not be found.", canonical: `${SITE}/404`, noindex: true }, notFoundContent), "utf8");
 
-console.log(`Prerendered ${fruitData.length} fruit pages, ${characterData.length} character pages, ${quizData.length} quiz pages, ${listingPages.length + utilityPages.length + characterListPages} index pages and ${legalPages.length} legal pages.`);
+console.log(`Prerendered ${fruitData.length} fruit pages, ${characterData.length} character pages, ${quizData.length} quiz pages, ${listingPages.length + utilityPages.length + pollPages.length + characterListPages} index pages and ${legalPages.length} legal pages.`);
