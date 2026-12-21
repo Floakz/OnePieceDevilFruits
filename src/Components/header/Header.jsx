@@ -138,7 +138,7 @@ export default function Header({ headerShown, headerTitle, compact = false, show
                 </small>
             </header>
 
-            <nav className={compact ? styles.compactNav : undefined}>
+            <nav className={compact ? styles.compactNav : showFruitGuide ? styles.homeNav : undefined}>
                 {width > 1050 ? (
                     <div className="navSection">
                         <img
