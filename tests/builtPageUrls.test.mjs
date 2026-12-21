@@ -2,6 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import communityFruits, { COMMUNITY_EDITORIAL_NOTE, communityFruitPath } from '../src/lib/communityFruitCatalog.js';
 
 const origin = 'https://onepiecedevilfruits.com';
 const sitemap = readFileSync(new URL('../dist/sitemap.xml', import.meta.url), 'utf8');
@@ -51,6 +52,24 @@ test('all reported character pages point to their own slash URL', () => {
         const url = `${origin}/characters/${slug}/`;
         assert.ok(urls.includes(url), url);
         assert.ok(htmlFor(url).includes(`<link rel="canonical" href="${url}">`), url);
+    }
+});
+
+test('every curated community concept has a complete direct-visit page and catalog link', () => {
+    const catalog = htmlFor(`${origin}/community/`);
+    assert.ok(catalog.includes('Submit a Devil Fruit'));
+    for (const fruit of communityFruits) {
+        const path = communityFruitPath(fruit);
+        const url = `${origin}${path}`;
+        assert.ok(urls.includes(url), url);
+        assert.ok(catalog.includes(`href="${path}"`), path);
+        const html = htmlFor(url);
+        assert.ok(html.includes(fruit.submittedBy));
+        assert.ok(html.includes(COMMUNITY_EDITORIAL_NOTE));
+        for (const heading of ['How it works', 'Abilities', 'Strengths', 'Weaknesses', 'Limits and counterplay', 'Site estimates']) assert.ok(html.includes(heading), `${fruit.name}: ${heading}`);
+        assert.doesNotMatch(html, /<h3>Techniques<\/h3>/);
+        assert.ok(html.includes(`${fruit.ratings.attack}/100`));
+        assert.ok(html.includes('href="/community/"'));
     }
 });
 

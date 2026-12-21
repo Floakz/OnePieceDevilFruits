@@ -12,6 +12,7 @@ const ParameciaFruits = lazy(() => import("../pages/fruits/paramecia/ParameciaFr
 const LogiaFruits = lazy(() => import("../pages/fruits/logia/LogiaFruits.jsx"));
 const ZoanFruits = lazy(() => import("../pages/fruits/zoan/ZoanFruits.jsx"));
 const CommunityFruits = lazy(() => import("../pages/fruits/community/CommunityFruits.jsx"));
+const CommunityFruitPage = lazy(() => import("../pages/fruits/community/CommunityFruitPage.jsx"));
 const ExpandedFruit = lazy(() => import("../pages/fruits/expanded/ExpandedFruit.jsx"));
 const CharactersPage = lazy(() => import("../pages/characters/CharactersPage.jsx"));
 const CharacterPage = lazy(() => import("../pages/characters/CharacterPage.jsx"));
@@ -81,6 +82,7 @@ export default function AppRoutes() {
                 <Route path="/logia" element={<LogiaFruits />} />
                 <Route path="/zoan" element={<ZoanFruits />} />
                 <Route path="/community" element={<CommunityFruits />} />
+                <Route path="/community/:slug" element={<CommunityFruitPage />} />
 
                 {/* Fruit Expanded */}
                 <Route path="/fruit/:id" element={<ExpandedFruit />} />

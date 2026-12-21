@@ -1,3 +1,73 @@
+.searchArea {
+    max-width: 90vw;
+}
+
+.withGuide {
+    width: min(90vw, 820px);
+}
+
+.withGuide .searchBarOutSideWrapper {
+    width: min(100%, 562px);
+    margin-inline: auto;
+}
+
+.withGuide .searchBarWrapper {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+}
+
+.guideToggle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    width: fit-content;
+    min-height: 40px;
+    margin: 12px auto 0;
+    padding: 4px 8px;
+    border: 0;
+    border-radius: 4px;
+    background: transparent;
+    color: #fff;
+    font-size: .75rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: color .2s ease;
+}
+
+.guideToggle span {
+    text-decoration: underline;
+    text-decoration-color: #9bb7ea;
+    text-underline-offset: 4px;
+}
+
+.guideToggle:hover,
+.guideToggle[aria-expanded="true"] {
+    color: #f8de3c;
+}
+
+.guideToggle:focus-visible {
+    outline: 2px solid #f8de3c;
+    outline-offset: 4px;
+}
+
+.guideToggle svg {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    color: #f8de3c;
+}
+
+.guideToggle .guideChevron {
+    width: 14px;
+    height: 14px;
+}
+
+.guideToggle[aria-expanded="true"] .guideChevron {
+    transform: rotate(180deg);
+}
+
 .searchBarOutSideWrapper {
     display: flex;
     justify-content: space-between;
@@ -171,4 +241,8 @@
         min-width: 0;
     }
 
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .guideToggle { transition: none; }
 }

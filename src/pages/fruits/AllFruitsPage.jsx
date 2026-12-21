@@ -22,7 +22,7 @@ export default function AllFruitsPage() {
                 description="Explore every Devil Fruit in One Piece: Paramecia, Zoan and Logia. See users, abilities, first appearances and more. Updated regularly."
                 canonical={canonical}
             />
-            <Header headerShown={true} />
+            <Header headerShown={true} showFruitGuide />
             <LatestSection />
             <FruitArcFilter
                 fruits={categoryFruits}
