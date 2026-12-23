@@ -345,6 +345,12 @@
     gap: 0;
 }
 
+@media (max-width: 850px) {
+    .homeNav {
+        padding-bottom: 12px;
+    }
+}
+
 .compactNav :global(.navSection) {
     margin: 50px 0 0;
 }

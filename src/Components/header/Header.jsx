@@ -61,7 +61,7 @@ function useScrollLock(isLocked) {
     }, [isLocked]);
 }
 
-export default function Header({ headerShown, headerTitle, compact = false }) {
+export default function Header({ headerShown, headerTitle, compact = false, showFruitGuide = false }) {
     let [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
     let [kofiTag, setKofiTag] = useState(false);
@@ -138,7 +138,7 @@ export default function Header({ headerShown, headerTitle, compact = false }) {
                 </small>
             </header>
 
-            <nav className={compact ? styles.compactNav : undefined}>
+            <nav className={compact ? styles.compactNav : showFruitGuide ? styles.homeNav : undefined}>
                 {width > 1050 ? (
                     <div className="navSection">
                         <img
@@ -448,7 +448,7 @@ export default function Header({ headerShown, headerTitle, compact = false }) {
                         <small className="pageSubTitle">
                             Discover the powers and the USERS who wield them
                         </small>
-                        <SearchBar />
+                        <SearchBar showFruitGuide={showFruitGuide} />
                     </>
                 )}
 

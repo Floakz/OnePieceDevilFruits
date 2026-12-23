@@ -1,0 +1,103 @@
+/* Local fallbacks keep text readable during Poppins' font-display: swap period.
+   Widths are matched against the catalog and quiz text at each weight. Poppins'
+   ascent/descent/line gap are 105%/35%/10%; divide by size-adjust to preserve them.
+   See https://developer.chrome.com/blog/font-fallbacks/ for the calculation. */
+@font-face {
+    font-family: "Poppins Fallback Arial";
+    src: local("Arial"), local("ArialMT");
+    font-weight: 100 400;
+    size-adjust: 109.6818%;
+    ascent-override: 95.7314%;
+    descent-override: 31.9105%;
+    line-gap-override: 9.1173%;
+}
+
+@font-face {
+    font-family: "Poppins Fallback Arial";
+    src: local("Arial"), local("ArialMT");
+    font-weight: 500;
+    size-adjust: 108.8643%;
+    ascent-override: 96.4503%;
+    descent-override: 32.1501%;
+    line-gap-override: 9.1857%;
+}
+
+@font-face {
+    font-family: "Poppins Fallback Arial";
+    src: local("Arial Bold"), local("Arial-BoldMT");
+    font-weight: 600;
+    size-adjust: 104.5415%;
+    ascent-override: 100.4386%;
+    descent-override: 33.4795%;
+    line-gap-override: 9.5656%;
+}
+
+@font-face {
+    font-family: "Poppins Fallback Arial";
+    src: local("Arial Bold"), local("Arial-BoldMT");
+    font-weight: 700;
+    size-adjust: 98.5725%;
+    ascent-override: 106.5206%;
+    descent-override: 35.5069%;
+    line-gap-override: 10.1448%;
+}
+
+@font-face {
+    font-family: "Poppins Fallback Arial";
+    src: local("Arial Bold"), local("Arial-BoldMT");
+    font-weight: 800 900;
+    size-adjust: 98.0847%;
+    ascent-override: 107.0503%;
+    descent-override: 35.6834%;
+    line-gap-override: 10.1953%;
+}
+
+@font-face {
+    font-family: "Poppins Fallback Roboto";
+    src: local("Roboto"), local("Roboto Regular"), local("Roboto-Regular");
+    font-weight: 100 400;
+    size-adjust: 111.0036%;
+    ascent-override: 94.5915%;
+    descent-override: 31.5305%;
+    line-gap-override: 9.0087%;
+}
+
+@font-face {
+    font-family: "Poppins Fallback Roboto";
+    src: local("Roboto Medium"), local("Roboto-Medium");
+    font-weight: 500;
+    size-adjust: 110.9032%;
+    ascent-override: 94.6772%;
+    descent-override: 31.5591%;
+    line-gap-override: 9.0169%;
+}
+
+@font-face {
+    font-family: "Poppins Fallback Roboto";
+    src: local("Roboto Medium"), local("Roboto-Medium");
+    font-weight: 600;
+    size-adjust: 112.6536%;
+    ascent-override: 93.2061%;
+    descent-override: 31.0687%;
+    line-gap-override: 8.8768%;
+}
+
+@font-face {
+    font-family: "Poppins Fallback Roboto";
+    src: local("Roboto Bold"), local("Roboto-Bold");
+    font-weight: 700;
+    size-adjust: 105.6771%;
+    ascent-override: 99.3593%;
+    descent-override: 33.1198%;
+    line-gap-override: 9.4628%;
+}
+
+@font-face {
+    font-family: "Poppins Fallback Roboto";
+    src: local("Roboto Black"), local("Roboto-Black");
+    font-weight: 800 900;
+    size-adjust: 104.4038%;
+    ascent-override: 100.5711%;
+    descent-override: 33.5237%;
+    line-gap-override: 9.5782%;
+}

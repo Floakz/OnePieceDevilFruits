@@ -1,53 +1,74 @@
-// pages/fruits/AllFruitsPage.jsx
 import Header from "../../../Components/header/Header.jsx";
 import Seo from "../../../Components/Seo.jsx";
 import Footer from "../../../Components/footer/footer.jsx";
-import FruitCard from "../../../Components/FruitCard.jsx";
-import communityFruits from "../../../lib/communityFruits.js";
-import { useState, useMemo } from "react";
+import { useRef } from "react";
+import communityFruits, {
+  COMMUNITY_DESCRIPTION,
+  COMMUNITY_PATH,
+  communityFruitPath,
+} from "../../../lib/communityFruitCatalog.js";
+import { siteUrl } from "../../../lib/siteUrls.js";
+import CommunitySubmissionGuide from "./CommunitySubmissionGuide.jsx";
+import CommunityFruitCard from "./CommunityFruitCard.jsx";
+import styles from "./CommunityFruits.module.css";
 
 export default function CommunityFruits() {
-    const [fruitsPerPage, setFruitsPerPage] = useState(12);
-
-    const visibleFruits = useMemo(
-        () => communityFruits.slice(0, fruitsPerPage),
-        [fruitsPerPage]
-    );
-
-    const hasMore = fruitsPerPage < communityFruits.length;
-
-    return (
-        <>
-            <Seo
-                title="Community Devil Fruits – Fan-Made One Piece Ideas (Submit Yours)"
-                description="Explore community-made Devil Fruits with names, powers, and art. Browse fan creations and submit your own One Piece Devil Fruit idea."
-                canonical="https://onepiecedevilfruits.com/community/"
-                ogTitle="Community Devil Fruits"
-                ogDescription="Fan-made One Piece Devil Fruits. Get inspired and submit yours."
-                ogType="website"
-            />
-
-
-            <Header headerShown={false} />
-            <h1 className="communityTitle">Community-made Devil Fruits.</h1>
-            <span className="communitySubTitle">Got one in mind? Drop us an email </span>
-
-            <main>
-                {visibleFruits.map((fruit, idx) => (
-                    <FruitCard key={fruit.id ?? idx} {...fruit} clickable={false} silhouette />
-                ))}
-            </main>
-
-            {hasMore && (
-                <button
-                    className="loadButton"
-                    onClick={() => setFruitsPerPage(p => p + 12)}
-                >
-                    load more
-                </button>
-            )}
-
-            <Footer />
-        </>
-    );
+  const submissionRef = useRef(null);
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: "Community Devil Fruits",
+    url: siteUrl(COMMUNITY_PATH),
+    description: COMMUNITY_DESCRIPTION,
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: communityFruits.length,
+      itemListElement: communityFruits.map((fruit, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: fruit.name,
+        url: siteUrl(communityFruitPath(fruit)),
+      })),
+    },
+  };
+  return (
+    <>
+      <Seo
+        title="Community Devil Fruits — Fan-Made Powers & Abilities"
+        description={COMMUNITY_DESCRIPTION}
+        canonical={siteUrl(COMMUNITY_PATH)}
+        jsonLd={jsonLd}
+      />
+      <Header headerShown={false} compact />
+      <main className={styles.catalog}>
+        <div className={styles.intro}>
+          <h1>
+            Community
+            <br />
+            <span className="colorYellow">Devil Fruits</span>
+          </h1>
+          <p>
+            Original Devil Fruit ideas from the community. Open a concept to
+            explore how its power works and what can stop it.
+          </p>
+          <a
+            className={styles.textLink}
+            href="#submit-fruit"
+            onClick={() => {
+              if (submissionRef.current) submissionRef.current.open = true;
+            }}
+          >
+            Have a complete concept? Submit it
+          </a>
+        </div>
+        <section aria-label="Selected community fruits" className={styles.grid}>
+          {communityFruits.map((fruit) => (
+            <CommunityFruitCard key={fruit.slug} fruit={fruit} />
+          ))}
+        </section>
+        <CommunitySubmissionGuide disclosureRef={submissionRef} />
+      </main>
+      <Footer />
+    </>
+  );
 }

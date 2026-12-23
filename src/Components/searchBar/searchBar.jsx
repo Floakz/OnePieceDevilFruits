@@ -6,6 +6,7 @@ import characterIndex from '../../lib/characterIndex.js';
 import { filterCharacters } from '../../lib/characterCatalog.js';
 import { slugify } from '../../lib/slugify.js';
 import styles from './searchBar.module.css';
+import DevilFruitGuide from '../DevilFruitGuide/DevilFruitGuide.jsx';
 
 function normalize(value = '') {
     return String(value).normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase().replace(/[-\s]+/g, ' ').trim();
@@ -29,11 +30,15 @@ function SearchBarContent({
     loadingMessage,
     errorMessage,
     emptyMessage,
+    showFruitGuide = false,
 }) {
     const [open, setOpen] = useState(false);
     const [activeIndex, setActiveIndex] = useState(-1);
     const listId = useId();
     const inputRef = useRef(null);
+    const [guideOpen, setGuideOpen] = useState(false);
+    const guideId = useId();
+    const guideButtonRef = useRef(null);
     const expanded = open && Boolean(query.trim());
     const activeItem = results[activeIndex];
 
@@ -63,7 +68,14 @@ function SearchBarContent({
         }
     }
 
-    return <div className={styles.searchBarOutSideWrapper}>
+    return <div className={`${styles.searchArea} ${showFruitGuide ? styles.withGuide : ''}`}
+        onKeyDown={event => {
+            if (event.key === 'Escape' && guideOpen) {
+                setGuideOpen(false);
+                guideButtonRef.current?.focus();
+            }
+        }}>
+        <div className={styles.searchBarOutSideWrapper}>
         <form className={styles.searchBarWrapper} role="search" onSubmit={submit}
             onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget)) { setOpen(false); setActiveIndex(-1); } }}>
             <input ref={inputRef} type="search" className={styles.inputBar}
@@ -101,10 +113,22 @@ function SearchBarContent({
                 {[[8, 8], [16, 8], [12, 12], [8, 16], [16, 16]].map(([cx, cy]) => <circle key={`${cx}-${cy}`} cx={cx} cy={cy} r="1" fill="currentColor" />)}
             </svg>
         </button>
+        </div>
+        {showFruitGuide && <button ref={guideButtonRef} type="button" className={styles.guideToggle}
+            aria-expanded={guideOpen} aria-controls={guideId} onClick={() => setGuideOpen(previous => !previous)}>
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round">
+                <circle cx="12" cy="12" r="9" /><path d="M12 11v6M12 7h.01" />
+            </svg>
+            <span>What is a Devil Fruit?</span>
+            <svg aria-hidden="true" className={styles.guideChevron} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="m7 10 5 5 5-5" />
+            </svg>
+        </button>}
+        {showFruitGuide && <DevilFruitGuide id={guideId} hidden={!guideOpen} />}
     </div>;
 }
 
-function FruitSearchBar() {
+function FruitSearchBar({ showFruitGuide = false }) {
     const navigate = useNavigate();
     const { fruits, status, retry } = useFruits();
     const [query, setQuery] = useState('');
@@ -116,6 +140,7 @@ function FruitSearchBar() {
     }, [query, fruits]);
 
     return <SearchBarContent query={query} setQuery={setQuery} results={results} items={fruits} status={status} retry={retry}
+        showFruitGuide={showFruitGuide}
         select={fruit => navigate(withTrailingSlash(`/fruit/${slugify(fruit.name)}`))}
         getKey={fruit => fruit.id} getLabel={fruit => `${fruit.name}${fruit.romanizedName ? ` · ${fruit.romanizedName}` : ''}`}
         placeholder="Fruit name or user…" searchLabel="Search fruits by name or user"
@@ -136,8 +161,8 @@ function CharacterSearchBar({ query = '', onQueryChange = () => {}, group = 'all
         loadingMessage="" errorMessage="" emptyMessage="No matches. Try another name." />;
 }
 
-export default function SearchBar({ mode = 'fruit', ...characterSearchProps } = {}) {
+export default function SearchBar({ mode = 'fruit', showFruitGuide = false, ...characterSearchProps } = {}) {
     return mode === 'characters'
         ? <CharacterSearchBar {...characterSearchProps} />
-        : <FruitSearchBar />;
+        : <FruitSearchBar showFruitGuide={showFruitGuide} />;
 }

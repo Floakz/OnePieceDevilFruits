@@ -13,7 +13,7 @@ Power, attack, defense, utility, and rarity ratings are the site's editorial est
 - [Zoan fruits](https://onepiecedevilfruits.com/zoan/): Zoan-type Devil Fruits and their subtypes.
 - [Logia fruits](https://onepiecedevilfruits.com/logia/): Logia-type Devil Fruits.
 - [Characters](https://onepiecedevilfruits.com/characters/): Character profiles, backgrounds, abilities, and stories.
-- [Community-made fruits](https://onepiecedevilfruits.com/community/): Original Devil Fruit concepts submitted by fans.
+- [Community-made fruits](https://onepiecedevilfruits.com/community/): A curated selection of fan concepts with individual profiles, creator credits, abilities, strengths, weaknesses, limits, and editorial stats. These are separate from franchise fruits and games. Complete concepts can be submitted by email using the page’s requirements.
 - [Fruit catalog data](https://onepiecedevilfruits.com/data/fruits_v16.json): Public JSON catalog used by the website.
 
 ## Games and community

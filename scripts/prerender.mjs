@@ -11,11 +11,16 @@ import { FOOTER_NAVIGATION } from '../src/lib/footerNavigation.js';
 import { LEGAL_DOCUMENTS } from '../src/lib/legalDocuments.js';
 import { POLL_ENABLED, POLL_YEAR } from '../src/lib/pollConfig.js';
 import { normalizeStructuredDataUrls, siteUrl, withTrailingSlash } from '../src/lib/siteUrls.js';
+import { DEVIL_FRUIT_GUIDE } from '../src/lib/devilFruitGuide.js';
+import communityFruits, { COMMUNITY_DESCRIPTION, COMMUNITY_EDITORIAL_NOTE, COMMUNITY_PATH, COMMUNITY_SUBMISSION_EMAIL, COMMUNITY_SUBMISSION_FIELDS, communityFruitPath, getCommunityFruitSeo, validateCommunityFruits } from '../src/lib/communityFruitCatalog.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DIST = path.join(ROOT, "dist");
 const SITE = "https://onepiecedevilfruits.com";
 const CDN = "https://cd-opf.pages.dev";
+
+const communityErrors = validateCommunityFruits(communityFruits);
+if (communityErrors.length) throw new Error(`Incomplete community catalog:\n${communityErrors.join('\n')}`);
 
 const escapeHtml = (value = "") => String(value)
     .replaceAll("&", "&amp;")
@@ -169,7 +174,8 @@ for (const page of listingPages) {
             { "@type": "CollectionPage", name: page.label, url: canonical, description: page.description, mainEntity: { "@type": "ItemList", numberOfItems: fruits.length, itemListElement: fruits.map((fruit, index) => ({ "@type": "ListItem", position: index + 1, url: `${SITE}/fruit/${slugify(fruit.name)}`, name: fruit.name })) } },
         ],
     };
-    const content = `${prerenderStyle}<main class="prerender-page"><nav aria-label="Breadcrumb"><a href="/">Home</a></nav><h1>${escapeHtml(page.label)}</h1><p>${escapeHtml(page.description)}</p>${fruitLinks(fruits)}</main>`;
+    const guide = page.route === '/' ? `<details><summary>${escapeHtml(DEVIL_FRUIT_GUIDE.title)}</summary><p>${escapeHtml(DEVIL_FRUIT_GUIDE.intro)}</p><p>${escapeHtml(DEVIL_FRUIT_GUIDE.drawback)}</p><ul>${DEVIL_FRUIT_GUIDE.types.map(type => `<li><a href="${type.path}">${escapeHtml(type.name)}</a>: ${escapeHtml(type.description)}</li>`).join('')}</ul></details>` : '';
+    const content = `${prerenderStyle}<main class="prerender-page"><nav aria-label="Breadcrumb"><a href="/">Home</a></nav><h1>${escapeHtml(page.label)}</h1><p>${escapeHtml(page.description)}</p>${guide}${fruitLinks(fruits)}</main>`;
     await writeRoute(page.route, renderDocument({ title: page.title, description: page.description, canonical, structuredData }, content));
 }
 
@@ -242,8 +248,32 @@ for (const character of characterData) {
     await writeRoute(route, renderDocument({ ...seo, structuredData: seo.jsonLd }, content));
 }
 
+const communityRoutes = communityFruits.map(communityFruitPath);
+const communityLinks = `<ul class="prerender-fruit-list">${communityFruits.map(fruit => `<li><a href="${communityFruitPath(fruit)}">${fruit.image ? `<img src="${escapeHtml(fruit.image)}" alt="${escapeHtml(`${fruit.name} — ${fruit.imageCredit}`)}" width="128" height="128" loading="lazy">` : ''}<span>Created by <strong>${escapeHtml(fruit.submittedBy)}</strong></span><strong>${escapeHtml(fruit.name)}</strong><span>${escapeHtml(fruit.type)}</span><p>${escapeHtml(fruit.about)}</p></a></li>`).join('')}</ul>`;
+const submissionGuide = `<details id="submit-fruit"><summary>Submit a Devil Fruit</summary><p>Send a complete concept for review. Artwork and Japanese names are optional; the site adds editorial ratings.</p><dl>${COMMUNITY_SUBMISSION_FIELDS.map(([label, hint]) => `<dt>${escapeHtml(label)}</dt><dd>${escapeHtml(hint)}</dd>`).join('')}</dl><a href="${escapeHtml(COMMUNITY_SUBMISSION_EMAIL)}">Email your concept</a></details>`;
+await writeRoute(COMMUNITY_PATH, renderDocument({
+    title: 'Community Devil Fruits — Fan-Made Powers & Abilities', description: COMMUNITY_DESCRIPTION, canonical: siteUrl(COMMUNITY_PATH),
+    structuredData: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Community Devil Fruits', url: siteUrl(COMMUNITY_PATH), description: COMMUNITY_DESCRIPTION, mainEntity: { '@type': 'ItemList', numberOfItems: communityFruits.length, itemListElement: communityFruits.map((fruit, index) => ({ '@type': 'ListItem', position: index + 1, name: fruit.name, url: siteUrl(communityFruitPath(fruit)) })) } },
+}, `${prerenderStyle}<main class="prerender-page"><h1>Community Devil Fruits</h1><p>${escapeHtml(COMMUNITY_DESCRIPTION)}</p><p>${escapeHtml(COMMUNITY_EDITORIAL_NOTE)}</p>${communityLinks}${submissionGuide}</main>`));
+
+const communityList = items => `<ul>${items.map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ul>`;
+for (const fruit of communityFruits) {
+    const { jsonLd, ...seo } = getCommunityFruitSeo(fruit);
+    const content = `${prerenderStyle}<main class="prerender-detail">
+        <nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="${COMMUNITY_PATH}">Community fruits</a> / <span>${escapeHtml(fruit.name)}</span></nav>
+        <article>${fruit.image ? `<img src="${escapeHtml(fruit.image)}" alt="${escapeHtml(`${fruit.name} — ${fruit.imageCredit}`)}" width="180" height="200"><p>${escapeHtml(fruit.imageCredit)}</p>` : ''}<h1>${escapeHtml(fruit.name)}</h1><p>Fan-made ${escapeHtml(fruit.type)} · Created by <strong>${escapeHtml(fruit.submittedBy)}</strong></p>
+        <p>${escapeHtml(fruit.about)}</p><p>${escapeHtml(COMMUNITY_EDITORIAL_NOTE)}</p>
+        <section id="overview"><h2>How it works</h2>${paragraphs(fruit.overview)}</section>
+        <section id="abilities"><h2>Abilities</h2>${communityList(fruit.abilities)}</section>
+        <section id="strengths"><h2>Strengths</h2>${communityList(fruit.strengths)}</section>
+        <section id="weaknesses"><h2>Weaknesses</h2>${communityList(fruit.weaknesses)}<p>Like other Devil Fruit users, this user is weakened by immersion in water and by Seastone.</p></section>
+        <section><h2>Limits and counterplay</h2><dl>${Object.entries(fruit.limits).map(([label, value]) => `<dt>${escapeHtml(label)}</dt><dd>${escapeHtml(value)}</dd>`).join('')}</dl></section>
+        <section id="stats"><h2>Stats — Site estimates</h2><dl>${Object.entries({ ...fruit.ratings, power: fruit.power }).map(([label, value]) => `<dt>${escapeHtml(label)}</dt><dd>${value}/100</dd>`).join('')}</dl><p>${escapeHtml(fruit.ratingNotes)}</p></section>
+        </article><a href="${COMMUNITY_PATH}">All community fruits</a></main>`;
+    await writeRoute(communityFruitPath(fruit), renderDocument({ ...seo, type: 'article', structuredData: jsonLd }, content));
+}
+
 const utilityPages = [
-    ["/community", "Community Devil Fruits", "Discover original Devil Fruits submitted by the One Piece fan community."],
     ["/fruit-finder", "Devil Fruit Finder", FINDER_PAGE.description],
     [GUESSER_PAGE.path, "Fruit Guesser", GUESSER_PAGE.description],
     ["/crew-wars", "Crew Wars", "Build your One Piece crew and test it in Crew Wars."],
@@ -318,7 +348,7 @@ for (const quiz of quizData) {
     await writeRoute(route, renderDocument({ title, description, canonical, image, type: "article", structuredData }, content));
 }
 
-const sitemapUrls = ["/", ...listingPages.slice(1).map((page) => page.route), ...utilityPages.map(([route]) => route), ...pollPages.filter(page => !page.noindex).map(page => page.route), ...legalPages.map(page => page.path), ...characterRoutes, ...fruitData.map((fruit) => `/fruit/${slugify(fruit.name)}`), ...quizData.map((quiz) => `/quizzes/${slugify(quiz.title)}`)];
+const sitemapUrls = ["/", COMMUNITY_PATH, ...communityRoutes, ...listingPages.slice(1).map((page) => page.route), ...utilityPages.map(([route]) => route), ...pollPages.filter(page => !page.noindex).map(page => page.route), ...legalPages.map(page => page.path), ...characterRoutes, ...fruitData.map((fruit) => `/fruit/${slugify(fruit.name)}`), ...quizData.map((quiz) => `/quizzes/${slugify(quiz.title)}`)];
 const fruitByRoute = new Map(fruitData.map((fruit) => [`/fruit/${slugify(fruit.name)}`, fruit]));
 const quizByRoute = new Map(quizData.map((quiz) => [`/quizzes/${slugify(quiz.title)}`, quiz]));
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
@@ -367,4 +397,4 @@ await writeFile(path.join(DIST, "_redirects"), `${redirectLines.join("\n")}\n`, 
 const notFoundContent = `${prerenderStyle}<main class="prerender-page"><h1>Page not found</h1><p>The page you requested does not exist.</p><p><a href="/">Browse all Devil Fruits</a></p></main>`;
 await writeFile(path.join(DIST, "404.html"), renderDocument({ title: "Page Not Found | One Piece Devil Fruits", description: "The requested page could not be found.", canonical: `${SITE}/404`, noindex: true }, notFoundContent), "utf8");
 
-console.log(`Prerendered ${fruitData.length} fruit pages, ${characterData.length} character pages, ${quizData.length} quiz pages, ${listingPages.length + utilityPages.length + pollPages.length + characterListPages} index pages and ${legalPages.length} legal pages.`);
+console.log(`Prerendered ${fruitData.length} fruit pages, ${communityFruits.length} community fruit pages, ${characterData.length} character pages, ${quizData.length} quiz pages, ${listingPages.length + utilityPages.length + pollPages.length + characterListPages + 1} index pages and ${legalPages.length} legal pages.`);

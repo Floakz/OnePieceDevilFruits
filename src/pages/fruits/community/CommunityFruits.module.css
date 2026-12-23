@@ -1,0 +1,89 @@
+.catalog { display: block; width: 90vw; max-width: 1600px; margin: 0 auto; }
+.intro { max-width: 760px; margin: 72px auto 48px; text-align: center; }
+.intro h1 { font-size: clamp(2.6rem, 6vw, 4.5rem); line-height: 1.05; }
+.intro > p { max-width: 620px; margin: 24px auto 0; line-height: 1.8; }
+.intro .catalogNote { margin-top: 12px; color: #9bb7ea; font-size: .8rem; }
+.textLink, .submission a, .related a { color: #f8de3c; text-underline-offset: 4px; }
+.intro .textLink { display: inline-block; margin-top: 20px; font-size: .85rem; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.conceptCard { display: grid; grid-template-columns: 128px minmax(0, 1fr); align-content: start; gap: 12px 24px; padding: 24px; border: 1px solid #1869ff; border-radius: 17px; background: #011a48; color: #fff; text-decoration: none; }
+.conceptCard:hover { border-color: #f8de3c; background: #0a2963; }
+.conceptCard:focus-visible { outline: 3px solid #f8de3c; outline-offset: 4px; }
+.cardArtwork { grid-row: span 3; align-self: center; display: grid; place-items: center; }
+.cardArtwork img { width: 128px; height: 160px; object-fit: contain; }
+.cardHeading h2 { font-size: clamp(1.2rem, 1.8vw, 1.6rem); line-height: 1.2; text-transform: uppercase; overflow-wrap: anywhere; }
+.cardCreator { color: #f8de3c; }
+.cardSummary { grid-column: 2; color: #9bb7ea; font-size: .9rem; line-height: 1.75; }
+.cardMeta { grid-column: 2; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 8px; text-align: left; }
+.cardMeta small { display: block; margin-bottom: 6px; color: #9bb7ea; font-size: .62rem; text-transform: uppercase; }
+.cardMeta span { display: block; font-size: .7rem; line-height: 1.4; font-weight: 700; text-transform: uppercase; overflow-wrap: anywhere; }
+.conceptInitial { display: grid; place-items: center; width: 90px; height: 90px; border-radius: 50%; background: #0e3473; color: #f8de3c; font-size: 2rem; font-weight: 700; }
+.submission { margin: 32px auto 0; padding: 0; border: 1px solid #1869ff; border-radius: 10px; background: #011a48; scroll-margin-top: 24px; }
+.submission summary { display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 64px; padding: 16px 24px; cursor: pointer; list-style: none; font-size: 1rem; font-weight: 600; }
+.submission summary::-webkit-details-marker { display: none; }
+.submission summary svg { width: 20px; height: 20px; color: #f8de3c; flex-shrink: 0; }
+.submission[open] summary svg { transform: rotate(180deg); }
+.submission summary:hover { color: #f8de3c; }
+.submission summary:focus-visible { outline: 2px solid #f8de3c; outline-offset: 4px; border-radius: 10px; }
+.submissionBody { padding: 0 24px 24px; }
+.contentSection h2 { font-size: clamp(1.2rem, 3vw, 1.6rem); line-height: 1.4; }
+.submissionBody > p, .contentSection > p { margin-top: 16px; line-height: 1.8; color: #9bb7ea; font-size: .9rem; }
+.submissionFields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin: 28px 0; }
+.submissionFields dt, .limits dt { margin-bottom: 6px; color: #fff; font-weight: 600; font-size: .9rem; }
+.submissionFields dd, .limits dd { margin: 0; color: #9bb7ea; font-size: .85rem; line-height: 1.8; }
+.submission .primaryLink { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; margin-top: 24px; padding: 12px 20px; border-radius: 7px; background: #f8de3c; color: #011a48; font-weight: 700; text-decoration: none; }
+.submission small { display: block; margin-top: 12px; color: #9bb7ea; line-height: 1.8; overflow-wrap: anywhere; }
+main.detail { margin: 48px auto 0; gap: 24px; }
+.detailHero { display: grid; grid-template-columns: 180px minmax(0, 1fr); align-items: center; gap: 32px; width: 100%; padding: 32px; border: 1px solid #f8de3c; border-radius: 17px; background: #011a48; }
+.detailHero h1, .missingTitle { font-size: clamp(1.9rem, 4vw, 3rem); line-height: 1.15; text-transform: uppercase; overflow-wrap: anywhere; }
+.detailHero p:last-child { color: #9bb7ea; font-size: .9rem; line-height: 1.8; }
+.conceptLabel { margin-bottom: 12px; color: #f8de3c; font-size: .8rem; font-weight: 600; }
+.creator { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 16px 0; }
+.creator span { color: #9bb7ea; font-size: .8rem; }
+.creator strong { color: #f8de3c; font-size: 1.25rem; overflow-wrap: anywhere; }
+.artwork { text-align: center; }
+.artwork img { width: 180px; height: 200px; object-fit: contain; }
+.artwork small { display: block; margin-top: 12px; color: #9bb7ea; font-size: .65rem; }
+.editorialNote { align-self: stretch; color: #9bb7ea; font-size: .78rem; line-height: 1.8; }
+.contentSection { width: 100%; padding: 28px; border-radius: 10px; background: #011a48; scroll-margin-top: 24px; }
+.detailList { display: grid; gap: 12px; margin: 20px 0 0; padding-left: 20px; color: #9bb7ea; font-size: .9rem; line-height: 1.8; }
+.detailList li::marker { color: #f8de3c; }
+.limits { display: grid; margin-top: 20px; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.strengthsGrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; width: 100%; }
+.contentSection .waterNote { padding-top: 16px; border-top: 1px solid #0e3473; font-size: .8rem; }
+.statsSection { border: 1px solid #f8de3c; }
+.statsSection > :last-child { margin-top: 24px; }
+.scoreLabel { display: inline-block; margin-left: 12px; color: #9bb7ea; font-size: .7rem; font-weight: 500; }
+.scores { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 32px; margin-top: 24px; }
+.score > div:first-child { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 10px; font-size: .85rem; }
+.score small { margin-left: 3px; color: #9bb7ea; font-weight: 400; }
+.scoreTrack { height: 12px; border-radius: 20px; background: #0e3473; overflow: hidden; }
+.scoreTrack span { display: block; height: 100%; border-radius: inherit; background: #f8de3c; }
+.related { display: grid; gap: 16px; margin: 20px 0 24px; list-style: none; }
+.related span { display: block; margin-top: 4px; color: #9bb7ea; font-size: .78rem; }
+.textLink:focus-visible, .submission a:focus-visible, .related a:focus-visible { outline: 2px solid #f8de3c; outline-offset: 4px; }
+.textLink:hover, .related a:hover { color: #fff; }
+.primaryLink:hover { outline: 2px solid #fff; outline-offset: 3px; }
+@media (max-width: 1050px) {
+    .grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 700px) {
+    .grid, .strengthsGrid, .submissionFields, .limits, .scores { grid-template-columns: minmax(0, 1fr); }
+    .intro { margin: 48px auto 32px; }
+    .intro > p { font-size: .9rem; }
+    main.detail { margin-top: 32px; }
+    .detailHero { grid-template-columns: minmax(0, 1fr); gap: 20px; padding: 24px; text-align: center; }
+    .detailHero h1 { text-align: center; }
+    .artwork img { width: 140px; height: 150px; }
+    .creator { justify-content: center; }
+    .contentSection { padding: 24px; }
+    .scoreLabel { margin-left: 6px; }
+}
+@media (max-width: 600px) {
+    .conceptCard { grid-template-columns: 88px minmax(0, 1fr); gap: 16px; padding: 20px; }
+    .cardArtwork { grid-row: auto; }
+    .cardArtwork img { width: 88px; height: 112px; }
+    .cardHeading h2 { font-size: 1.15rem; }
+    .cardSummary { grid-column: 1 / -1; }
+    .cardMeta { grid-column: 1 / -1; gap: 8px; }
+}

@@ -1,5 +1,8 @@
+@import './font-fallbacks.css';
+
 :root {
-    font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+    --font-body: "Poppins", "Poppins Fallback Arial", "Poppins Fallback Roboto", sans-serif;
+    font-family: var(--font-body);
     line-height: 1.5;
     font-weight: 400;
     color-scheme: light dark;

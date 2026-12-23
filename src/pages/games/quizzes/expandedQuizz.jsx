@@ -11,6 +11,8 @@ export default function ExpandedQuizz() {
 
     const { slug } = useParams();
     const Quizz = quizzes.find((quiz) => quiz.slug === slug || quiz.id === slug);
+    const coverWidth = Quizz?.coverWidth ?? 16;
+    const coverHeight = Quizz?.coverHeight ?? 9;
 
 
     const imgUrl = 'https://cd-opf.pages.dev/quizzes/'
@@ -144,7 +146,9 @@ export default function ExpandedQuizz() {
                         {quizzState === 0 &&
 
                             <div className={styles.questionContentWrapper}>
-                                <img className={styles.quizIntroImage} src={`${imgUrl}${Quizz.id}/cover.webp`} alt={Quizz?.title} />
+                                <img className={styles.quizIntroImage} src={`${imgUrl}${Quizz.id}/cover.webp`} alt={Quizz?.title}
+                                    width={coverWidth} height={coverHeight}
+                                    style={{ '--quiz-cover-ratio': `${coverWidth} / ${coverHeight}` }} />
                                 <div className={styles.quizIntroTextWrapper}>
                                     <h2>{Quizz?.title}</h2>
                                     <p>{Quizz?.description}</p>
