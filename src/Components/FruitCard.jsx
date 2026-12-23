@@ -65,7 +65,9 @@ export default function FruitCard(props) {
             </div>
 
             {props.img?.fruit !== "noImg" && (
-                <FruitImage fruit={props} kind="character" loading="lazy" className='userImg' alt={`${props.user || props.submitedBy || 'Unknown user'} picture`} />
+                <div className="userImgFrame">
+                    <FruitImage fruit={props} kind="character" loading="lazy" className='userImg' alt={`${props.user || props.submitedBy || 'Unknown user'} picture`} />
+                </div>
             )}
 
         </Wrapper>
