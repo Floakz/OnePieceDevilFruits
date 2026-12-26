@@ -9,6 +9,7 @@ export default function DevilFruitGuide({ id, hidden }) {
                 <h2 id={`${id}-title`}>{DEVIL_FRUIT_GUIDE.title}</h2>
                 <div className={styles.explanation}>
                     <p className={styles.intro}>{DEVIL_FRUIT_GUIDE.intro}</p>
+                    <p className={styles.context}>{DEVIL_FRUIT_GUIDE.context}</p>
                     <p className={styles.drawback}>
                         <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round">
                             <path d="M2 9c2-3 4 3 6 0s4 3 6 0 4 3 8 0M2 15c2-3 4 3 6 0s4 3 6 0 4 3 8 0" />

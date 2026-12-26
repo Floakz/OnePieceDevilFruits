@@ -174,7 +174,7 @@ for (const page of listingPages) {
             { "@type": "CollectionPage", name: page.label, url: canonical, description: page.description, mainEntity: { "@type": "ItemList", numberOfItems: fruits.length, itemListElement: fruits.map((fruit, index) => ({ "@type": "ListItem", position: index + 1, url: `${SITE}/fruit/${slugify(fruit.name)}`, name: fruit.name })) } },
         ],
     };
-    const guide = page.route === '/' ? `<details><summary>${escapeHtml(DEVIL_FRUIT_GUIDE.title)}</summary><p>${escapeHtml(DEVIL_FRUIT_GUIDE.intro)}</p><p>${escapeHtml(DEVIL_FRUIT_GUIDE.drawback)}</p><ul>${DEVIL_FRUIT_GUIDE.types.map(type => `<li><a href="${type.path}">${escapeHtml(type.name)}</a>: ${escapeHtml(type.description)}</li>`).join('')}</ul></details>` : '';
+    const guide = page.route === '/' ? `<details><summary>${escapeHtml(DEVIL_FRUIT_GUIDE.title)}</summary><p>${escapeHtml(DEVIL_FRUIT_GUIDE.intro)}</p><p>${escapeHtml(DEVIL_FRUIT_GUIDE.context)}</p><p>${escapeHtml(DEVIL_FRUIT_GUIDE.drawback)}</p><ul>${DEVIL_FRUIT_GUIDE.types.map(type => `<li><a href="${type.path}">${escapeHtml(type.name)}</a>: ${escapeHtml(type.description)}</li>`).join('')}</ul></details>` : '';
     const content = `${prerenderStyle}<main class="prerender-page"><nav aria-label="Breadcrumb"><a href="/">Home</a></nav><h1>${escapeHtml(page.label)}</h1><p>${escapeHtml(page.description)}</p>${guide}${fruitLinks(fruits)}</main>`;
     await writeRoute(page.route, renderDocument({ title: page.title, description: page.description, canonical, structuredData }, content));
 }
