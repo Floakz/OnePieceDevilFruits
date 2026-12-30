@@ -3,6 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import communityFruits, { COMMUNITY_EDITORIAL_NOTE, communityFruitPath } from '../src/lib/communityFruitCatalog.js';
+import { POLL_RESULTS_PREVIEW_PATH } from '../src/lib/pollConfig.js';
 
 const origin = 'https://onepiecedevilfruits.com';
 const sitemap = readFileSync(new URL('../dist/sitemap.xml', import.meta.url), 'utf8');
@@ -93,4 +94,13 @@ test('legacy redirects reach a final page directly in either source format', () 
     }
     assert.ok(redirects.includes('/game /blind-ranking/ 301'));
     assert.ok(redirects.includes('/game/ /blind-ranking/ 301'));
+});
+
+test('the UUID results preview is generated, noindex, and omitted from the sitemap', () => {
+    const url = `${origin}${POLL_RESULTS_PREVIEW_PATH}/`;
+    const html = htmlFor(url);
+
+    assert.ok(html.includes('<meta name="robots" content="noindex,follow">'));
+    assert.ok(!sitemap.includes(url));
+    assert.doesNotMatch(html, /1,379|Gum-Gum Fruit/);
 });

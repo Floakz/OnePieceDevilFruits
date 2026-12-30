@@ -46,4 +46,10 @@ The export validates all three IDs on every ballot against the catalog in the ch
 
 The JSON contains aggregate ballot counts and a top 25 with points and counts by placement. First place earns 3 points, second earns 2, and third earns 1. Ties are broken by first-place count, then second-place count, then fruit name. The export is separate from the public site so you can decide when to reveal it.
 
+## Prepare the results page
+
+The static results preview uses a temporary UUID route configured by `POLL_RESULTS_PREVIEW_PATH` in [pollConfig.js](../src/lib/pollConfig.js). Its hardcoded content is in [pollResults2026.js](../src/data/pollResults2026.js); it does not read Firebase or any other database. The preview is accessible before the poll closes, but it is marked noindex and omitted from the sitemap. Change the route constant when the final public URL is chosen.
+
+The included figures are an interim snapshot from December 28, 2026. Before launching the results page, replace them with the final export and check the snapshot date, ranking, comparison, and explanatory notes. Deploy the site after the poll closes so the page is available and indexed from launch day.
+
 To verify the rules locally, start the Firestore emulator with `firestore.rules` for project `demo-community-poll`. Set `FIRESTORE_EMULATOR_HOST` to its host and port and run `node --test tests/pollRules.emulator.mjs`.

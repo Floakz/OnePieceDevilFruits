@@ -9,7 +9,7 @@ import { getCharacterSeo, getCharactersSeo } from '../src/lib/characterSeo.js';
 import { findFruitUserCharacter } from '../src/lib/characterLinks.js';
 import { FOOTER_NAVIGATION } from '../src/lib/footerNavigation.js';
 import { LEGAL_DOCUMENTS } from '../src/lib/legalDocuments.js';
-import { POLL_ENABLED, POLL_YEAR } from '../src/lib/pollConfig.js';
+import { POLL_ENABLED, POLL_RESULTS_PREVIEW_PATH, POLL_YEAR } from '../src/lib/pollConfig.js';
 import { normalizeStructuredDataUrls, siteUrl, withTrailingSlash } from '../src/lib/siteUrls.js';
 import { DEVIL_FRUIT_GUIDE } from '../src/lib/devilFruitGuide.js';
 import communityFruits, { COMMUNITY_DESCRIPTION, COMMUNITY_EDITORIAL_NOTE, COMMUNITY_PATH, COMMUNITY_SUBMISSION_EMAIL, COMMUNITY_SUBMISSION_FIELDS, communityFruitPath, getCommunityFruitSeo, validateCommunityFruits } from '../src/lib/communityFruitCatalog.js';
@@ -311,6 +311,13 @@ const pollPages = POLL_ENABLED ? [
         heading: 'Checking for your ballot...',
         title: `Thanks for Voting - Community Poll ${POLL_YEAR}`,
         description: 'Check your Devil Fruit community poll ballot.',
+        noindex: true,
+    },
+    {
+        route: POLL_RESULTS_PREVIEW_PATH,
+        heading: `${POLL_YEAR} community poll results`,
+        title: `Community Poll ${POLL_YEAR} Results | One Piece Devil Fruits`,
+        description: `See the ${POLL_YEAR} community's top Devil Fruits, poll statistics, and voting highlights.`,
         noindex: true,
     },
 ] : [];

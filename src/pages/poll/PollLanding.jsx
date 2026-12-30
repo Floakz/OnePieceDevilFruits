@@ -5,6 +5,7 @@ import usePollSession from '../../hooks/usePollSession.js';
 import {
     POLL_CLOSE_AT,
     POLL_OPEN_AT,
+    POLL_RESULTS_PREVIEW_PATH,
     POLL_YEAR,
     getPollState,
 } from '../../lib/pollConfig.js';
@@ -78,9 +79,12 @@ export default function PollLanding() {
                             <p className={styles.stateMessage}>Voting opens {openDate} (UTC).</p>
                         )}
                         {pollState === 'closed' && (
-                            <p className={styles.stateMessage}>
-                                Voting closed {closeDate}. Results are still hidden and will be revealed separately.
-                            </p>
+                            <>
+                                <p className={styles.stateMessage}>Voting closed {closeDate}. See how the community ranked its favorite Devil Fruits.</p>
+                                <div className={styles.heroActions}>
+                                    <Link className={styles.primaryButton} to={`${POLL_RESULTS_PREVIEW_PATH}/`}>View poll results</Link>
+                                </div>
+                            </>
                         )}
                         {session.status === 'error' && (
                             <p className={`${styles.stateMessage} ${styles.errorMessage}`} role="alert">

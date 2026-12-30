@@ -4,7 +4,7 @@ import { useLocation } from "react-router-dom";
 import { lazy, Suspense, useEffect, useRef } from "react";
 import AllFruitsPage from "../pages/fruits/AllFruitsPage.jsx";
 import ScrollToTop from "../Components/ScrollToTop.jsx";
-import { POLL_ENABLED } from "../lib/pollConfig.js";
+import { POLL_ENABLED, POLL_RESULTS_PREVIEW_PATH } from "../lib/pollConfig.js";
 import PollPrompt from "../pages/poll/PollPrompt.jsx";
 import { LEGAL_DOCUMENTS } from "../lib/legalDocuments.js";
 
@@ -28,6 +28,7 @@ const ExpandedQuizz = lazy(() => import("../pages/games/quizzes/expandedQuizz.js
 const PollLanding = lazy(() => import("../pages/poll/PollLanding.jsx"));
 const PollVote = lazy(() => import("../pages/poll/PollVote.jsx"));
 const PollThanks = lazy(() => import("../pages/poll/PollThanks.jsx"));
+const PollResults = lazy(() => import("../pages/poll/PollResults.jsx"));
 const PrivacyPolicy = lazy(() => import("../pages/legal/PrivacyPolicy.jsx"));
 const TermsOfService = lazy(() => import("../pages/legal/TermsOfService.jsx"));
 const LegalNotice = lazy(() => import("../pages/legal/LegalNotice.jsx"));
@@ -65,13 +66,16 @@ function ClarityTracker() {
 
 
 export default function AppRoutes() {
+    const location = useLocation();
+    const isPollResultsRoute = location.pathname === POLL_RESULTS_PREVIEW_PATH
+        || location.pathname === `${POLL_RESULTS_PREVIEW_PATH}/`;
 
 
     return (
         <>
             <ClarityTracker />
             <ScrollToTop />
-            {POLL_ENABLED && <PollPrompt />}
+            {POLL_ENABLED && !isPollResultsRoute && <PollPrompt />}
             <Suspense fallback={<div className="routeLoader" role="status">Loading…</div>}>
             <Routes>
                 {/* Home = All */}
@@ -117,6 +121,7 @@ export default function AppRoutes() {
                 ) : (
                     <Route path="/poll/*" element={<Navigate to="/" replace />} />
                 )}
+                <Route path={POLL_RESULTS_PREVIEW_PATH} element={<PollResults />} />
 
                 {/* Redirecionar aliases antigos, se existirem */}
                 <Route path="/fruits" element={<Navigate to="/" replace />} />
