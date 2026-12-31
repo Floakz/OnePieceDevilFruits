@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import communityFruits, { COMMUNITY_EDITORIAL_NOTE, communityFruitPath } from '../src/lib/communityFruitCatalog.js';
-import { POLL_RESULTS_PREVIEW_PATH } from '../src/lib/pollConfig.js';
+import { POLL_RESULTS_PATH } from '../src/lib/pollConfig.js';
 
 const origin = 'https://onepiecedevilfruits.com';
 const sitemap = readFileSync(new URL('../dist/sitemap.xml', import.meta.url), 'utf8');
@@ -89,18 +89,24 @@ test('legacy redirects reach a final page directly in either source format', () 
         sources.add(from);
         if (status !== '301') continue;
         assertPageUrl(to);
-        assert.ok(urls.includes(`${origin}${to}`), `Redirect target is not a sitemap page: ${line}`);
+        if (!to.startsWith(`${POLL_RESULTS_PATH}/`)) {
+            assert.ok(urls.includes(`${origin}${to}`), `Redirect target is not a sitemap page: ${line}`);
+        }
         assert.notEqual(from, to);
     }
     assert.ok(redirects.includes('/game /blind-ranking/ 301'));
     assert.ok(redirects.includes('/game/ /blind-ranking/ 301'));
 });
 
-test('the UUID results preview is generated, noindex, and omitted from the sitemap', () => {
-    const url = `${origin}${POLL_RESULTS_PREVIEW_PATH}/`;
+test('poll results use the public route and old poll URLs redirect there', () => {
+    const url = `${origin}${POLL_RESULTS_PATH}/`;
     const html = htmlFor(url);
+    const redirects = readFileSync(new URL('../dist/_redirects', import.meta.url), 'utf8').trim().split(/\r?\n/);
 
     assert.ok(html.includes('<meta name="robots" content="noindex,follow">'));
     assert.ok(!sitemap.includes(url));
     assert.doesNotMatch(html, /1,379|Gum-Gum Fruit/);
+    for (const route of ['/poll', '/poll/', '/poll/vote', '/poll/vote/', '/poll/thanks', '/poll/thanks/', '/8b209412-e664-439c-8a2c-44986432c757', '/8b209412-e664-439c-8a2c-44986432c757/']) {
+        assert.ok(redirects.includes(`${route} ${POLL_RESULTS_PATH}/ 301`), `${route} redirects to poll results`);
+    }
 });

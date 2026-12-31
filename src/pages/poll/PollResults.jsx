@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import Seo from '../../Components/Seo.jsx';
 import FruitImage from '../../Components/FruitImage.jsx';
 import { POLL_RESULTS_2026 } from '../../data/pollResults2026.js';
-import { POLL_CLOSE_AT, POLL_OPEN_AT, POLL_RESULTS_PREVIEW_PATH, POLL_YEAR } from '../../lib/pollConfig.js';
+import { POLL_CLOSE_AT, POLL_OPEN_AT, POLL_RESULTS_PATH, POLL_YEAR } from '../../lib/pollConfig.js';
 import { slugify } from '../../lib/slugify.js';
 import PollLayout from './PollLayout.jsx';
 import styles from './PollResults.module.css';
@@ -133,7 +133,7 @@ export default function PollResults() {
             <Seo
                 title={`Community Poll ${POLL_YEAR} Results | One Piece Devil Fruits`}
                 description={`See the top 25 Devil Fruits from the ${POLL_YEAR} community poll.`}
-                canonical={`https://onepiecedevilfruits.com${POLL_RESULTS_PREVIEW_PATH}/`}
+                canonical={`https://onepiecedevilfruits.com${POLL_RESULTS_PATH}/`}
                 noindex
             />
             <PollLayout>

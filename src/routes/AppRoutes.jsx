@@ -4,7 +4,7 @@ import { useLocation } from "react-router-dom";
 import { lazy, Suspense, useEffect, useRef } from "react";
 import AllFruitsPage from "../pages/fruits/AllFruitsPage.jsx";
 import ScrollToTop from "../Components/ScrollToTop.jsx";
-import { POLL_ENABLED, POLL_RESULTS_PREVIEW_PATH } from "../lib/pollConfig.js";
+import { POLL_ENABLED, POLL_RESULTS_PATH } from "../lib/pollConfig.js";
 import PollPrompt from "../pages/poll/PollPrompt.jsx";
 import { LEGAL_DOCUMENTS } from "../lib/legalDocuments.js";
 
@@ -67,8 +67,8 @@ function ClarityTracker() {
 
 export default function AppRoutes() {
     const location = useLocation();
-    const isPollResultsRoute = location.pathname === POLL_RESULTS_PREVIEW_PATH
-        || location.pathname === `${POLL_RESULTS_PREVIEW_PATH}/`;
+    const isPollResultsRoute = location.pathname === POLL_RESULTS_PATH
+        || location.pathname === `${POLL_RESULTS_PATH}/`;
 
 
     return (
@@ -119,9 +119,9 @@ export default function AppRoutes() {
                         <Route path="/poll/thanks" element={<PollThanks />} />
                     </>
                 ) : (
-                    <Route path="/poll/*" element={<Navigate to="/" replace />} />
+                    <Route path="/poll/*" element={<Navigate to={`${POLL_RESULTS_PATH}/`} replace />} />
                 )}
-                <Route path={POLL_RESULTS_PREVIEW_PATH} element={<PollResults />} />
+                <Route path={POLL_RESULTS_PATH} element={<PollResults />} />
 
                 {/* Redirecionar aliases antigos, se existirem */}
                 <Route path="/fruits" element={<Navigate to="/" replace />} />

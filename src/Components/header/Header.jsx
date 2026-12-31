@@ -5,7 +5,7 @@ import SearchBar from "../searchBar/searchBar";
 import styles from "./header.module.css";
 import { useState, useEffect } from "react";
 import kofiSymbol from "../../assets/kofi_symbol.png";
-import { POLL_ENABLED } from "../../lib/pollConfig.js";
+import { POLL_RESULTS_PATH } from "../../lib/pollConfig.js";
 
 function useViewportWidth() {
     const [w, setW] = useState(() => window.innerWidth);
@@ -271,12 +271,12 @@ export default function Header({ headerShown, headerTitle, compact = false, show
                                 Daily Fight
                             </NavLink>
 
-                            {POLL_ENABLED && <NavLink
-                                to="/poll/"
+                            <NavLink
+                                to={`${POLL_RESULTS_PATH}/`}
                                 className={({ isActive }) => `${styles.pollNavLink} ${styles.menuOptionWrapper} ${isActive ? styles.pollNavLinkActive : ""}`}
                             >
-                                COMMUNITY POLL <span className={styles.newMenuItem}>NEW</span>
-                            </NavLink>}
+                                POLL RESULTS
+                            </NavLink>
 
                         </div>
                     </div>
@@ -339,13 +339,13 @@ export default function Header({ headerShown, headerTitle, compact = false, show
                                     Characters
                                 </NavLink>
 
-                                {POLL_ENABLED && <NavLink
-                                    to="/poll/"
+                                <NavLink
+                                    to={`${POLL_RESULTS_PATH}/`}
                                     onClick={() => setIsMobileMenuOpen(false)}
-                                    className={({ isActive }) => `${styles.pollNavLink} ${styles.mobilePollNavLink} ${styles.newFeatureLink} ${isActive ? styles.pollNavLinkActive : ""}`}
+                                    className={({ isActive }) => `${styles.pollNavLink} ${styles.mobilePollNavLink} ${isActive ? styles.pollNavLinkActive : ""}`}
                                 >
-                                    COMMUNITY POLL <span className={styles.newBadge}>NEW</span>
-                                </NavLink>}
+                                    POLL RESULTS
+                                </NavLink>
 
                                 <div className={styles.mobileGameLinks} role="group" aria-label="Pirate Games">
                                     <div className={styles.mobileGamesHeading}>Pirate Games</div>

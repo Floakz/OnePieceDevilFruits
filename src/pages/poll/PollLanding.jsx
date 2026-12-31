@@ -5,7 +5,7 @@ import usePollSession from '../../hooks/usePollSession.js';
 import {
     POLL_CLOSE_AT,
     POLL_OPEN_AT,
-    POLL_RESULTS_PREVIEW_PATH,
+    POLL_RESULTS_PATH,
     POLL_YEAR,
     getPollState,
 } from '../../lib/pollConfig.js';
@@ -82,7 +82,7 @@ export default function PollLanding() {
                             <>
                                 <p className={styles.stateMessage}>Voting closed {closeDate}. See how the community ranked its favorite Devil Fruits.</p>
                                 <div className={styles.heroActions}>
-                                    <Link className={styles.primaryButton} to={`${POLL_RESULTS_PREVIEW_PATH}/`}>View poll results</Link>
+                                    <Link className={styles.primaryButton} to={`${POLL_RESULTS_PATH}/`}>View poll results</Link>
                                 </div>
                             </>
                         )}

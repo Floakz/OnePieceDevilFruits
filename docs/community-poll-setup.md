@@ -48,7 +48,7 @@ The JSON contains aggregate ballot counts and a top 25 with points and counts by
 
 ## Prepare the results page
 
-The static results preview uses a temporary UUID route configured by `POLL_RESULTS_PREVIEW_PATH` in [pollConfig.js](../src/lib/pollConfig.js). Its hardcoded content is in [pollResults2026.js](../src/data/pollResults2026.js); it does not read Firebase or any other database. The preview is accessible before the poll closes, but it is marked noindex and omitted from the sitemap. Change the route constant when the final public URL is chosen.
+The static results page is served at `/poll/results/`, configured by `POLL_RESULTS_PATH` in [pollConfig.js](../src/lib/pollConfig.js). Its hardcoded content is in [pollResults2026.js](../src/data/pollResults2026.js); it does not read Firebase or any other database. Voting and the automatic vote prompt are disabled. The results page remains marked noindex and is omitted from the sitemap while it contains the interim snapshot.
 
 The included figures are an interim snapshot from December 28, 2026. Before launching the results page, replace them with the final export and check the snapshot date, ranking, comparison, and explanatory notes. Deploy the site after the poll closes so the page is available and indexed from launch day.
 

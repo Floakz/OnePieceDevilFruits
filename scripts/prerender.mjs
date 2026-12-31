@@ -9,7 +9,7 @@ import { getCharacterSeo, getCharactersSeo } from '../src/lib/characterSeo.js';
 import { findFruitUserCharacter } from '../src/lib/characterLinks.js';
 import { FOOTER_NAVIGATION } from '../src/lib/footerNavigation.js';
 import { LEGAL_DOCUMENTS } from '../src/lib/legalDocuments.js';
-import { POLL_ENABLED, POLL_RESULTS_PREVIEW_PATH, POLL_YEAR } from '../src/lib/pollConfig.js';
+import { POLL_RESULTS_PATH, POLL_YEAR } from '../src/lib/pollConfig.js';
 import { normalizeStructuredDataUrls, siteUrl, withTrailingSlash } from '../src/lib/siteUrls.js';
 import { DEVIL_FRUIT_GUIDE } from '../src/lib/devilFruitGuide.js';
 import communityFruits, { COMMUNITY_DESCRIPTION, COMMUNITY_EDITORIAL_NOTE, COMMUNITY_PATH, COMMUNITY_SUBMISSION_EMAIL, COMMUNITY_SUBMISSION_FIELDS, communityFruitPath, getCommunityFruitSeo, validateCommunityFruits } from '../src/lib/communityFruitCatalog.js';
@@ -292,35 +292,15 @@ for (const [route, heading, description] of utilityPages) {
 }
 
 // Direct visits need real files so Netlify does not serve the 404 shell before React loads.
-const pollPages = POLL_ENABLED ? [
+const pollPages = [
     {
-        route: '/poll',
-        heading: `Community's Favorite Devil Fruits ${POLL_YEAR}`,
-        title: `Community's Favorite Devil Fruits ${POLL_YEAR} | One Piece Devil Fruits`,
-        description: `Rank your top three Devil Fruits in the ${POLL_YEAR} community poll. Your vote is final; results are hidden until the end-of-year reveal.`,
-    },
-    {
-        route: '/poll/vote',
-        heading: 'Build your top 3',
-        title: `Vote - Community's Favorite Devil Fruits ${POLL_YEAR}`,
-        description: `Choose and rank your top three Devil Fruits in the ${POLL_YEAR} community poll.`,
-        noindex: true,
-    },
-    {
-        route: '/poll/thanks',
-        heading: 'Checking for your ballot...',
-        title: `Thanks for Voting - Community Poll ${POLL_YEAR}`,
-        description: 'Check your Devil Fruit community poll ballot.',
-        noindex: true,
-    },
-    {
-        route: POLL_RESULTS_PREVIEW_PATH,
+        route: POLL_RESULTS_PATH,
         heading: `${POLL_YEAR} community poll results`,
         title: `Community Poll ${POLL_YEAR} Results | One Piece Devil Fruits`,
         description: `See the ${POLL_YEAR} community's top Devil Fruits, poll statistics, and voting highlights.`,
         noindex: true,
     },
-] : [];
+];
 
 for (const { route, heading, ...metadata } of pollPages) {
     const content = `${prerenderStyle}<main class="prerender-page"><h1>${escapeHtml(heading)}</h1><p>${escapeHtml(metadata.description)}</p></main>`;
@@ -390,6 +370,10 @@ const redirectLines = [
         ['/fruits', '/'],
         ['/fruits/community', '/community'],
         ['/fruit-battle', '/crew-wars'],
+        ['/poll', POLL_RESULTS_PATH],
+        ['/poll/vote', POLL_RESULTS_PATH],
+        ['/poll/thanks', POLL_RESULTS_PATH],
+        ['/8b209412-e664-439c-8a2c-44986432c757', POLL_RESULTS_PATH],
         ...redirects,
     ].flatMap(([from, to]) => {
         const target = withTrailingSlash(to);
