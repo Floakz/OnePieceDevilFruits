@@ -1,0 +1,1252 @@
+.resultsPage {
+    color: #fff;
+    padding: 0 0 48px;
+}
+
+.hero {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    text-align: center;
+}
+
+.hero h1,
+.conclusions h2,
+.typeDistribution h2 {
+    margin: 56px auto 34px;
+    color: #f8de3c;
+    font-size: clamp(2.5rem, 7vw, 5.8rem);
+    font-weight: 900;
+    line-height: .98;
+    letter-spacing: -.035em;
+}
+
+.hero h1 span {
+    color: #fff;
+}
+
+.hero h1 {
+    margin-top: 156px;
+}
+
+.downArrow {
+    display: inline-block;
+    margin: 0 auto 62px;
+    color: #f8de3c;
+    font-size: 1.5rem;
+    line-height: 1;
+    text-decoration: none;
+}
+
+.intro {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 22px 15px;
+    border-top: 1px solid #f8de3c;
+    border-bottom: 1px solid #f8de3c;
+    color: #d3e2ff;
+    font-size: .78rem;
+    line-height: 1.65;
+    scroll-margin-top: 20px;
+}
+
+.intro p {
+    margin: 3px 0;
+}
+
+.intro .introDescription {
+    margin: 3px 0 18px;
+}
+
+.intro .scoringLead {
+    margin: 0;
+    color: #f8de3c;
+}
+
+.intro .scoring {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 3px 0 0;
+    color: #fff;
+}
+
+.intro .scoringItem {
+    white-space: nowrap;
+}
+
+.intro .scoringItem > span,
+.intro .scoringDivider {
+    color: #f8de3c;
+    font-weight: 700;
+}
+
+.intro strong {
+    display: inline-block;
+    margin-top: 14px;
+    color: #fff;
+}
+
+.ranking {
+    width: min(1100px, 100%);
+    margin: 72px auto 0;
+}
+
+.podium {
+    display: grid;
+    grid-template-columns: minmax(0, .72fr) minmax(0, 1fr) minmax(0, .72fr);
+    align-items: end;
+    gap: clamp(16px, 3vw, 40px);
+    margin: 0 0 24px;
+}
+
+.podiumCard {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    min-width: 0;
+    min-height: 230px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 26px 18px 20px;
+    border: 1px solid #22528d;
+    border-radius: 14px;
+    background: linear-gradient(155deg, #1554a8, #001741 85%);
+    text-align: center;
+    box-shadow: 0 14px 28px #00102c77;
+}
+
+.podiumCard:first-child,
+.podiumCard:last-child {
+    min-height: 210px;
+    transform: translateY(12px);
+}
+
+.podiumCard:nth-child(2) {
+    min-height: 305px;
+    border-color: #f8de3c;
+    transform: translateY(-5px);
+}
+
+.podiumBackground,
+.rowBackground {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 22%;
+    opacity: .2;
+    pointer-events: none;
+}
+
+.podiumBackground {
+    border-radius: inherit;
+}
+
+.podiumStar {
+    position: absolute;
+    z-index: 2;
+    top: -23px;
+    left: 50%;
+    width: 46px;
+    height: 46px;
+    transform: translateX(-50%);
+    fill: #f8de3c;
+    filter: drop-shadow(0 2px 3px #00174188);
+}
+
+.podiumStar2 {
+    fill: #f4f5ff;
+}
+
+.podiumStar3 {
+    fill: #c77a39;
+}
+
+.podiumVisuals {
+    display: flex;
+    width: 100%;
+    min-height: 142px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 0 16px;
+}
+
+.podiumRank {
+    flex: 0 0 auto;
+    padding: 7px 0;
+    border-top: 2px dotted #f8de3c;
+    border-bottom: 2px dotted #f8de3c;
+    color: #f8de3c;
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: .08em;
+}
+
+.podiumCard:nth-child(2) .podiumRank {
+    font-size: 2rem;
+}
+
+.podiumLink {
+    position: absolute;
+    z-index: 3;
+    top: 0;
+    right: 0;
+    display: grid;
+    width: 24px;
+    height: 24px;
+    place-items: center;
+    border-radius: 0 9px 0 9px;
+    background: #f8de3c;
+    color: #001741;
+    text-decoration: none;
+}
+
+.podiumLink:hover {
+    background: #ffe968;
+}
+
+.podiumLink:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+}
+
+.podiumFruitFrame {
+    display: grid;
+    flex: 1 1 auto;
+    min-width: 0;
+    max-width: 116px;
+    height: clamp(84px, 8vw, 112px);
+    place-items: center;
+}
+
+.podiumCard:nth-child(2) .podiumFruitFrame {
+    max-width: 156px;
+    height: clamp(112px, 11vw, 148px);
+}
+
+.podiumFruit {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.rowLink {
+    display: grid;
+    place-items: center;
+    border: 0;
+    border-radius: 5px;
+    background: #f8de3c;
+    color: #001741;
+    font-weight: 900;
+    line-height: 1;
+    text-decoration: none;
+}
+
+.externalIcon {
+    width: 15px;
+    height: 15px;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 3;
+}
+
+.podiumPoints,
+.rowPoints {
+    border-radius: 999px;
+    background: #f8de3c;
+    color: #001741;
+    font-size: .7rem;
+    font-weight: 800;
+    letter-spacing: .04em;
+    white-space: nowrap;
+}
+
+.podiumPoints {
+    flex: 0 0 auto;
+    padding: 8px 12px;
+    font-size: .85rem;
+}
+
+.podiumCard:nth-child(2) .podiumPoints {
+    font-size: 1rem;
+}
+
+.podiumCard h2 {
+    margin: 10px 0 2px;
+    color: #fff;
+    font-size: 1.125rem;
+    letter-spacing: .08em;
+    line-height: 1.3;
+    text-transform: uppercase;
+}
+
+.podiumCard p {
+    margin: 2px 0 0;
+    color: #b9cef3;
+    font-size: .75rem;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+.rankingList {
+    display: grid;
+    gap: 9px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: none;
+}
+
+.rankingRow {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    grid-template-columns: 62px 88px minmax(0, 1fr) 34px 100px;
+    align-items: center;
+    gap: 12px;
+    min-height: 92px;
+    padding: 10px 18px;
+    overflow: hidden;
+    border: 1px solid #22528d;
+    border-radius: 13px;
+    background: linear-gradient(100deg, #0b2e68, #071f4d 60%, #06245a);
+    box-shadow: 0 7px 16px #00102c55;
+}
+
+.rowBackground {
+    z-index: -1;
+    right: 163px;
+    left: auto;
+    width: 30%;
+    object-position: center top;
+    opacity: .17;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 20%, #000 80%, transparent);
+    mask-image: linear-gradient(to right, transparent, #000 20%, #000 80%, transparent);
+}
+
+.rowFruit {
+    grid-column: 1;
+    grid-row: 1;
+    justify-self: center;
+    width: 68px;
+    height: 68px;
+    object-fit: contain;
+}
+
+.rowRank {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: stretch;
+    display: flex;
+    align-items: center;
+    border-right: 1px dotted #f8de3c;
+    padding-right: 14px;
+    color: #f8de3c;
+    font-size: 1.25rem;
+    font-weight: 800;
+    letter-spacing: .06em;
+}
+
+.rowDetails {
+    grid-column: 3;
+    grid-row: 1;
+    display: grid;
+    min-width: 0;
+    gap: 3px;
+}
+
+.rowDetails strong {
+    color: #fff;
+    font-size: 1.125rem;
+    letter-spacing: .08em;
+    line-height: 1.3;
+    text-transform: uppercase;
+    overflow-wrap: anywhere;
+}
+
+.rowDetails span {
+    color: #b9cef3;
+    font-size: .75rem;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    overflow-wrap: anywhere;
+}
+
+.rowLink {
+    width: 27px;
+    height: 27px;
+    grid-column: 4;
+    grid-row: 1;
+    justify-self: center;
+}
+
+.rowLink:hover {
+    background: #ffe968;
+}
+
+.rowLink:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+}
+
+.rowLinkIcon {
+    width: 18px;
+    height: 18px;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 3;
+}
+
+.rowPoints {
+    grid-column: 5;
+    grid-row: 1;
+    justify-self: end;
+    padding: 7px 12px;
+    font-size: .85rem;
+}
+
+.conclusions,
+.typeDistribution {
+    margin-top: 120px;
+    padding-top: 38px;
+    border-top: 1px solid #f8de3c;
+}
+
+.conclusions h2,
+.typeDistribution h2 {
+    margin: 0 auto 30px;
+    font-size: clamp(2rem, 5vw, 3.3rem);
+    text-align: center;
+}
+
+.conclusions h2 span,
+.typeDistribution h2 span {
+    color: #f8de3c;
+}
+
+.conclusions h2,
+.typeDistribution h2 {
+    color: #fff;
+}
+
+.conclusionGrid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.conclusionTopRow {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    min-height: 136px;
+    overflow: hidden;
+    border: 1px solid #16478d;
+    border-radius: 12px;
+    background: #061e4b;
+}
+
+.conclusionCard {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    min-height: 136px;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 20px 22px;
+    overflow: hidden;
+    border: 1px solid #16478d;
+    border-radius: 12px;
+    background: #061e4b;
+    text-align: left;
+}
+
+.conclusionHalf {
+    grid-column: span 3;
+}
+
+.conclusionWide {
+    grid-column: span 6;
+}
+
+.conclusionTwoThirds {
+    grid-column: span 4;
+}
+
+.conclusionOneThird {
+    grid-column: span 2;
+}
+
+.conclusionCopy {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 100%;
+}
+
+.conclusionCopy h3 {
+    margin: 0 0 9px;
+    color: #fff;
+    font-size: clamp(1rem, 1.45vw, 1.28rem);
+    font-weight: 700;
+    line-height: 1.08;
+}
+
+.conclusionCopy p {
+    margin: 0;
+    color: #d3e2ff;
+    font-size: .78rem;
+    line-height: 1.35;
+}
+
+.conclusionCopy p span {
+    color: #f8de3c;
+}
+
+.conclusionTopRow .conclusionCard {
+    min-height: 134px;
+    padding: 18px 22px;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+}
+
+.conclusionTopFruit {
+    border-right: 1px dotted #f8de3c !important;
+}
+
+.conclusionTopFruit .conclusionCopy {
+    max-width: 72%;
+    margin-left: 30%;
+    text-align: center;
+}
+
+.conclusionTopText .conclusionCopy {
+    max-width: 78%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.conclusionTopText .conclusionCopy h3,
+.conclusionTopFruit .conclusionCopy h3 {
+    max-width: 280px;
+    margin: 0 auto 12px;
+}
+
+.conclusionTopText .conclusionCopy p,
+.conclusionTopFruit .conclusionCopy p {
+    font-size: .76rem;
+}
+
+.conclusionArt {
+    position: absolute;
+    z-index: 1;
+    inset: 0;
+    pointer-events: none;
+}
+
+.conclusionImage {
+    position: absolute;
+    top: 50%;
+    right: 5%;
+    width: 104px;
+    height: 112px;
+    transform: translateY(-50%);
+    object-fit: contain;
+}
+
+.conclusionTopFruit .conclusionImage {
+    right: auto;
+    left: 6%;
+    width: 82px;
+    height: 92px;
+}
+
+.conclusionHalf:first-of-type .conclusionCopy {
+    max-width: 72%;
+}
+
+.conclusionHalf:nth-of-type(2) .conclusionCopy {
+    max-width: 63%;
+}
+
+.conclusionMochi .conclusionCopy {
+    max-width: 66%;
+}
+
+.conclusionBackground {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    pointer-events: none;
+}
+
+.conclusionBackdrop {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 42%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    opacity: .72;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 40%);
+    mask-image: linear-gradient(to right, transparent, #000 40%);
+}
+
+.conclusionBackdrop2 {
+    right: auto;
+    left: 0;
+    -webkit-mask-image: linear-gradient(to left, transparent, #000 40%);
+    mask-image: linear-gradient(to left, transparent, #000 40%);
+}
+
+.conclusionWide .conclusionBackdrop {
+    width: 27%;
+    opacity: .58;
+}
+
+.conclusionWide .conclusionCopy {
+    max-width: 44%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.conclusionWide .conclusionImage1 {
+    right: auto;
+    left: 17%;
+    width: 96px;
+    height: 104px;
+}
+
+.conclusionWide .conclusionImage2 {
+    right: 17%;
+    width: 96px;
+    height: 104px;
+}
+
+.conclusionTwoThirds .conclusionCopy {
+    max-width: 72%;
+}
+
+.conclusionOneThird {
+    justify-content: center;
+    text-align: center;
+}
+
+.conclusionOneThird .conclusionCopy {
+    max-width: 100%;
+}
+
+.conclusionOneThird .conclusionCopy h3 {
+    max-width: 260px;
+    margin: 0 auto 14px;
+}
+
+.accentTitle h3 {
+    color: #f8de3c;
+}
+
+.typeDistribution table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    color: #fff;
+    font-size: clamp(1rem, 1.7vw, 1.5rem);
+    text-align: left;
+}
+
+.typeDistribution thead {
+    background: #f8de3c;
+    color: #001741;
+}
+
+.typeDistribution th,
+.typeDistribution td {
+    padding: 22px 24px;
+}
+
+.typeDistribution tr > :first-child {
+    width: 40%;
+    text-align: left;
+}
+
+.typeDistribution tr > :nth-child(2) {
+    width: 25%;
+    text-align: center;
+}
+
+.typeDistribution tr > :nth-child(3) {
+    width: 35%;
+    text-align: right;
+}
+
+.typeDistribution thead th {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: clamp(.75rem, 1.35vw, 1.1rem);
+    font-weight: 800;
+}
+
+.typeDistribution tbody tr {
+    border-bottom: 1px solid #c1b642;
+}
+
+.typeDistribution tbody th,
+.typeDistribution tbody td {
+    font-weight: 700;
+}
+
+.thankYou {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 90px auto 0;
+    padding: 40px 16px 16px;
+    text-align: center;
+}
+
+.fruitCluster {
+    position: relative;
+    display: flex;
+    width: 270px;
+    height: 220px;
+    align-items: center;
+    justify-content: center;
+}
+
+.fruitRing {
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    border: 1px solid #f8de3c77;
+    border-radius: 50%;
+}
+
+.thankYouFruit {
+    position: absolute;
+    z-index: 1;
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+}
+
+.thankYouFruit1 {
+    z-index: 2;
+    width: 145px;
+    height: 145px;
+}
+
+.thankYouFruit2 {
+    left: 18px;
+    bottom: 18px;
+    width: 100px;
+    height: 100px;
+}
+
+.thankYouFruit3 {
+    right: 14px;
+    bottom: 21px;
+    width: 95px;
+    height: 95px;
+}
+
+.thankYou h2 {
+    margin: 0 0 12px;
+    color: #f8de3c;
+    font-size: clamp(2.25rem, 5vw, 3.6rem);
+    font-weight: 800;
+    text-transform: lowercase;
+}
+
+.thankYou p {
+    max-width: 760px;
+    margin: 4px 0;
+    color: #d3e2ff;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.thankYou strong {
+    margin-top: 5px;
+    color: #f8de3c;
+    font-size: .9rem;
+}
+
+@media (max-width: 700px) {
+    .resultsPage {
+        padding-bottom: 28px;
+    }
+
+    .hero h1 {
+        margin: 142px auto 22px;
+        font-size: clamp(2.1rem, 10vw, 3.4rem);
+    }
+
+    .downArrow {
+        margin-bottom: 36px;
+    }
+
+    .intro {
+        padding: 17px 8px;
+        font-size: .75rem;
+    }
+
+    .intro .scoring {
+        flex-direction: column;
+        gap: 3px;
+    }
+
+    .intro .scoringDivider {
+        display: none;
+    }
+
+    .ranking {
+        margin-top: 48px;
+    }
+
+    .podium {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: stretch;
+        gap: 10px;
+        margin-bottom: 17px;
+    }
+
+    .podiumCard,
+    .podiumCard:first-child,
+    .podiumCard:last-child,
+    .podiumCard:nth-child(2) {
+        min-height: 185px;
+        padding: 18px 12px 14px;
+        border-radius: 10px;
+        transform: none;
+    }
+
+    .podiumCard:nth-child(2) {
+        grid-column: 1 / -1;
+        order: -1;
+        min-height: 220px;
+    }
+
+    .podiumRank {
+        position: absolute;
+        z-index: 1;
+        left: 2px;
+        padding: 4px 0;
+        font-size: .875rem;
+    }
+
+    .podiumCard:nth-child(2) .podiumRank {
+        font-size: 1.25rem;
+    }
+
+    .podiumVisuals {
+        position: relative;
+        min-height: 74px;
+        justify-content: center;
+        padding: 0 6px;
+    }
+
+    .podiumLink {
+        display: none;
+        width: 20px;
+        height: 20px;
+        border-radius: 0 9px 0 9px;
+    }
+
+    .podiumFruitFrame {
+        flex: 0 0 56px;
+        width: 56px;
+        height: 56px;
+    }
+
+    .podiumCard:nth-child(2) .podiumFruitFrame {
+        flex-basis: 94px;
+        width: 94px;
+        height: 94px;
+    }
+
+    .externalIcon {
+        width: 13px;
+        height: 13px;
+        stroke-width: 3.5;
+    }
+
+    .podiumStar {
+        top: -15px;
+        width: 30px;
+        height: 30px;
+    }
+
+    .podiumPoints {
+        position: absolute;
+        right: 0;
+        padding: 7px 10px;
+        font-size: .6rem;
+    }
+
+    .podiumCard:nth-child(2) .podiumPoints {
+        font-size: .875rem;
+    }
+
+    .podiumCard h2 {
+        margin-top: 7px;
+        font-size: 1rem;
+        letter-spacing: .04em;
+        overflow-wrap: anywhere;
+    }
+
+    .podiumCard p {
+        font-size: .75rem;
+        letter-spacing: .04em;
+        overflow-wrap: anywhere;
+    }
+
+    .podiumCard:nth-child(2) h2 {
+        font-size: 1.125rem;
+    }
+
+    .podiumCard:nth-child(2) p {
+        font-size: .8125rem;
+    }
+
+    .rankingList {
+        gap: 7px;
+    }
+
+    .rankingRow {
+        grid-template-columns: 54px 46px minmax(0, 1fr);
+        gap: 8px;
+        min-height: 78px;
+        padding: 10px 88px 10px 10px;
+        border-radius: 10px;
+    }
+
+    .rowBackground {
+        right: 88px;
+        width: 30%;
+    }
+
+    .rowRank {
+        grid-column: 1;
+        padding-right: 18px;
+        font-size: 1.125rem;
+        letter-spacing: .02em;
+    }
+
+    .rowFruit {
+        grid-column: 2;
+        width: 44px;
+        height: 44px;
+    }
+
+    .rowDetails {
+        grid-column: 3;
+    }
+
+    .rowDetails strong {
+        font-size: .9375rem;
+        letter-spacing: .04em;
+    }
+
+    .rowDetails span {
+        font-size: .75rem;
+        letter-spacing: .04em;
+    }
+
+    .rowLink {
+        display: none;
+    }
+
+    .rowPoints {
+        position: absolute;
+        right: 8px;
+        top: 50%;
+        bottom: auto;
+        transform: translateY(-50%);
+        grid-column: auto;
+        grid-row: auto;
+        width: 78px;
+        padding: 6px 4px;
+        text-align: center;
+        font-size: .72rem;
+    }
+
+    .conclusions,
+    .typeDistribution {
+        margin-top: 68px;
+        padding-top: 26px;
+    }
+
+    .conclusions h2,
+    .typeDistribution h2 {
+        font-size: clamp(1.8rem, 8vw, 2.7rem);
+    }
+
+    .conclusions h2 {
+        margin-bottom: 30px;
+    }
+
+    .typeDistribution h2 {
+        margin-bottom: 20px;
+    }
+
+    .conclusionGrid {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .conclusionTopRow {
+        grid-template-columns: 1fr;
+        min-height: 0;
+    }
+
+    .conclusionCard,
+    .conclusionHalf,
+    .conclusionWide,
+    .conclusionTwoThirds,
+    .conclusionOneThird,
+    .conclusionTopRow .conclusionCard {
+        grid-column: 1;
+        min-height: 132px;
+        padding: 16px 14px;
+    }
+
+    .conclusionTopFruit {
+        border-right: 0 !important;
+        border-bottom: 1px dotted #f8de3c !important;
+    }
+
+    .conclusionTopFruit .conclusionCopy {
+        max-width: 72%;
+        margin-left: 28%;
+    }
+
+    .conclusionTopText .conclusionCopy {
+        max-width: 78%;
+    }
+
+    .conclusionTopFruit .conclusionImage {
+        left: 3%;
+        width: 62px;
+        height: 72px;
+    }
+
+    .conclusionCopy h3 {
+        font-size: .95rem;
+    }
+
+    .conclusionCopy p {
+        font-size: .75rem;
+    }
+
+    .conclusionHalf:first-of-type .conclusionCopy,
+    .conclusionHalf:nth-of-type(2) .conclusionCopy,
+    .conclusionMochi .conclusionCopy,
+    .conclusionTwoThirds .conclusionCopy {
+        max-width: 72%;
+    }
+
+    .conclusionImage {
+        right: 3%;
+        width: 82px;
+        height: 88px;
+    }
+
+    .conclusionBackdrop {
+        width: 43%;
+    }
+
+    .conclusionWide {
+        min-height: 176px;
+    }
+
+    .conclusionWide .conclusionCopy {
+        max-width: 58%;
+    }
+
+    .conclusionWide .conclusionImage1 {
+        left: 4%;
+        width: 62px;
+        height: 72px;
+    }
+
+    .conclusionWide .conclusionImage2 {
+        right: 4%;
+        width: 62px;
+        height: 72px;
+    }
+
+    .conclusionWide .conclusionBackdrop {
+        width: 30%;
+    }
+
+    .conclusionOneThird {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .typeDistribution table {
+        font-size: .8rem;
+    }
+
+    .typeDistribution th,
+    .typeDistribution td {
+        padding: 14px 7px;
+    }
+
+    .typeDistribution thead th {
+        font-size: .62rem;
+    }
+
+    .thankYou {
+        margin-top: 56px;
+        padding-top: 26px;
+    }
+
+    .fruitCluster {
+        width: 210px;
+        height: 170px;
+    }
+
+    .fruitRing {
+        width: 145px;
+        height: 145px;
+    }
+
+    .thankYouFruit {
+        width: 90px;
+        height: 90px;
+    }
+
+    .thankYouFruit1 {
+        width: 110px;
+        height: 110px;
+    }
+
+    .thankYouFruit2 {
+        left: 12px;
+        bottom: 12px;
+        width: 74px;
+        height: 74px;
+    }
+
+    .thankYouFruit3 {
+        right: 8px;
+        bottom: 14px;
+        width: 70px;
+        height: 70px;
+    }
+
+    .thankYou p {
+        font-size: .82rem;
+    }
+
+    .thankYou strong {
+        font-size: .78rem;
+    }
+}
+
+@media (max-width: 360px) {
+    .podium {
+        gap: 6px;
+    }
+
+    .podiumCard,
+    .podiumCard:first-child,
+    .podiumCard:last-child,
+    .podiumCard:nth-child(2) {
+        min-height: 168px;
+        padding-inline: 8px;
+    }
+
+    .podiumCard:nth-child(2) {
+        min-height: 198px;
+    }
+
+    .podiumPoints {
+        right: -1px;
+        font-size: .55rem;
+    }
+
+    .podiumCard:nth-child(2) .podiumPoints {
+        font-size: .8rem;
+    }
+
+    .podiumCard h2 {
+        font-size: .875rem;
+    }
+
+    .podiumCard p {
+        font-size: .6875rem;
+    }
+
+    .podiumCard:nth-child(2) h2 {
+        font-size: 1rem;
+    }
+
+    .podiumCard:nth-child(2) p {
+        font-size: .75rem;
+    }
+
+    .rowDetails strong {
+        font-size: .875rem;
+    }
+
+    .rowDetails span {
+        font-size: .6875rem;
+    }
+
+    .podiumFruitFrame {
+        flex-basis: 48px;
+        width: 48px;
+        height: 48px;
+    }
+
+    .podiumCard:nth-child(2) .podiumFruitFrame {
+        flex-basis: 82px;
+        width: 82px;
+        height: 82px;
+    }
+
+    .rowPoints {
+        font-size: .58rem;
+    }
+
+    .rankingRow {
+        grid-template-columns: 48px 40px minmax(0, 1fr);
+        gap: 6px;
+        padding-right: 88px;
+        padding-left: 8px;
+    }
+
+    .rowRank {
+        padding-right: 14px;
+        font-size: 1rem;
+    }
+
+    .rowFruit {
+        width: 38px;
+        height: 38px;
+    }
+
+    .rowPoints {
+        right: 6px;
+        width: 78px;
+        font-size: .68rem;
+    }
+
+}

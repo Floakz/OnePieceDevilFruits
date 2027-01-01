@@ -1,4 +1,4 @@
-import { POLL_ENABLED } from './pollConfig.js';
+import { POLL_RESULTS_PATH } from './pollConfig.js';
 import { LEGAL_DOCUMENTS } from './legalDocuments.js';
 import { withTrailingSlash } from './siteUrls.js';
 
@@ -10,7 +10,7 @@ export const FOOTER_NAVIGATION = [
         ['Zoan', '/zoan'],
         ['Community Fruits', '/community'],
         ['Characters', '/characters'],
-        ...(POLL_ENABLED ? [['Community Poll', '/poll']] : []),
+        ['Poll Results', POLL_RESULTS_PATH],
     ]],
     ['Games and quizzes', [
         ['Fruit Finder', '/fruit-finder'],

@@ -1,6 +1,7 @@
-export const POLL_ENABLED = true;
+export const POLL_ENABLED = false;
 
 export const POLL_YEAR = 2026;
+export const POLL_RESULTS_PATH = '/poll/results';
 export const POLL_OPEN_AT = '2026-11-03T00:00:00.000Z';
 export const POLL_CLOSE_AT = '2027-01-02T00:00:00.000Z';
 export const POLL_TOP_N = 25;
