@@ -250,6 +250,45 @@ const communityFruits = [
         power: 68,
         ratingNotes: 'Strong logistics and scouting utility raise its value beyond raw damage. Materials, preparation, and divided attention remain major constraints.',
     },
+    {
+        slug: 'wind-wind-fruit',
+        name: 'Wind-Wind Fruit',
+        type: 'Logia',
+        submittedBy: 'XXredoniXX',
+        image: '/images/community/wind-wind-fruit.webp',
+        imageCredit: 'Site concept art',
+        about: 'Create, control, and become wind, using air currents for rapid travel, devastating storms, and compressed-air strikes.',
+        overview: [
+            'The Wind-Wind Fruit lets its user create, control, and transform their body into wind. Existing air currents provide an abundant medium for directing attacks, navigating storms, and moving almost instantaneously between places where wind exists within the fruit’s 5,000-metre range.',
+            'The user can gather wind around a limb and condense it under pressure, strengthening a strike from a simple extra push to a punch sent across a city. Larger currents can become destructive typhoons, while precise air control can interrupt an opponent’s breathing. Every attack drains stamina, so the abundance of air does not grant unlimited endurance.',
+        ],
+        abilities: [
+            'Create and control air currents, and transform the body into wind.',
+            'Summon powerful typhoons capable of destroying islands within the fruit’s range, at an enormous stamina cost.',
+            'Travel almost instantaneously to another place where wind exists within 5,000 metres.',
+            'Condense wind around a limb to amplify strikes or project a compressed-air punch across a city.',
+            'Control the air around an opponent to stop their breathing while maintaining the effect.',
+        ],
+        strengths: [
+            'Rapid travel allows the user to reposition, escape, or cross large distances within range.',
+            'Disrupting an opponent’s breathing creates pressure beyond direct physical attacks.',
+            'Control over air currents makes navigating storms much easier.',
+        ],
+        weaknesses: [
+            'Extreme cold slows the wind under the user’s control and hinders the fruit’s abilities without shutting them down completely.',
+            'Flames, especially those of the Mera Mera no Mi, can feed on the supplied air and grow to double their size or more, turning the user’s wind against them.',
+            'Every attack depletes stamina. Repeated bursts and sustained storms exhaust the user, preventing indefinite use of the power.',
+        ],
+        limits: {
+            range: 'Up to 5,000 metres. Near-instant travel requires wind at the destination and stays within this range.',
+            duration: 'Attacks last from 5 seconds to 10 minutes, depending on the technique and available stamina.',
+            cost: 'Stamina consumption is enormous. Each attack drains the user, and sustained control of unstable wind cannot continue indefinitely.',
+            counterplay: 'Endure or evade attacks until stamina runs low, use extreme cold to hinder control, or turn the supplied air into a liability with flames.',
+        },
+        ratings: { attack: 96, defense: 88, utility: 97 },
+        power: 93,
+        ratingNotes: 'Destructive typhoons, compressed-air strikes, and rapid travel earn high attack and utility scores. Wind transformation offers strong defense, but extreme cold, flames, and enormous stamina costs limit sustained performance.',
+    },
 ];
 
 export function communityFruitPath(fruit) {

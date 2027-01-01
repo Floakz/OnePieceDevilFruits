@@ -138,5 +138,30 @@
     "power": 60,
     "type": "Paramecia",
     "submitedBy": "Oliver L"
+  },
+  {
+    "about": "As a Logia, the fruit's power allows its user to become wind itself, that is: to create, control, and transform their body into wind. Giving the user an abundance of versatility in the usage of the fruit. Capable if commanding already existing wind or \"air\" gives the user a seemingly unlimited amount of battle potential seeing as the abundance and almost omnipresence wind has in the world. Not just that but another use is the user can gather the winds themselves around a part of the users body, condensing it, building pressure to increase the power of his strikes to immense levels. Going from a simple extra push to allowing the user to send a punch from one side of a city to another.",
+    "img": {
+      "fruit": "noImg"
+    },
+    "name": "Wind wind fruit",
+    "type": "Logia",
+    "submitedBy": "XXredoniXX",
+    "abilities": [
+      "Control air currents",
+      "Summon powerful typhoons that can destroy entire islands",
+      "Near instantaneous teleportation wherever wind exists"
+    ],
+    "strengths": [
+      "Teleporting from one place to another",
+      "Can stop an enemies breathing",
+      "Can navigate storms easily"
+    ],
+    "weaknesses": [
+      "An elemental weakness of the wind wind fruit are the likes of extreme cold it causes air to move slower than it normally should. This is due to the fact of the natural gases in the air become slower and lack movement. While it doesn't shut the fruit down, it does hinder its abilities",
+      "The fruit does share a special weakness with the likes of flames, most notably, the Mera Mera no Mi. Acting as both a catalyst to the fruit as the flames can eat at the air, easily doubling its size or more.",
+      "Since wind is very fast the users stamina decreases after every attack so they can’t use the fruit powers indefinitely"
+    ],
+    "limits": "range of the fruit is 5000 meters the duration of attacks can vary anywhere from 5 second to 10 minutes stamina cost is enormous because of wind as an untstable element an opponent can counter it by waiting out the abilities as they cause great stamina drain"
   }
 ]
