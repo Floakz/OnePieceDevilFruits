@@ -6,8 +6,8 @@ import { slugify } from '../src/lib/slugify.js';
 
 const archive = JSON.parse(readFileSync(new URL('../src/data/communityFruitSubmissions.json', import.meta.url), 'utf8'));
 
-test('the curated selection keeps six distinct creators and preserves their original credits', () => {
-    assert.equal(communityFruits.length, 6);
+test('the curated selection keeps seven distinct creators and preserves their original credits', () => {
+    assert.equal(communityFruits.length, 7);
     assert.deepEqual(validateCommunityFruits(communityFruits), []);
     assert.equal(new Set(communityFruits.map(fruit => fruit.submittedBy.toLowerCase())).size, communityFruits.length);
     assert.ok(archive.length > communityFruits.length);

@@ -18,6 +18,8 @@ const CharactersPage = lazy(() => import("../pages/characters/CharactersPage.jsx
 const CharacterPage = lazy(() => import("../pages/characters/CharacterPage.jsx"));
 const FruitFinderPage = lazy(() => import("../pages/games/FruitFinderPage.jsx"));
 const FruitGuesser = lazy(() => import("../pages/games/FruitGuesser.jsx"));
+const AgeGuesser = lazy(() => import("../pages/games/AgeGuesser.jsx"));
+const HeightGuesser = lazy(() => import("../pages/games/HeightGuesser.jsx"));
 const CrewWars = lazy(() => import("../pages/games/CrewWars.jsx"));
 const BlindRanking = lazy(() => import("../pages/games/BlindRanking.jsx"));
 const PageNotFound = lazy(() => import("../pages/error/pageNotFound.jsx"));
@@ -98,6 +100,8 @@ export default function AppRoutes() {
                 {/* Jogos */}
                 <Route path="/fruit-finder" element={<FruitFinderPage />} />
                 <Route path="/fruit-guesser" element={<FruitGuesser />} />
+                <Route path="/age-guesser" element={<AgeGuesser />} />
+                <Route path="/height-guesser" element={<HeightGuesser />} />
                 <Route path="/crew-wars" element={<CrewWars />} />
                 <Route path="/blind-ranking" element={<BlindRanking />} />
                 <Route path="/game" element={<Navigate to="/blind-ranking/" replace />} />

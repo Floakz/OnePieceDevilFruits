@@ -1,6 +1,6 @@
 # Community Devil Fruits
 
-The public selection contains six complete fan concepts, with one concept per creator. The original 14 submissions are preserved unchanged in `src/data/communityFruitSubmissions.json`. Unselected entries are archived rather than deleted.
+The public selection contains seven complete fan concepts, with one concept per creator. The original 14 submissions are preserved unchanged in `src/data/communityFruitSubmissions.json`, alongside the later Wind-Wind submission. Unselected entries are archived rather than deleted.
 
 | Selected concept | Creator | Reason |
 | --- | --- | --- |
@@ -10,6 +10,7 @@ The public selection contains six complete fan concepts, with one concept per cr
 | Gamble-Gamble | SunnyGod0 | The most distinctive of this creator’s three ideas; consent and symmetrical stakes offer meaningful counterplay. |
 | Rule-Rule | RoroHudzy | The most distinctive of this creator’s three ideas; rules affecting the user give it a natural tradeoff. |
 | Army-Army | Oliver L | Material-dependent units provide combat, scouting, and support applications. |
+| Wind-Wind | XXredoniXX | Wind transformation, rapid travel, and destructive storms constrained by range, elemental counters, and heavy stamina drain. |
 
 Duplicate-Duplicate, Discharge-Discharge, Bubble-Bubble, Water-Water, Serpent, the second Mist-Mist, Cleave-Cleave, and King Gorilla remain in the archive. The selection favors varied mechanics and clear constraints; it is an editorial choice, not a vote result.
 
@@ -17,7 +18,9 @@ Duplicate-Duplicate, Discharge-Discharge, Bubble-Bubble, Water-Water, Serpent, t
 
 `src/lib/communityFruitCatalog.js` holds the current profiles and their stable slugs. The old `communityFruits.js` import remains as a compatibility re-export. Community pages live at `/community/<slug>/`; they are not mixed into franchise fruit data, character profiles, or games.
 
-Credit the original creator prominently. The expanded abilities, numerical limits, and ratings are fictional editorial interpretations. The six current illustrations were generated as site concept art and are credited separately from the concept’s creator. Transparent WebP files live in `public/images/community/`; preserve the source PNGs in the image-generation output folder. Future artwork is optional and must have an `imageCredit` when supplied. Do not invent Japanese names, manga appearances, official users, or creator statements.
+Credit the original creator prominently. The expanded abilities, numerical limits, and ratings are fictional editorial interpretations. The seven current illustrations were generated as site concept art and are credited separately from the concept’s creator. Transparent WebP files live in `public/images/community/`; preserve the source PNGs in the image-generation output folder. Future artwork is optional and must have an `imageCredit` when supplied. Do not invent Japanese names, manga appearances, official users, or creator statements.
+
+Wind-Wind retains XXredoniXX’s supplied 5,000-metre range and attack durations of 5 seconds to 10 minutes. Its near-instant travel is bounded by that range and requires wind at the destination. The archive preserves all supplied sections; the public profile edits them for clarity and adds site-estimated ratings. Its transparent illustration is generated site concept art, with XXredoniXX credited for the original fruit concept.
 
 ## Adding a concept
 
