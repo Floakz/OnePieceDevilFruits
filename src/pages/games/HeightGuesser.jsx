@@ -3,7 +3,7 @@ import Header from '../../Components/header/Header.jsx';
 import Footer from '../../Components/footer/footer.jsx';
 import Seo from '../../Components/Seo.jsx';
 import characters from '../../data/heightGuesserCharacters.json';
-import { HEIGHT_GUESSER_PAGE, HEIGHT_GUESSER_ROUNDS, HEIGHT_INITIAL_GUESS, HEIGHT_MAX_GUESS, HEIGHT_MAX_POINTS, HEIGHT_MIN_GUESS, HEIGHT_OBJECTS } from '../../lib/heightGuesser.js';
+import { HEIGHT_GUESSER_PAGE, HEIGHT_GUESSER_ROUNDS, HEIGHT_INITIAL_GUESS, HEIGHT_MAX_GUESS, HEIGHT_MAX_POINTS, HEIGHT_MIN_GUESS, HEIGHT_OBJECTS, HEIGHT_SCORE_TIERS, getHeightScoreTier } from '../../lib/heightGuesser.js';
 import { answerHeightQuestion, discardHeightRun, getHeightStats, loadHeightProgress, nextHeightQuestion, saveHeightProgress, startHeightRun } from '../../lib/heightGuesserHistory.js';
 import HeightComparison from './HeightComparison.jsx';
 import HeightGuesserRecords, { HeightResults } from './HeightGuesserRecords.jsx';
@@ -22,11 +22,20 @@ function HeightIntro({ progress, onStart, onRecords }) {
         <div className={styles.heroCopy}>
             <h1 id="height-intro-title" ref={heading} tabIndex={-1}>Height <span>Guesser</span></h1>
             <p className={styles.intro}>Guess the heights of {HEIGHT_GUESSER_ROUNDS} characters.</p>
+            <div className={styles.howTo}>
+                <p>Compare the character with the object, then drag the slider to set their height.</p>
+                <p>You get <strong>one guess per character</strong>. Closer guesses earn more points, up to <strong>{HEIGHT_MAX_POINTS.toLocaleString()} per guess</strong>.</p>
+            </div>
             <div className={styles.actions}><button type="button" className={styles.primaryButton} onClick={onStart}>Play</button>
                 <button type="button" className={styles.secondaryButton} onClick={onRecords}>Records</button></div>
             {stats.played > 0 && <div className={styles.introStats}><p>Best: <strong>{stats.bestScore.toLocaleString()} / {maxScore.toLocaleString()}</strong></p><HeightRankBadge score={stats.bestScore} /></div>}
         </div>
-        <div className={styles.preview} aria-hidden="true"><HeightComparison character={characters[0]} object={objects.get('door')} guess={HEIGHT_INITIAL_GUESS} preview /></div>
+        <div className={styles.previewPanel}>
+            <div className={styles.preview} aria-hidden="true"><HeightComparison character={characters[0]} object={objects.get('door')} guess={HEIGHT_INITIAL_GUESS} preview /></div>
+            <div className={styles.scoreLegend} role="group" aria-label="Points per guess">{HEIGHT_SCORE_TIERS.map(tier => <div key={tier.id} className={styles[`${tier.id}Score`]}>
+                <strong>{tier.label}</strong><span>{tier.minPoints.toLocaleString()}–{tier.maxPoints.toLocaleString()} pts</span>
+            </div>)}</div>
+        </div>
         <details className={styles.introRanks}><summary>Ranks</summary><HeightRanks /></details>
     </section>;
 }
@@ -35,12 +44,13 @@ function HeightRound({ run, question, revealed, complete, onAnswer, onNext, onRe
     const [guess, setGuess] = useState(HEIGHT_INITIAL_GUESS);
     const heading = useRef(null);
     const answer = revealed ? run.answers.at(-1) : null;
+    const tier = answer ? getHeightScoreTier(answer.points) : null;
     const character = artwork.get(question.slug);
     useEffect(() => { heading.current?.focus({ preventScroll: true }); }, [revealed]);
     const changeGuess = change => setGuess(value => Math.min(HEIGHT_MAX_GUESS, Math.max(HEIGHT_MIN_GUESS, value + change)));
     return <>
-        <div className={`${styles.questionHeading} ${revealed ? styles.roundReveal : ''}`} aria-live="polite" aria-atomic="true">
-            {revealed ? <><h1 ref={heading} tabIndex={-1}><span>+{answer.points.toLocaleString()}</span><small> points</small></h1>
+        <div className={`${styles.questionHeading} ${revealed ? `${styles.roundReveal} ${styles[`${tier.id}Score`]}` : ''}`} aria-live="polite" aria-atomic="true">
+            {revealed ? <><h1 ref={heading} tabIndex={-1}><span>+{answer.points.toLocaleString()}</span><small> points</small><span className={styles.scoreBadge}>{tier.label}</span></h1>
                 <p><span>Guess: {answer.guess} cm <i>·</i> Height: <b>{question.height} cm</b></span></p></>
                 : <h1 ref={heading} tabIndex={-1}>How tall is <span>{question.name}</span>?</h1>}
         </div>

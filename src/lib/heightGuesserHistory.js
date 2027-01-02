@@ -1,4 +1,4 @@
-import { HEIGHT_GUESSER_ROUNDS, HEIGHT_MAX_POINTS, HEIGHT_OBJECTS, createHeightQuestions, scoreHeightGuess, validHeight } from './heightGuesser.js';
+import { HEIGHT_GUESSER_ROUNDS, HEIGHT_MAX_POINTS, HEIGHT_OBJECTS, createHeightQuestions, scoreHeightGuess, validHeight, validHeightGuess } from './heightGuesser.js';
 
 export const HEIGHT_GUESSER_STORAGE_KEY = 'onepiece:height-guesser:v1';
 export const HEIGHT_RECENT_RUN_LIMIT = 50;
@@ -88,7 +88,7 @@ export function startHeightRun(progress, characters, { now = Date.now(), id, ran
 
 export function answerHeightQuestion(progress, questionIndex, guess, { now = Date.now() } = {}) {
     const run = progress.currentRun;
-    if (!run || run.outcome !== 'playing' || run.awaitingNext || run.answers.length !== questionIndex || !validHeight(guess)) return progress;
+    if (!run || run.outcome !== 'playing' || run.awaitingNext || run.answers.length !== questionIndex || !validHeightGuess(guess)) return progress;
     const question = run.questions[questionIndex];
     if (!question) return progress;
     const points = scoreHeightGuess(guess, question.height);

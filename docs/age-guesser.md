@@ -39,6 +39,11 @@ the 10-answer goal.
 
 ## Screen layout
 
+The menu centers Play and Records, with short explanatory paragraphs between the
+title and buttons covering the timeskip labels and the ten-answer goal. The
+preview sits beside this group on desktop and below it on mobile. It does not
+reserve a full viewport of empty space below its content.
+
 Games must work on desktop web and mobile. During play (including the final
 answer), Age Guesser uses a dynamic viewport-height grid. The shared site navbar
 stays visible during rounds, and the game has its own Menu control. Portraits shrink
@@ -54,6 +59,8 @@ Small landscape screens retain the centered prompt above the pair and put each
 portrait beside its card metadata to conserve height. Mobile safe-area insets
 are respected. Keep these constraints
 when adding or changing games; do not rely on desktop-only fixed portrait sizes.
+Portrait phones leave at least 24 px below the character frames, increasing
+with the bottom safe-area inset.
 
 A perfect run shows You won! beside the prompt and plays one brief decorative
 confetti burst. The requested older/younger prompt stays visible. The celebration stays
@@ -66,3 +73,7 @@ Checks:
 node --test tests/ageGuesser.test.mjs tests/ageGuesserHistory.test.mjs
 npm run build
 ```
+
+The latest menu and mobile-spacing refinements were checked with the build and
+unit tests. Browser verification was blocked by the computer-use automatic
+approval review usage limit.

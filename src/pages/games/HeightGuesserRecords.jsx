@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { HEIGHT_GUESSER_ROUNDS, HEIGHT_MAX_POINTS, getHeightRank, heightDisplayLabel, heightErrorPercent } from '../../lib/heightGuesser.js';
+import { HEIGHT_GUESSER_ROUNDS, HEIGHT_MAX_POINTS, getHeightRank, getHeightScoreTier, heightDisplayLabel, heightErrorPercent } from '../../lib/heightGuesser.js';
 import { HEIGHT_RECENT_RUN_LIMIT, getHeightStats } from '../../lib/heightGuesserHistory.js';
 import HeightRanks, { HeightRankBadge, HeightRankEmblem } from './HeightRanks.jsx';
 import styles from './HeightGuesser.module.css';
@@ -8,11 +8,14 @@ const formatDate = value => new Intl.DateTimeFormat(undefined, { month: 'short',
 const maxScore = HEIGHT_GUESSER_ROUNDS * HEIGHT_MAX_POINTS;
 
 function RoundResults({ answers }) {
-    return <ol className={styles.roundResults}>{answers.map((answer, index) => <li key={answer.slug}>
-        <span className={styles.roundNumber}>{index + 1}</span>
-        <div><strong>{answer.name}</strong>{heightDisplayLabel(answer.label) && <small>{heightDisplayLabel(answer.label)}</small>}<p>You: {answer.guess} cm <span>·</span> Actual: {answer.height} cm <span>·</span> {heightErrorPercent(answer.guess, answer.height).toFixed(1)}% off</p></div>
-        <b>{answer.points}<small> pts</small></b>
-    </li>)}</ol>;
+    return <ol className={styles.roundResults}>{answers.map((answer, index) => {
+        const tier = getHeightScoreTier(answer.points);
+        return <li key={answer.slug}>
+            <span className={styles.roundNumber}>{index + 1}</span>
+            <div><strong>{answer.name}</strong>{heightDisplayLabel(answer.label) && <small>{heightDisplayLabel(answer.label)}</small>}<p>You: {answer.guess} cm <span>·</span> Actual: {answer.height} cm <span>·</span> {heightErrorPercent(answer.guess, answer.height).toFixed(1)}% off</p></div>
+            <b className={styles[`${tier.id}Score`]}>{answer.points}<small> pts</small><span className={styles.historyScoreTier}>{tier.label}</span></b>
+        </li>;
+    })}</ol>;
 }
 
 export function HeightResults({ run, onNewGame, onRecords, onMenu }) {

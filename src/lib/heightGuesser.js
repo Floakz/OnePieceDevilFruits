@@ -1,7 +1,7 @@
 export const HEIGHT_GUESSER_ROUNDS = 7;
 export const HEIGHT_MAX_POINTS = 1000;
-export const HEIGHT_MIN_GUESS = 20;
-export const HEIGHT_MAX_GUESS = 900;
+export const HEIGHT_MIN_GUESS = 50;
+export const HEIGHT_MAX_GUESS = 700;
 export const HEIGHT_INITIAL_GUESS = 150;
 export const HEIGHT_MAX_SCORE = HEIGHT_GUESSER_ROUNDS * HEIGHT_MAX_POINTS;
 export const HEIGHT_ATLAS = { path: '/images/games/height-guesser/characters.png', width: 1448, height: 1086 };
@@ -50,6 +50,18 @@ export const HEIGHT_OBJECTS = [
 // Keep retired object IDs valid for existing history; new games use smaller references.
 export const HEIGHT_REFERENCE_OBJECTS = HEIGHT_OBJECTS.filter(object => !object.retired);
 
+export const HEIGHT_SCORE_TIERS = [
+    { id: 'gold', label: 'Gold', minPoints: 950, maxPoints: HEIGHT_MAX_POINTS },
+    { id: 'silver', label: 'Silver', minPoints: 750, maxPoints: 949 },
+    { id: 'bronze', label: 'Bronze', minPoints: 500, maxPoints: 749 },
+    { id: 'red', label: 'Off target', minPoints: 0, maxPoints: 499 },
+];
+
+export function getHeightScoreTier(points) {
+    const score = Number.isFinite(points) ? Math.max(0, Math.min(HEIGHT_MAX_POINTS, points)) : 0;
+    return HEIGHT_SCORE_TIERS.find(tier => score >= tier.minPoints);
+}
+
 export const HEIGHT_RANKS = [
     { id: 'deckhand', name: 'Daydreaming Deckhand', minScore: 0, description: 'Every great lookout starts somewhere. Time to sharpen that eye!' },
     { id: 'rookie', name: 'Rookie Lookout', minScore: 1750, description: 'You can spot the ship. Now to judge how big it really is.' },
@@ -69,7 +81,9 @@ export function getHeightRank(score) {
 // Old saved games retain their original era data without showing era labels.
 export const heightDisplayLabel = label => typeof label === 'string' && !/timeskip|^(?:human|base) form$/i.test(label) ? label : '';
 
-export const validHeight = height => Number.isSafeInteger(height) && height >= HEIGHT_MIN_GUESS && height <= HEIGHT_MAX_GUESS;
+// Original snapshots used 20–900 cm. Keep those scores and records readable.
+export const validHeight = height => Number.isSafeInteger(height) && height >= 20 && height <= 900;
+export const validHeightGuess = height => validHeight(height) && height >= HEIGHT_MIN_GUESS && height <= HEIGHT_MAX_GUESS;
 export const heightErrorPercent = (guess, actual) => validHeight(guess) && validHeight(actual) ? Math.abs(guess - actual) / actual * 100 : null;
 
 export function scoreHeightGuess(guess, actual) {
@@ -91,7 +105,7 @@ function shuffle(items, random) {
 export function createHeightQuestions(characters, { random = Math.random, avoidSlugs = [] } = {}) {
     const seen = new Set();
     const available = characters.filter(character => {
-        if (!character?.slug || !character.name || !character.label || !validHeight(character.height) || seen.has(character.slug)) return false;
+        if (!character?.slug || !character.name || !character.label || !validHeightGuess(character.height) || seen.has(character.slug)) return false;
         seen.add(character.slug);
         return true;
     });

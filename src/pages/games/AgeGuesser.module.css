@@ -27,6 +27,12 @@
 .hero .actions { margin-top: 28px; }
 .introStats { margin-top: 24px; color: #9bb7ea; font-size: .75rem; line-height: 1.8; }
 .introStats strong { color: #f8de3c; }
+.page:not(.playingPage) { min-height: 0; }
+.heroCopy { min-width: 0; text-align: center; }
+.hero .actions { justify-content: center; }
+.howTo { max-width: 38ch; margin: 16px auto 0; color: #b7ccef; font-size: .85rem; line-height: 1.8; }
+.howTo p + p { margin-top: 12px; }
+.howTo strong { color: #fff; font-weight: 600; }
 .preview { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; position: relative; gap: 12px; }
 .preview .characterCard:first-child { transform: translateY(-18px) rotate(-4deg); }
 .preview .characterCard:last-child { transform: translateY(18px) rotate(4deg); }
@@ -117,7 +123,6 @@ button.characterCard:not(:disabled):hover { transform: translateY(-4px); border-
     .hero .actions { justify-content: center; }
     .preview { width: 100%; max-width: 430px; margin: auto; padding: 12px 8px; }
     .preview .portraitStage { height: 160px; }
-    .heroCopy { grid-row: 2; }
     .hero h1 { font-size: clamp(2.5rem, 7vw, 3.5rem); }
 }
 @media (max-width: 1050px) {
@@ -217,7 +222,6 @@ button.characterCard:not(:disabled):hover { transform: translateY(-4px); border-
 .game .correctCard .cardAction { color: #baf4d4; }
 .game .wrongCard .cardAction { color: #ffd3dd; }
 @media (max-width: 600px) {
-    .heroCopy { grid-row: 1; }
     .game { gap: 8px; }
     .roundHeader { gap: 8px; }
     .questionHeading .promptWord { padding: 8px 14px; font-size: clamp(1.8rem, 8vw, 2.4rem); }
@@ -262,4 +266,7 @@ button.characterCard:not(:disabled):hover { transform: translateY(-4px); border-
     .game .ageValue { grid-area: age; height: 24px; gap: 3px; font-size: .55rem; }
     .game .cardAction { grid-area: status; min-height: 16px; padding: 0; font-size: .58rem; }
     .matchup { grid-template-columns: minmax(0, 1fr) 20px minmax(0, 1fr); }
+}
+@media (max-width: 600px) and (orientation: portrait) {
+    .page.playingPage { padding-bottom: max(24px, calc(env(safe-area-inset-bottom) + 12px)); }
 }

@@ -4,7 +4,7 @@
 submission per character. Seven distinct reference objects are chosen randomly
 from a pool of twenty. A reference object appears on the left and a
 stylized full-body character outline appears on the right. The slider changes the
-estimated height from 20 to 900 cm, starting at 150 cm for every character. The
+estimated height from 50 to 700 cm, starting at 150 cm for every character. The
 buttons change it by 10 cm; keyboard arrow keys change it by 1 cm.
 
 Both outlines share a ground line and centimeters-to-pixels scale. The view fits
@@ -12,20 +12,35 @@ both height and width. New-game references are at most 300 cm tall, with a
 180 cm minimum camera extent so smaller characters stay readable. Fitting the
 view before submission depends only on the chosen object and the player's
 estimate, never on the hidden answer. After submitting, a cyan outline shows the
-correct size against the gold estimate. A large gold result banner above the
+correct size against the gold estimate. A large result banner above the
 silhouettes announces the points earned and shows the submitted and actual
-heights together. Focus moves to this banner. Controls lock until Next, and the
+heights together. Its color and named badge reflect the points tier. Focus moves
+to this banner. Controls lock until Next, and the
 final round leads to a seven-answer review and a spotter rank.
 
 Each answer earns `max(0, round(1000 * (1 - abs(guess - actual) / actual)))` points.
 An exact answer earns 1,000, an estimate 10% off earns 900, and an estimate at
 least 100% off earns zero. Seven answers are summed for a maximum of 7,000.
 
+The per-guess tiers also appear in the menu, results and saved answer details:
+
+| Points | Tier / color |
+| --- | --- |
+| 950–1,000 | Gold |
+| 750–949 | Silver |
+| 500–749 | Bronze |
+| 0–499 | Off target / red |
+
+Tier labels accompany the colors so feedback does not depend on color alone.
+The score formula remains unchanged.
+
 ## Spotter ranks
 
 Ranks are awarded from the final score, with a ladder inspired by Crew Wars.
 The result shows the player's role, progress toward 7,000, and the points needed
-for the next role. Menus use brief instructions and an expandable rank guide;
+for the next role. The menu centers Play and Records, with short explanatory
+paragraphs between the title and buttons. A compact points legend sits with the
+preview, and an expandable rank guide follows;
 taglines, verdict phrases, repeated hints and rank descriptions are omitted.
 Personal bests and
 saved games also show their ranks. Ranks are derived from saved scores, so
@@ -48,7 +63,9 @@ The pool contains all **45 characters with confirmed heights** among the 54
 existing character profiles, with explicit numeric values in
 `src/data/heightGuesserCharacters.json`. All values come from the existing
 `height` fields in `src/data/characterProfiles.json`, whose profiles retain their
-research references. Luffy uses 172 cm before the timeskip, Brook uses 266 cm
+research references. Their heights range from Chopper at 90 cm to Moria at
+692 cm. Moria, Kuma, Whitebeard and Jozu exceed 400 cm; the 700 cm slider limit
+keeps all 45 characters playable. Luffy uses 172 cm before the timeskip, Brook uses 266 cm
 before the timeskip, and Chopper uses his 90 cm hybrid form. Timeskip labels are
 hidden throughout the game, including old history entries. Relevant form labels
 such as Hybrid form remain visible; redundant Human/Base form labels are hidden.
@@ -109,6 +126,9 @@ The latest 50 games are retained, together with lifetime games played, total
 score, best score, perfect games, and exact guesses. Saved records are validated
 and points recalculated on load. Invalid aggregates are rebuilt from valid
 history. Blocked storage still allows playing and displays a save warning.
+Earlier records with guesses in the original 20–900 cm range retain their
+original scores and remain readable after saving again. New guesses are limited
+to 50–700 cm.
 
 ## Layout and checks
 
@@ -118,6 +138,9 @@ during active rounds. The footer returns on the intro, results and records
 screens; active rounds also have a Menu control.
 Phone landscape places controls alongside the comparison. Reduced motion is
 respected and slider/submit/next controls are keyboard accessible.
+The preview sits alongside the title, explanation and buttons on desktop and
+below them on mobile, with no forced viewport-height blank space below the menu.
+The mobile preview is shorter to leave room for the rules.
 
 ```powershell
 node --test tests/heightGuesser.test.mjs tests/heightGuesserHistory.test.mjs
@@ -126,10 +149,13 @@ npm run build
 node --test tests/builtPageUrls.test.mjs
 ```
 
-Browser checks cover a seven-round run, keyboard and button resizing, locked
+Earlier browser checks covered a seven-round run, keyboard and button resizing, locked
 submitted guesses, the answer overlay, results, history after reload, and
 320 × 568, 390 × 844 and 844 × 390 gameplay layouts.
 The expanded pool also has a visual review of all 33 new silhouettes, two
 consecutive completed games with 14 distinct characters across the new atlases,
 and a reload preserving both original and expanded-catalog records. Coverage
 tests require all 45 confirmed-height profiles to remain playable.
+The menu, range and score-tier refinements are covered by the build and unit
+checks; browser verification of these latest changes was blocked by the
+computer-use automatic approval review usage limit.

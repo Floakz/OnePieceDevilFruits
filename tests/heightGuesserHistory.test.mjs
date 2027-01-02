@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { scoreHeightGuess } from '../src/lib/heightGuesser.js';
 import { HEIGHT_GUESSER_STORAGE_KEY, HEIGHT_RECENT_RUN_LIMIT, answerHeightQuestion, discardHeightRun, emptyHeightProgress, getHeightStats, loadHeightProgress, nextHeightQuestion, parseHeightProgress, saveHeightProgress, startHeightRun } from '../src/lib/heightGuesserHistory.js';
 
 const characters = JSON.parse(readFileSync(new URL('../src/data/heightGuesserCharacters.json', import.meta.url)));
@@ -74,11 +75,31 @@ test('saved games using retired large objects still load with their original sco
 
 test('invalid answers and insufficient catalogs cannot change progress', () => {
     const progress = start();
-    for (const guess of [NaN, Infinity, 19, 901, 200.5, '200', null]) assert.equal(answerHeightQuestion(progress, 0, guess), progress);
+    for (const guess of [NaN, Infinity, 19, 20, 49, 701, 900, 901, 200.5, '200', null]) assert.equal(answerHeightQuestion(progress, 0, guess), progress);
+    for (const guess of [50, 700]) assert.equal(answerHeightQuestion(progress, 0, guess).currentRun.answers[0].guess, guess);
     assert.equal(answerHeightQuestion(progress, -1, 200), progress);
     assert.equal(answerHeightQuestion(progress, 1, 200), progress);
     assert.equal(startHeightRun(progress, []), progress);
     assert.equal(nextHeightQuestion(progress), progress);
+});
+
+test('old guesses outside the new slider range retain their scores through reload and save', () => {
+    for (const guess of [20, 900]) {
+        const legacy = finish(start());
+        const run = legacy.recentRuns[0];
+        run.answers[0].guess = guess;
+        run.answers[0].points = scoreHeightGuess(guess, run.answers[0].height);
+        run.score = run.answers.reduce((sum, answer) => sum + answer.points, 0);
+        legacy.totals = {};
+        const loaded = parseHeightProgress(JSON.stringify(legacy));
+        assert.deepEqual(loaded.recentRuns, legacy.recentRuns);
+        assert.equal(loaded.totals.totalScore, run.score);
+        assert.equal(loaded.totals.bestScore, run.score);
+        const values = new Map();
+        const storage = { getItem: key => values.get(key), setItem: (key, value) => values.set(key, value) };
+        assert.equal(saveHeightProgress(loaded, storage), true);
+        assert.deepEqual(loadHeightProgress(storage), loaded);
+    }
 });
 
 test('local storage is isolated, stores completed games only and survives blocked access', () => {

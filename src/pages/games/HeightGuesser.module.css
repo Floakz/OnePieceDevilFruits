@@ -256,3 +256,28 @@
     .guessActions { margin-top: 10px; }
     .guessActions .primaryButton { width: 100%; }
 }
+.page:not(.playingPage) { min-height: 0; }
+.heroCopy { min-width: 0; text-align: center; }
+.hero .actions { justify-content: center; }
+.howTo { max-width: 38ch; margin: 16px auto 0; color: #b7ccef; font-size: .85rem; line-height: 1.8; }
+.howTo p + p { margin-top: 12px; }
+.howTo strong { color: #fff; font-weight: 600; }
+.previewPanel { width: 100%; min-width: 0; max-width: 520px; margin-inline: auto; }
+.goldScore { --score-accent: #f8de3c; --score-wash: #f8de3c14; }
+.silverScore { --score-accent: #d9e3f0; --score-wash: #d9e3f014; }
+.bronzeScore { --score-accent: #e9a365; --score-wash: #e9a36514; }
+.redScore { --score-accent: #ff8f9c; --score-wash: #ff8f9c14; }
+.questionHeading.roundReveal { border-color: var(--score-accent); background: linear-gradient(110deg, #0a2963, var(--score-wash), #0a2963); }
+.questionHeading.roundReveal h1 { display: flex; align-items: baseline; justify-content: center; flex-wrap: wrap; gap: 5px; }
+.questionHeading.roundReveal h1 span { color: var(--score-accent); }
+.roundReveal .scoreBadge { align-self: center; margin-left: 6px; padding: 4px 8px; border: 1px solid currentColor; border-radius: 6px; font-size: .62rem; font-weight: 600; line-height: 1.4; }
+.scoreLegend { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; margin: 16px 8px 0; }
+.scoreLegend > div { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 2px 8px; min-width: 0; }
+.scoreLegend strong { color: var(--score-accent); font-size: .7rem; font-weight: 500; }
+.scoreLegend span { color: #9bb7ea; font-size: .62rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.roundResults li > b { color: var(--score-accent, #f8de3c); }
+.historyScoreTier { display: block; margin-top: 3px; font-size: .58rem; font-weight: 500; }
+@media (max-width: 600px) {
+    .scoreLegend > div { flex-direction: column; }
+    .previewComparison { height: 220px; }
+}

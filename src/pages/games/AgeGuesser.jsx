@@ -5,7 +5,7 @@ import Seo from '../../Components/Seo.jsx';
 import CharacterPortrait from '../characters/CharacterPortrait.jsx';
 import characterIndex from '../../lib/characterIndex.js';
 import ages from '../../data/ageGuesserAges.json';
-import { AGE_GUESSER_PAGE, AGE_PERIODS, correctAgeSide, getAgeGuesserCatalog } from '../../lib/ageGuesser.js';
+import { AGE_GUESSER_GOAL, AGE_GUESSER_PAGE, AGE_PERIODS, correctAgeSide, getAgeGuesserCatalog } from '../../lib/ageGuesser.js';
 import { answerAgeQuestion, discardAgeRun, getAgeStats, loadAgeProgress, nextAgeQuestion, saveAgeProgress, startAgeRun } from '../../lib/ageGuesserHistory.js';
 import AgeGuesserRecords from './AgeGuesserRecords.jsx';
 import styles from './AgeGuesser.module.css';
@@ -36,6 +36,10 @@ function AgeIntro({ progress, onStart, onRecords }) {
         <div className={styles.heroCopy}>
             <h1 id="age-intro-title" ref={heading} tabIndex={-1}>Age <span>Guesser</span></h1>
             <p className={styles.intro}>Pick the older or younger character.</p>
+            <div className={styles.howTo}>
+                <p>Check the timeskip label on each card before choosing.</p>
+                <p>Get <strong>{AGE_GUESSER_GOAL} right in a row</strong> to win. Your first wrong answer ends the game.</p>
+            </div>
             <div className={styles.actions}>
                 <button type="button" className={styles.primaryButton} onClick={onStart}>Play</button>
                 <button type="button" className={styles.secondaryButton} onClick={onRecords}>Records</button>

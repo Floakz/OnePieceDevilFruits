@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { HEIGHT_ATLASES, HEIGHT_GUESSER_ROUNDS, HEIGHT_INITIAL_GUESS, HEIGHT_MAX_GUESS, HEIGHT_MAX_SCORE, HEIGHT_MIN_GUESS, HEIGHT_OBJECTS, HEIGHT_REFERENCE_OBJECTS, HEIGHT_RANKS, createHeightQuestions, getHeightRank, heightDisplayLabel, heightErrorPercent, scoreHeightGuess } from '../src/lib/heightGuesser.js';
+import { HEIGHT_ATLASES, HEIGHT_GUESSER_ROUNDS, HEIGHT_INITIAL_GUESS, HEIGHT_MAX_GUESS, HEIGHT_MAX_SCORE, HEIGHT_MIN_GUESS, HEIGHT_OBJECTS, HEIGHT_REFERENCE_OBJECTS, HEIGHT_RANKS, HEIGHT_SCORE_TIERS, createHeightQuestions, getHeightRank, getHeightScoreTier, heightDisplayLabel, heightErrorPercent, scoreHeightGuess, validHeightGuess } from '../src/lib/heightGuesser.js';
 
 const characters = JSON.parse(readFileSync(new URL('../src/data/heightGuesserCharacters.json', import.meta.url)));
 const profiles = JSON.parse(readFileSync(new URL('../src/data/characterProfiles.json', import.meta.url)));
@@ -96,6 +96,30 @@ test('percentage scoring rewards closeness consistently for short and tall chara
             previous = score;
         }
     }
+});
+
+test('four score tiers include both endpoints and gold begins within fifty points of perfect', () => {
+    assert.equal(HEIGHT_SCORE_TIERS.length, 4);
+    for (const tier of HEIGHT_SCORE_TIERS) {
+        assert.equal(getHeightScoreTier(tier.minPoints), tier);
+        assert.equal(getHeightScoreTier(tier.maxPoints), tier);
+    }
+    assert.equal(getHeightScoreTier(scoreHeightGuess(190, 200)).id, 'gold');
+    assert.equal(getHeightScoreTier(scoreHeightGuess(189, 200)).id, 'silver');
+    assert.equal(getHeightScoreTier(scoreHeightGuess(50, 200)).id, 'red');
+    for (const invalid of [-1, NaN, Infinity, undefined, '1000']) assert.equal(getHeightScoreTier(invalid).id, 'red');
+    assert.equal(getHeightScoreTier(1001).id, 'gold');
+});
+
+test('new guesses cover the entire current catalog with a narrower range', () => {
+    assert.equal(HEIGHT_MIN_GUESS, 50);
+    assert.equal(HEIGHT_MAX_GUESS, 700);
+    assert.equal(Math.max(...characters.map(character => character.height)), 692);
+    assert.ok(characters.every(character => validHeightGuess(character.height)));
+    for (const guess of [50, 150, 700]) assert.equal(validHeightGuess(guess), true);
+    for (const guess of [20, 49, 701, 900]) assert.equal(validHeightGuess(guess), false);
+    const outsideRange = characters.slice(0, 7).map(character => ({ ...character, height: 900 }));
+    assert.deepEqual(createHeightQuestions(outsideRange), []);
 });
 
 test('every profile with a confirmed height is playable and matches the existing research', () => {
