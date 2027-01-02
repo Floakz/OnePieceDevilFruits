@@ -42,6 +42,14 @@ Several existing components use nearby yellows (`#FFEE06`, `#FFEC18`, `#DCF83C`)
 - Center the primary content and constrain its width. The main catalog uses a wide layout (up to `1600px`); individual content sections commonly use about `90vw`.
 - Use grid for browsable collections, flex for compact rows and card internals, and preserve generous gaps between separate content groups.
 - Existing layouts commonly use `20px` gaps and `50–80px` section spacing. For new UI, favor a repeatable `4px`-based spacing scale (for example `4, 8, 12, 16, 24, 32, 48`) rather than introducing arbitrary values.
+
+Active games must be playable within one screen on desktop web and mobile,
+including phone landscape. Keep the shared site navbar visible during active
+rounds, as on other games. Keep characters, essential labels, progress, and the
+Next or replay controls visible together. Use the available dynamic viewport
+height, flexible artwork sizes, reserved control space, and mobile safe-area
+insets. Intro and history pages may scroll. Floating navigation or support
+controls must not cover gameplay actions.
 - On small screens, collapse multi-column collections to one column and turn horizontal collections into scrollable, snap-aligned rows when that better suits the content.
 
 ## Surfaces, borders, and shape

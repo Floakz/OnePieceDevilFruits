@@ -114,6 +114,8 @@ export default function Header({ headerShown, headerTitle, compact = false, show
         location.pathname.startsWith("/blind-ranking") ||
         location.pathname.startsWith("/fruit-finder") ||
         location.pathname.startsWith("/fruit-guesser") ||
+        location.pathname.startsWith("/age-guesser") ||
+        location.pathname.startsWith("/height-guesser") ||
         location.pathname.startsWith("/grand-run") ||
         location.pathname.startsWith("/fruit-battle");
 
@@ -226,6 +228,12 @@ export default function Header({ headerShown, headerTitle, compact = false, show
 
                                     <NavLink to="/fruit-guesser/" className={({ isActive }) => `${isActive ? styles.dropItemActive : ''} ${styles.dropdownItem}`}>
                                         FRUIT GUESSER
+                                    </NavLink>
+                                    <NavLink to="/age-guesser/" className={({ isActive }) => `${isActive ? styles.dropItemActive : ''} ${styles.dropdownItem}`}>
+                                        AGE GUESSER
+                                    </NavLink>
+                                    <NavLink to="/height-guesser/" className={({ isActive }) => `${isActive ? styles.dropItemActive : ''} ${styles.dropdownItem}`}>
+                                        HEIGHT GUESSER
                                     </NavLink>
                                     <NavLink
                                         to="/grand-run/"
@@ -363,6 +371,12 @@ export default function Header({ headerShown, headerTitle, compact = false, show
                                     </NavLink>
                                     <NavLink to="/fruit-guesser/" onClick={() => setIsMobileMenuOpen(false)} className={({ isActive }) => `${isActive ? styles.dropItemActive : ''} ${styles.dropdownItem}`}>
                                         FRUIT GUESSER
+                                    </NavLink>
+                                    <NavLink to="/age-guesser/" onClick={() => setIsMobileMenuOpen(false)} className={({ isActive }) => `${isActive ? styles.dropItemActive : ''} ${styles.dropdownItem}`}>
+                                        AGE GUESSER
+                                    </NavLink>
+                                    <NavLink to="/height-guesser/" onClick={() => setIsMobileMenuOpen(false)} className={({ isActive }) => `${isActive ? styles.dropItemActive : ''} ${styles.dropdownItem}`}>
+                                        HEIGHT GUESSER
                                     </NavLink>
                                     <NavLink to="/crew-wars/" onClick={() => setIsMobileMenuOpen(false)} className={({ isActive }) => `${isActive ? styles.dropItemActive : ''} ${styles.dropdownItem}`}>
                                         CREW WARS

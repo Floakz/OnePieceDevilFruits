@@ -4,6 +4,8 @@ import { fileURLToPath } from "node:url";
 import { BLIND_RANKING_PAGE } from '../src/lib/blindRanking.js';
 import { FINDER_PAGE } from '../src/lib/fruitFinder.js';
 import { GUESSER_PAGE } from '../src/lib/fruitGuesser.js';
+import { AGE_GUESSER_PAGE } from '../src/lib/ageGuesser.js';
+import { HEIGHT_GUESSER_PAGE } from '../src/lib/heightGuesser.js';
 import { paginateCharacters, characterPageUrl, CHARACTER_INTRO, getCharacterFruits, getCharacterStory } from '../src/lib/characterCatalog.js';
 import { getCharacterSeo, getCharactersSeo } from '../src/lib/characterSeo.js';
 import { findFruitUserCharacter } from '../src/lib/characterLinks.js';
@@ -276,6 +278,8 @@ for (const fruit of communityFruits) {
 const utilityPages = [
     ["/fruit-finder", "Devil Fruit Finder", FINDER_PAGE.description],
     [GUESSER_PAGE.path, "Fruit Guesser", GUESSER_PAGE.description],
+    [AGE_GUESSER_PAGE.path, "Age Guesser", AGE_GUESSER_PAGE.description],
+    [HEIGHT_GUESSER_PAGE.path, "Height Guesser", HEIGHT_GUESSER_PAGE.description],
     ["/crew-wars", "Crew Wars", "Build your One Piece crew and test it in Crew Wars."],
     [BLIND_RANKING_PAGE.path, "Devil Fruit Blind Ranking", BLIND_RANKING_PAGE.description],
     ["/grand-run", "Grand Run", "Play Grand Run and test your One Piece knowledge and reflexes."],
@@ -285,7 +289,7 @@ const utilityPages = [
 
 for (const [route, heading, description] of utilityPages) {
     const canonical = `${SITE}${route}`;
-    const page = route === BLIND_RANKING_PAGE.path ? BLIND_RANKING_PAGE : route === '/fruit-finder' ? FINDER_PAGE : route === GUESSER_PAGE.path ? GUESSER_PAGE : null;
+    const page = [BLIND_RANKING_PAGE, FINDER_PAGE, GUESSER_PAGE, AGE_GUESSER_PAGE, HEIGHT_GUESSER_PAGE].find(page => page.path === route || page.url === `${SITE}${route}/`);
     const structuredData = page?.jsonLd || { "@context": "https://schema.org", "@graph": [breadcrumb([{ name: "Home", path: "/" }, { name: heading, path: route }]), { "@type": "WebPage", name: heading, url: canonical, description }] };
     const content = `${prerenderStyle}<main class="prerender-page"><nav aria-label="Breadcrumb"><a href="/">Home</a> / <span>${escapeHtml(heading)}</span></nav><h1>${escapeHtml(heading)}</h1><p>${escapeHtml(description)}</p></main>`;
     await writeRoute(route, renderDocument({ title: page?.title || `${heading} | One Piece Devil Fruits`, description, canonical, structuredData }, content));

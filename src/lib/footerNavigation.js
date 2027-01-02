@@ -15,6 +15,8 @@ export const FOOTER_NAVIGATION = [
     ['Games and quizzes', [
         ['Fruit Finder', '/fruit-finder'],
         ['Fruit Guesser', '/fruit-guesser'],
+        ['Age Guesser', '/age-guesser'],
+        ['Height Guesser', '/height-guesser'],
         ['Blind Ranking', '/blind-ranking'],
         ['Crew Wars', '/crew-wars'],
         ['Grand Run', '/grand-run'],

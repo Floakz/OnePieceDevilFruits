@@ -4,6 +4,8 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import communityFruits, { COMMUNITY_EDITORIAL_NOTE, communityFruitPath } from '../src/lib/communityFruitCatalog.js';
 import { POLL_RESULTS_PATH } from '../src/lib/pollConfig.js';
+import { AGE_GUESSER_PAGE } from '../src/lib/ageGuesser.js';
+import { HEIGHT_GUESSER_PAGE } from '../src/lib/heightGuesser.js';
 
 const origin = 'https://onepiecedevilfruits.com';
 const sitemap = readFileSync(new URL('../dist/sitemap.xml', import.meta.url), 'utf8');
@@ -54,6 +56,24 @@ test('all reported character pages point to their own slash URL', () => {
         assert.ok(urls.includes(url), url);
         assert.ok(htmlFor(url).includes(`<link rel="canonical" href="${url}">`), url);
     }
+});
+
+test('Age Guesser has a direct-visit page, sitemap entry and shared navigation link', () => {
+    assert.ok(urls.includes(AGE_GUESSER_PAGE.url));
+    const html = htmlFor(AGE_GUESSER_PAGE.url);
+    assert.ok(html.includes(`<title>${AGE_GUESSER_PAGE.title}</title>`));
+    assert.ok(html.includes(AGE_GUESSER_PAGE.description));
+    assert.ok(html.includes('<h1>Age Guesser</h1>'));
+    assert.ok(htmlFor(`${origin}/`).includes('<a href="/age-guesser/">Age Guesser</a>'));
+});
+
+test('Height Guesser has a direct-visit page, sitemap entry and shared navigation link', () => {
+    assert.ok(urls.includes(HEIGHT_GUESSER_PAGE.url));
+    const html = htmlFor(HEIGHT_GUESSER_PAGE.url);
+    assert.ok(html.includes(`<title>${HEIGHT_GUESSER_PAGE.title}</title>`));
+    assert.ok(html.includes(HEIGHT_GUESSER_PAGE.description));
+    assert.ok(html.includes('<h1>Height Guesser</h1>'));
+    assert.ok(htmlFor(`${origin}/`).includes('<a href="/height-guesser/">Height Guesser</a>'));
 });
 
 test('every curated community concept has a complete direct-visit page and catalog link', () => {
